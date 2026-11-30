@@ -28,11 +28,15 @@ Deploy LXC containers through LXD, manage them from chat or a web dashboard, and
 
 ## Quick start
 
-On a fresh **Debian or Ubuntu** host, as root:
+On a fresh **Debian or Ubuntu** VPS, run this one command (replace `YOUR-USER` and `YOUR-REPO`):
 
 ```bash
-sudo bash install.sh
+curl -fsSL https://raw.githubusercontent.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/main/install.sh -o install.sh && sudo bash install.sh
 ```
+
+The installer opens right in your terminal and walks you through everything. If you already have the file, just run `sudo bash install.sh`.
+
+> `install.sh` is self-extracting, so it must be saved to a file first. Piping it straight into `bash` is not supported.
 
 The installer will:
 
