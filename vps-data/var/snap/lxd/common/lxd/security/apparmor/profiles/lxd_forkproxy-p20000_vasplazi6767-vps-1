@@ -1,0 +1,72 @@
+#include <tunables/global>
+profile "lxd_forkproxy-p20000_vasplazi6767-vps-1_</var/snap/lxd/common/lxd>" flags=(attach_disconnected,mediate_deleted) {
+  #include <abstractions/base>
+
+  # Allow processes to send us signals by default
+  signal (receive),
+
+  # Capabilities
+  capability chown,
+  capability dac_read_search,
+  capability dac_override,
+  capability fowner,
+  capability fsetid,
+  capability kill,
+  capability net_bind_service,
+  capability setgid,
+  capability setuid,
+  capability sys_admin,
+  capability sys_chroot,
+  capability sys_ptrace,
+
+  # Network access
+  network inet dgram,
+  network inet6 dgram,
+  network inet stream,
+  network inet6 stream,
+  network unix stream,
+
+  # Forkproxy operation
+  /var/snap/lxd/common/lxd/logs/vasplazi6767-vps-1/** rw,
+  @{PROC}/** rw,
+  / rw,
+  ptrace (read),
+  ptrace (trace),
+
+  /etc/machine-id r,
+  /var/lib/snapd/hostfs/run/systemd/resolve/stub-resolv.conf r,
+  /var/lib/snapd/hostfs/run/{resolvconf,NetworkManager,systemd/resolve,connman,netconfig}/resolv.conf r,
+  /var/lib/snapd/hostfs/usr/lib/systemd/resolv.conf r,
+
+  # Needed for lxd fork commands
+  "/snap/lxd/41487/sbin/lxd" mr,
+  @{PROC}/@{pid}/cmdline r,
+  /var/lib/snapd/hostfs/{etc,lib,usr/lib}/os-release r,
+
+
+  # Things that we definitely don't need
+  deny @{PROC}/@{pid}/cgroup r,
+  deny /sys/module/apparmor/parameters/enabled r,
+  deny /sys/kernel/mm/transparent_hugepage/hpage_pmd_size r,
+  deny /sys/devices/virtual/dmi/id/product_uuid r,
+  # The binary itself (for nesting)
+  /var/snap/lxd/common/lxd.debug      mr,
+  /snap/lxd/*/bin/lxd                 mr,
+  /snap/lxd/*/sbin/lxd                mr,
+
+  # Snap-specific libraries
+  /snap/lxd/*/lib/**.so*              mr,
+
+
+  # Shared libraries
+
+  "/snap/lxd/current/zfs-2.4/lib/**" mr,
+  "/var/lib/snapd/lib/gl/**" mr,
+  "/var/lib/snapd/lib/gl32/**" mr,
+  "/snap/lxd/41487/lib/**" mr,
+  "/snap/lxd/41487/lib/x86_64-linux-gnu/**" mr,
+  "/snap/lxd/current/lib/**" mr,
+  "/snap/lxd/current/lib/x86_64-linux-gnu/**" mr,
+  "/snap/lxd/current/lib/x86_64-linux-gnu/ceph/**" mr,
+  "/snap/lxd/current/lib/x86_64-linux-gnu/swtpm/**" mr,
+}

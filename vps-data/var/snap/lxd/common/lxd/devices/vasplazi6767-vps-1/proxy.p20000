@@ -1,0 +1,12 @@
+name: /snap/lxd/current/sbin/lxd
+args: [forkproxy, --, "4393", "4", 'tcp:0.0.0.0:20000', "16688", "3", 'tcp:127.0.0.1:22',
+  "", "", "0644", "", "", ""]
+apparmor: lxd_forkproxy-p20000_vasplazi6767-vps-1_</var/snap/lxd/common/lxd>
+pid: 18521
+boot_id: c3eb62d5-cc4e-4c29-8f18-9029866ca68b
+uid: 0
+gid: 0
+set_groups: false
+dir: ""
+start_time: 238853
+sysprocattr: null
