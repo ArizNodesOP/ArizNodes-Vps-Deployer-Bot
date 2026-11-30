@@ -1,0 +1,19 @@
+name: dnsmasq
+args: [--keep-in-foreground, --strict-order, --bind-interfaces, --except-interface=lo,
+  --pid-file=, --no-ping, --interface=lxdbr0, --no-negcache, --dhcp-rapid-commit,
+  --dhcp-ignore-clid, --quiet-dhcp, --quiet-dhcp6, --quiet-ra, --listen-address=10.177.214.1,
+  --dhcp-no-override, --dhcp-authoritative, --dhcp-leasefile=/var/snap/lxd/common/lxd/networks/lxdbr0/dnsmasq.leases,
+  --dhcp-hostsdir=/var/snap/lxd/common/lxd/networks/lxdbr0/dnsmasq.hosts, --dhcp-range,
+  '10.177.214.2,10.177.214.254,1h', '--listen-address=fd42:9817:c717:11f3::1', --enable-ra,
+  --dhcp-range, '::,constructor:lxdbr0,ra-stateless,ra-names', -s, lxd, --interface-name,
+  '_gateway.lxd,lxdbr0', -S, /lxd/, --conf-file=/var/snap/lxd/common/lxd/networks/lxdbr0/dnsmasq.raw,
+  -u, lxd, -g, lxd]
+apparmor: lxd_dnsmasq-lxdbr0_</var/snap/lxd/common/lxd>
+pid: 4629
+boot_id: c3eb62d5-cc4e-4c29-8f18-9029866ca68b
+uid: 0
+gid: 0
+set_groups: false
+dir: ""
+start_time: 10452
+sysprocattr: null

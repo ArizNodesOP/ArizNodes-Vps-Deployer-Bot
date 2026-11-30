@@ -1,0 +1,19 @@
+# This file is auto-generated, do NOT manually edit
+apparmor_unprivileged_restrictions_disable=true
+ceph_builtin=false
+ceph_external=false
+daemon_debug=false
+daemon_group=lxd
+daemon_syslog=false
+daemon_user_group=lxd
+daemon_verbose=false
+features=""
+db_trace=false
+lvm_external=false
+lxcfs_cfs=false
+lxcfs_debug=false
+lxcfs_loadavg=false
+openvswitch_builtin=false
+openvswitch_external=false
+ovn_builtin=false
+zfs_external=false

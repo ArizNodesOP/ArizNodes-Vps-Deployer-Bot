@@ -1,0 +1,63 @@
+#include <tunables/global>
+profile "lxd_dnsmasq-lxdbr0_</var/snap/lxd/common/lxd>" flags=(attach_disconnected,mediate_deleted) {
+  #include <abstractions/base>
+  #include <abstractions/dbus>
+  #include <abstractions/nameservice>
+
+  # Allow processes to send us signals by default
+  signal (receive),
+
+  # Capabilities
+  capability chown,
+  capability net_bind_service,
+  capability setgid,
+  capability setuid,
+  capability dac_override,
+  capability dac_read_search,
+  capability net_admin,         # for DHCP server
+  capability net_raw,           # for DHCP server ping checks
+
+  # Network access
+  network inet raw,
+  network inet6 raw,
+
+  # Network-specific paths
+  /var/snap/lxd/common/lxd/networks/lxdbr0/dnsmasq.hosts/{,*} r,
+  /var/snap/lxd/common/lxd/networks/lxdbr0/dnsmasq.leases rw,
+  /var/snap/lxd/common/lxd/networks/lxdbr0/dnsmasq.raw r,
+
+  # Allow to restart dnsmasq
+  signal (receive) set=("hup","kill"),
+
+  # Logging path
+  /var/snap/lxd/common/lxd/logs/dnsmasq.lxdbr0.log rw,
+
+  # Additional system files
+  @{PROC}/sys/net/ipv6/conf/*/mtu r,
+  @{PROC}/@{pid}/fd/ r,
+  /var/lib/snapd/hostfs/etc/localtime  r,
+  /var/lib/snapd/hostfs/usr/share/zoneinfo/**  r,
+
+  # System configuration access
+  /var/lib/snapd/hostfs/etc/gai.conf           r,
+  /var/lib/snapd/hostfs/etc/group              r,
+  /var/lib/snapd/hostfs/etc/host.conf          r,
+  /var/lib/snapd/hostfs/etc/hosts              r,
+  /var/lib/snapd/hostfs/etc/nsswitch.conf      r,
+  /var/lib/snapd/hostfs/etc/passwd             r,
+  /var/lib/snapd/hostfs/etc/protocols          r,
+
+  /var/lib/snapd/hostfs/etc/resolv.conf        r,
+  /var/lib/snapd/hostfs/etc/resolvconf/run/resolv.conf r,
+
+  /var/lib/snapd/hostfs/run/{resolvconf,NetworkManager,systemd/resolve,connman,netconfig}/resolv.conf r,
+  /var/lib/snapd/hostfs/run/systemd/resolve/stub-resolv.conf r,
+  /var/lib/snapd/hostfs/mnt/wsl/resolv.conf r,
+
+  # The binary itself (for nesting)
+  /snap/lxd/*/bin/dnsmasq                 mr,
+
+  # Snap-specific libraries
+  /snap/lxd/*/lib/**.so*                  mr,
+
+}

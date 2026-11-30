@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="ArizNodes">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset=".55" stop-color="#7c5cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ff5fa2"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<radialGradient id="bg" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#241a4a"/><stop offset="1" stop-color="#0d0a1c"/></radialGradient>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+.ring{transform-origin:64px 64px;animation:spin 18s linear infinite}
+.halo{transform-origin:64px 34px;animation:halo 2.6s ease-out infinite}
+.led{animation:blink 1.8s ease-in-out infinite}.led2{animation:blink 1.8s ease-in-out .9s infinite}
+.hex{animation:breathe 4s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes halo{0%{transform:scale(1);opacity:.9}100%{transform:scale(3.2);opacity:0}}
+@keyframes blink{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes breathe{0%,100%{opacity:.85}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.ring,.halo,.led,.led2,.hex{animation:none}}
+</style>
+<circle class="ring" cx="64" cy="64" r="60" fill="none" stroke="url(#g2)" stroke-width="1.5" stroke-dasharray="3 9" stroke-linecap="round" opacity=".55"/>
+<path class="hex" d="M64 9 L111 36 V92 L64 119 L17 92 V36 Z" fill="url(#bg)" stroke="url(#g)" stroke-width="4.5" stroke-linejoin="round" filter="url(#glow)"/>
+<path d="M64 20 L100 41" stroke="#fff" stroke-opacity=".08" stroke-width="2" stroke-linecap="round"/>
+<path d="M38 93 L64 36 L90 93" fill="none" stroke="url(#g)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+<rect x="51" y="68" width="26" height="7" rx="3" fill="#0d0a1c" stroke="url(#g2)" stroke-width="2"/>
+<rect x="49" y="79" width="30" height="7" rx="3" fill="#0d0a1c" stroke="url(#g2)" stroke-width="2"/>
+<circle class="led" cx="72" cy="71.5" r="1.7" fill="#34e5a0"/>
+<circle class="led2" cx="74" cy="82.5" r="1.7" fill="#22d3ee"/>
+<circle class="halo" cx="64" cy="34" r="6" fill="none" stroke="#22d3ee" stroke-width="2"/>
+<circle cx="64" cy="34" r="6.5" fill="#fff" filter="url(#glow)"/>
+<circle cx="64" cy="34" r="3" fill="#7c5cff"/>
+<circle cx="38" cy="93" r="4.2" fill="#fff"/><circle cx="90" cy="93" r="4.2" fill="#fff"/>
+</svg>
