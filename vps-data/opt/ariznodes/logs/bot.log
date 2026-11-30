@@ -36,3 +36,33 @@
 2026-11-30 09:29:15,901 INFO    ariznodes.ai: AI training complete: 53 files, 354 chunks in 0.11s • DeepSeek key: set
 2026-11-30 09:29:15,901 INFO    ariznodes: Dashboard listening on http://127.0.0.1:8080
 2026-11-30 09:30:07,219 INFO    ariznodes: Logged in as VeloCloud V7#4924 (1576885516073435177) • 0 guilds • V7.0.0
+2026-11-30 09:43:36,694 ERROR   discord.ui.view: Ignoring exception in view <HelpView timeout=240 children=2> for item <CategorySelect placeholder='Pick a category…' min_values=1 max_values=1 disabled=False id=2>
+Traceback (most recent call last):
+  File "/opt/ariznodes/venv/lib/python3.14/site-packages/discord/ui/view.py", line 598, in _scheduled_task
+    await item.callback(interaction)
+  File "/opt/ariznodes/bot/cogs/help.py", line 41, in callback
+    await interaction.response.send_message(embed=pg.make(), view=pg if len(pg.pages) > 1 else None, ephemeral=True)
+  File "/opt/ariznodes/venv/lib/python3.14/site-packages/discord/interactions.py", line 1101, in send_message
+    if view is not MISSING and not view.is_finished():
+                                   ^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'is_finished'
+2026-11-30 09:46:51,794 ERROR   discord.ui.view: Ignoring exception in view <HelpView timeout=240 children=2> for item <CategorySelect placeholder='Pick a category…' min_values=1 max_values=1 disabled=False id=2>
+Traceback (most recent call last):
+  File "/opt/ariznodes/venv/lib/python3.14/site-packages/discord/ui/view.py", line 598, in _scheduled_task
+    await item.callback(interaction)
+  File "/opt/ariznodes/bot/cogs/help.py", line 41, in callback
+    await interaction.response.send_message(embed=pg.make(), view=pg if len(pg.pages) > 1 else None, ephemeral=True)
+  File "/opt/ariznodes/venv/lib/python3.14/site-packages/discord/interactions.py", line 1101, in send_message
+    if view is not MISSING and not view.is_finished():
+                                   ^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'is_finished'
+2026-11-30 09:47:52,309 ERROR   discord.ui.view: Ignoring exception in view <HelpView timeout=240 children=2> for item <CategorySelect placeholder='Pick a category…' min_values=1 max_values=1 disabled=False id=2>
+Traceback (most recent call last):
+  File "/opt/ariznodes/venv/lib/python3.14/site-packages/discord/ui/view.py", line 598, in _scheduled_task
+    await item.callback(interaction)
+  File "/opt/ariznodes/bot/cogs/help.py", line 41, in callback
+    await interaction.response.send_message(embed=pg.make(), view=pg if len(pg.pages) > 1 else None, ephemeral=True)
+  File "/opt/ariznodes/venv/lib/python3.14/site-packages/discord/interactions.py", line 1101, in send_message
+    if view is not MISSING and not view.is_finished():
+                                   ^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'is_finished'
