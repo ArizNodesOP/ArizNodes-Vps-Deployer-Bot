@@ -5356,4 +5356,49 @@
 2026-11-30T13:18:39.4022394Z /var/snap/lxd/common/lxd/images/8ad2278716f326c8d5151cda64760ac5d4bb022c0e1e018b05dd2e55272ddde0.rootfs
 2026-11-30T13:18:41.5029258Z Backup pushed to main
 2026-11-30T13:23:41.5135415Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
-2026-11-30T13:23:44.3142745Z WARNING: files ove
+2026-11-30T13:23:44.3142745Z WARNING: files over 90 MB were NOT saved:
+2026-11-30T13:23:44.3164357Z /var/snap/lxd/common/lxd/disks/default.img
+2026-11-30T13:23:44.3164933Z /var/snap/lxd/common/lxd/images/12a0de07e1683f41b169af0612897eae462efdeb84322281e91724c97e32fe0d.rootfs
+2026-11-30T13:23:44.3165514Z /var/snap/lxd/common/lxd/images/8ad2278716f326c8d5151cda64760ac5d4bb022c0e1e018b05dd2e55272ddde0.rootfs
+2026-11-30T13:23:46.3456749Z Backup pushed to main
+2026-11-30T13:28:46.3564557Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-11-30T13:28:49.1244171Z WARNING: files over 90 MB were NOT saved:
+2026-11-30T13:28:49.1263376Z /var/snap/lxd/common/lxd/disks/default.img
+2026-11-30T13:28:49.1264107Z /var/snap/lxd/common/lxd/images/12a0de07e1683f41b169af0612897eae462efdeb84322281e91724c97e32fe0d.rootfs
+2026-11-30T13:28:49.1265517Z /var/snap/lxd/common/lxd/images/8ad2278716f326c8d5151cda64760ac5d4bb022c0e1e018b05dd2e55272ddde0.rootfs
+2026-11-30T13:28:51.2396416Z Backup pushed to main
+2026-11-30T13:33:51.2501610Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-11-30T13:33:54.0742542Z WARNING: files over 90 MB were NOT saved:
+2026-11-30T13:33:54.0763827Z /var/snap/lxd/common/lxd/disks/default.img
+2026-11-30T13:33:54.0764308Z /var/snap/lxd/common/lxd/images/12a0de07e1683f41b169af0612897eae462efdeb84322281e91724c97e32fe0d.rootfs
+2026-11-30T13:33:54.0764873Z /var/snap/lxd/common/lxd/images/8ad2278716f326c8d5151cda64760ac5d4bb022c0e1e018b05dd2e55272ddde0.rootfs
+2026-11-30T13:33:55.9650995Z Backup pushed to main
+2026-11-30T13:38:55.9776199Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-11-30T13:38:58.8019141Z WARNING: files over 90 MB were NOT saved:
+2026-11-30T13:38:58.8040111Z /var/snap/lxd/common/lxd/disks/default.img
+2026-11-30T13:38:58.8040663Z /var/snap/lxd/common/lxd/images/12a0de07e1683f41b169af0612897eae462efdeb84322281e91724c97e32fe0d.rootfs
+2026-11-30T13:38:58.8041272Z /var/snap/lxd/common/lxd/images/8ad2278716f326c8d5151cda64760ac5d4bb022c0e1e018b05dd2e55272ddde0.rootfs
+2026-11-30T13:39:00.6202534Z Backup pushed to main
+2026-11-30T13:44:00.6308371Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-11-30T13:44:03.3858064Z WARNING: files over 90 MB were NOT saved:
+2026-11-30T13:44:03.3878967Z /var/snap/lxd/common/lxd/disks/default.img
+2026-11-30T13:44:03.3879715Z /var/snap/lxd/common/lxd/images/12a0de07e1683f41b169af0612897eae462efdeb84322281e91724c97e32fe0d.rootfs
+2026-11-30T13:44:03.3880652Z /var/snap/lxd/common/lxd/images/8ad2278716f326c8d5151cda64760ac5d4bb022c0e1e018b05dd2e55272ddde0.rootfs
+2026-11-30T13:44:05.1658403Z Backup pushed to main
+2026-11-30T13:49:05.1764535Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-11-30T13:49:07.9642834Z WARNING: files over 90 MB were NOT saved:
+2026-11-30T13:49:07.9663247Z /var/snap/lxd/common/lxd/disks/default.img
+2026-11-30T13:49:07.9663989Z /var/snap/lxd/common/lxd/images/12a0de07e1683f41b169af0612897eae462efdeb84322281e91724c97e32fe0d.rootfs
+2026-11-30T13:49:07.9664943Z /var/snap/lxd/common/lxd/images/8ad2278716f326c8d5151cda64760ac5d4bb022c0e1e018b05dd2e55272ddde0.rootfs
+2026-11-30T13:49:10.2670510Z Backup pushed to main
+2026-11-30T13:54:10.2774504Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-11-30T13:54:13.0786312Z WARNING: files over 90 MB were NOT saved:
+2026-11-30T13:54:13.0805163Z /var/snap/lxd/common/lxd/disks/default.img
+2026-11-30T13:54:13.0805710Z /var/snap/lxd/common/lxd/images/12a0de07e1683f41b169af0612897eae462efdeb84322281e91724c97e32fe0d.rootfs
+2026-11-30T13:54:13.0806589Z /var/snap/lxd/common/lxd/images/8ad2278716f326c8d5151cda64760ac5d4bb022c0e1e018b05dd2e55272ddde0.rootfs
+2026-11-30T13:54:14.8427286Z Backup pushed to main
+2026-11-30T13:59:14.8533512Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-11-30T13:59:17.6353847Z WARNING: files over 90 MB were NOT saved:
+2026-11-30T13:59:17.6373564Z /var/snap/lxd/common/lxd/disks/default.img
+2026-11-30T13:59:17.6374312Z /var/snap/lxd/common/lxd/images/12a0de07e1683f41b169af0612897eae462efdeb84322281e91724c97e32fe0d.rootfs
+202
