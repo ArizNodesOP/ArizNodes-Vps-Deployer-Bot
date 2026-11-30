@@ -1,0 +1,9 @@
+[Unit]
+Description=ArizNodes: keep container networking working next to Docker/ufw
+After=network.target snap.lxd.daemon.service docker.service
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /opt/ariznodes/netfix.sh
+RemainAfterExit=yes
+[Install]
+WantedBy=multi-user.target

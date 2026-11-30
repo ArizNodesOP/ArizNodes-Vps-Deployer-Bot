@@ -1,0 +1,18 @@
+[Unit]
+Description=ArizNodes Vps Deployer Bot
+After=network-online.target snap.lxd.daemon.service ariznodes-netfix.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/ariznodes
+Environment=PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/snap/bin
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/ariznodes/venv/bin/python -m bot.main
+Restart=on-failure
+RestartSec=5
+RestartPreventExitStatus=2 3 4
+StartLimitIntervalSec=0
+
+[Install]
+WantedBy=multi-user.target

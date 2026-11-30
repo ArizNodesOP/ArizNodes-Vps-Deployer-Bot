@@ -31,7 +31,7 @@ CATALOG: list[OS] = [
     OS("oracle:9", "images:oracle/9", "Oracle Linux 9", "rhel", "🔶"),
     OS("amazon:2023", "images:amazonlinux/2023", "Amazon Linux 2023", "rhel", "📦"),
     OS("alpine:3.21", "images:alpine/3.21", "Alpine 3.21", "alpine", "🏔️"),
-    OS("alpine:3.20", "images:alpine/3.20", "Alpine 3.20", "alpine", "🏔️"),
+    OS("alpine:edge", "images:alpine/edge", "Alpine Edge", "alpine", "🏔️"),
     OS("arch:latest", "images:archlinux", "Arch Linux", "arch", "🏹"),
     OS("opensuse:tumbleweed", "images:opensuse/tumbleweed", "openSUSE Tumbleweed", "suse", "🦎"),
     OS("opensuse:15.6", "images:opensuse/15.6", "openSUSE Leap 15.6", "suse", "🦎"),

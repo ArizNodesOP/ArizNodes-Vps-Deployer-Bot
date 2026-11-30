@@ -213,8 +213,14 @@ selftest() {  # selftest [remote]
   [ -n "$remote" ] && pre="$remote:"
   command -v lxc >/dev/null || { bad "lxc is not installed"; return 1; }
   say "  ${D}Creating a real test container (${pre}${n}) — the first image download can take a few minutes${R}"
-  if ! timeout 900 lxc launch images:alpine/3.20 "${pre}${n}" >>"$LOG" 2>&1; then
-    bad "LXD could not create a container"; tail -n 6 "$LOG" | sed 's/^/      /'; return 1; fi
+  local img launched=0
+  for img in images:alpine/edge images:debian/12 ubuntu:24.04 images:alpine/3.21; do
+    if timeout 900 lxc launch "$img" "${pre}${n}" >>"$LOG" 2>&1; then launched=1; ok "Image used: $img"; break; fi
+    warn "Image $img not available here, trying the next one"; lxc delete --force "${pre}${n}" >/dev/null 2>&1
+  done
+  if [ "$launched" = 0 ]; then
+    bad "LXD could not create a container from any test image"; tail -n 6 "$LOG" | sed 's/^/      /'
+    say "      Check the image servers:  lxc image list images: alpine | head   (needs internet + DNS on the host)"; return 1; fi
   local row; row="$(lxc list "${pre}" --format csv -c n,s 2>/dev/null | grep "^$n," | head -n1)"
   if [ -n "$row" ]; then ok "Container exists in LXD: $row"; else bad "launch said OK but LXD does not list the container"; fail=1; fi
   for i in $(seq 1 45); do ip="$(lxc list "${pre}" --format csv -c n,4 2>/dev/null | grep "^$n," | grep -oE '([0-9]{1,3}\.){3}[0-9]{1,3}' | head -n1)"; [ -n "$ip" ] && break; sleep 2; done

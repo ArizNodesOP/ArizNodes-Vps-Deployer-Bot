@@ -1,0 +1,1 @@
+time="2026-11-30T09:09:01Z" level=warning msg="Failure for operation" class=task description="Creating instance" err="Failed getting remote image info: Failed getting image: The requested image could not be found for fingerprint \"alpine/3.20\"" operation=01a22bb6-f6b6-7217-bb2a-d313c48e9095 project=default

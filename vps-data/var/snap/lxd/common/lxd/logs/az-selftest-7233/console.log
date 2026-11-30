@@ -1,0 +1,27 @@
+
+   OpenRC 0.64.3 is starting up Linux 7.0.0-1020-azure (x86_64) [LXC]
+
+ * /proc is already mounted
+ * Mounting /run ... [ ok ]
+ * /run/openrc: creating directory
+ * /run/lock: creating directory
+ * /run/lock: correcting owner
+ * Caching service dependencies ... [ ok ]
+ * Mounting local filesystems ... [ ok ]
+ * Creating user login records ... [ ok ]
+ * Cleaning /tmp directory ... [ ok ]
+ * Remounting devtmpfs on /dev ... [ ok ]
+ * Mounting /dev/shm ... [ ok ]
+ * Starting busybox syslog ... [ ok ]
+ * Starting busybox crond ... [ ok ]
+ * Starting networking ... *   lo ... [ ok ]
+ *   eth0 ...udhcpc: started, v1.38.0
+udhcpc: broadcasting discover
+udhcpc: broadcasting select for 10.177.214.181, server 10.177.214.1
+udhcpc: lease of 10.177.214.181 obtained from 10.177.214.1, lease time 3600
+ [ ok ]
+
+Welcome to Alpine Linux 3.25.0_alpha20261128 (edge)
+Kernel 7.0.0-1020-azure on x86_64 (/dev/console)
+
+az-selftest-7233 login: 

@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# `ariznodes` — control the ArizNodes bot. Installed to /usr/local/bin by install.sh.
+DIR="/opt/ariznodes"
+SVC=ariznodes
+case "${1:-help}" in
+  status)  systemctl status "$SVC" --no-pager -l; echo; systemctl is-active cloudflared 2>/dev/null | sed 's/^/cloudflared: /' ;;
+  start|stop|restart) systemctl "$1" "$SVC" && echo "ok: $1" ;;
+  logs)    journalctl -u "$SVC" -n "${2:-80}" --no-pager ;;
+  follow)  journalctl -u "$SVC" -f ;;
+  env)     "${EDITOR:-nano}" "$DIR/.env" && echo "Run: ariznodes restart" ;;
+  setup)   bash "$DIR/install.sh" --setup ;;
+  doctor)  bash "$DIR/install.sh" --doctor ;;
+  netfix)  bash "$DIR/netfix.sh" ;;
+  selftest) bash "$DIR/install.sh" --selftest ;;
+  nodes)   bash "$DIR/install.sh" --nodes ;;
+  create-node) bash "$DIR/install.sh" --create-node ;;
+  worker)  bash "$DIR/install.sh" --worker ;;
+  update-deps) "$DIR/venv/bin/pip" install -U -r "$DIR/requirements.txt" && systemctl restart "$SVC" ;;
+  web)     . "$DIR/.env" 2>/dev/null; echo "Local: http://localhost:${DASH_PORT:-8080}"; echo "Public: ${DASH_URL:-not set}" ;;
+  backup)  mkdir -p "$DIR/backups"; f="$DIR/backups/ariznodes-$(date +%F-%H%M).tar.gz"; tar -czf "$f" -C "$DIR" data .env && chmod 600 "$f" && echo "saved $f" ;;
+  uninstall) bash "$DIR/install.sh" --uninstall ;;
+  *) cat <<H
+ariznodes <command>
+  status | start | stop | restart | logs [n] | follow
+  env (edit settings) | setup (re-run questions) | doctor | selftest | nodes | create-node | netfix | web | backup | update-deps | uninstall
+H
+  ;;
+esac
