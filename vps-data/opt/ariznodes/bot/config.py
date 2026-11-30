@@ -45,6 +45,22 @@ def _ids(key: str) -> set[int]:
     return out
 
 
+def _clean_url(raw: str) -> str:
+    """Accepts sloppy input (markdown link, no scheme, trailing /callback or slash) and returns https://host[:port] or ''."""
+    import re
+    raw = (raw or "").strip().strip("\"'<>")
+    m = re.search(r"https?://[^\s)\]]+", raw)
+    if m:
+        raw = m.group(0)
+    elif raw:
+        raw = re.sub(r"^\[([^\]]*)\].*$", r"\1", raw).strip()
+        raw = ("http://" if raw.startswith(("localhost", "127.")) else "https://") + raw
+    raw = raw.split("#")[0].split("?")[0].rstrip("/")
+    if raw.endswith("/callback"):
+        raw = raw[: -len("/callback")]
+    return raw.rstrip("/") if re.fullmatch(r"https?://[A-Za-z0-9.-]+(:\d+)?(/[^\s]*)?", raw or "") else ""
+
+
 class Config:
     TOKEN = os.environ.get("DISCORD_TOKEN", "").strip()
     OWNER_IDS = _ids("OWNER_IDS")
@@ -56,7 +72,7 @@ class Config:
 
     WEB_HOST = os.environ.get("DASH_HOST", "127.0.0.1")
     WEB_PORT = _int("DASH_PORT", 8080)
-    DASH_URL = os.environ.get("DASH_URL", "").rstrip("/") or f"http://localhost:{_int('DASH_PORT', 8080)}"
+    DASH_URL = _clean_url(os.environ.get("DASH_URL", "")) or f"http://localhost:{_int('DASH_PORT', 8080)}"
     CLIENT_ID = os.environ.get("DISCORD_CLIENT_ID", "").strip()
     CLIENT_SECRET = os.environ.get("DISCORD_CLIENT_SECRET", "").strip()
 
