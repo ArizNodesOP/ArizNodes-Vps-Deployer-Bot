@@ -5439,4 +5439,53 @@
 2026-11-30T10:40:56.4129074Z            path: vps-data/opt/ariznodes/.env:5
 2026-11-30T10:40:56.4129341Z          - commit: d1d3a288b9d69bba8662368ab59a8631a91b818c
 2026-11-30T10:40:56.4129603Z            path: vps-data/opt/ariznodes/.env:5
-2026-11-30
+2026-11-30T10:40:56.4129856Z          - commit: e80fd59a250777aca99ffe19b028b31c3af5a5b6
+2026-11-30T10:40:56.4130104Z            path: vps-data/opt/ariznodes/.env:5
+2026-11-30T10:40:56.4130316Z     
+2026-11-30T10:40:56.4130706Z        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.
+2026-11-30T10:40:56.4131296Z        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3MoukCaZE2d6OYOh43jmamkxXZH
+2026-11-30T10:40:56.4131756Z     
+2026-11-30T10:40:56.4131905Z     
+2026-11-30T10:40:56.4132138Z       —— Discord Bot Token —————————————————————————————————
+2026-11-30T10:40:56.4132480Z        locations:
+2026-11-30T10:40:56.4132696Z          - commit: 4095693fb7b3f5cd4d2cf843811c5f8633e341f8
+2026-11-30T10:40:56.4132958Z            path: vps-data/opt/ariznodes/.env:5
+2026-11-30T10:40:56.4133222Z          - commit: eee327276537176f443c3549068d59b8d5e5518f
+2026-11-30T10:40:56.4133487Z            path: vps-data/opt/ariznodes/.env:5
+2026-11-30T10:40:56.4133707Z     
+2026-11-30T10:40:56.4133959Z        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.
+2026-11-30T10:40:56.4134532Z        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3MoxSlFNvjHQUuWIGqiE9yftJ7N
+2026-11-30T10:40:56.4134981Z     
+2026-11-30T10:40:56.4135128Z     
+2026-11-30T10:40:56.4135363Z       —— DeepSeek API Key ——————————————————————————————————
+2026-11-30T10:40:56.4135614Z        locations:
+2026-11-30T10:40:56.4135813Z          - commit: eee327276537176f443c3549068d59b8d5e5518f
+2026-11-30T10:40:56.4136224Z            path: vps-data/opt/ariznodes/.env:53
+2026-11-30T10:40:56.4136517Z          - commit: 2b06c185eb1e91476030a50e496533516df8a539
+2026-11-30T10:40:56.4136770Z            path: vps-data/opt/ariznodes/.env:54
+2026-11-30T10:40:56.4137025Z          - commit: 4095693fb7b3f5cd4d2cf843811c5f8633e341f8
+2026-11-30T10:40:56.4137276Z            path: vps-data/opt/ariznodes/.env:54
+2026-11-30T10:40:56.4137486Z     
+2026-11-30T10:40:56.4137730Z        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.
+2026-11-30T10:40:56.4138288Z        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3Mow5l3jAWbU9pgEhzajDO5fFHF
+2026-11-30T10:40:56.4138722Z     
+2026-11-30T10:40:56.4138803Z 
+2026-11-30T10:40:56.4138806Z 
+2026-11-30T10:40:56.4138880Z )
+2026-11-30T10:40:56.4139177Z error: failed to push some refs to 'https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot'
+2026-11-30T10:41:13.7573768Z Backup pushed to main
+2026-11-30T10:46:13.7677195Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-11-30T10:46:16.4858747Z WARNING: files over 90 MB were NOT saved:
+2026-11-30T10:46:16.4876411Z /var/snap/lxd/common/lxd/disks/default.img
+2026-11-30T10:46:16.4876960Z /var/snap/lxd/common/lxd/images/12a0de07e1683f41b169af0612897eae462efdeb84322281e91724c97e32fe0d.rootfs
+2026-11-30T10:46:16.4877538Z /var/snap/lxd/common/lxd/images/8ad2278716f326c8d5151cda64760ac5d4bb022c0e1e018b05dd2e55272ddde0.rootfs
+2026-11-30T10:46:18.5113919Z Backup pushed to main
+2026-11-30T10:51:18.5217382Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-11-30T10:51:21.2591068Z WARNING: files over 90 MB were NOT saved:
+2026-11-30T10:51:21.2612319Z /var/snap/lxd/common/lxd/disks/default.img
+2026-11-30T10:51:21.2612856Z /var/snap/lxd/common/lxd/images/12a0de07e1683f41b169af0612897eae462efdeb84322281e91724c97e32fe0d.rootfs
+2026-11-30T10:51:21.2613445Z /var/snap/lxd/common/lxd/images/8ad2278716f326c8d5151cda64760ac5d4bb022c0e1e018b05dd2e55272ddde0.rootfs
+2026-11-30T10:51:23.2521568Z Backup pushed to main
+2026-11-30T10:56:23.2625621Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-11-30T10:56:25.9710311Z WARNING: files over 90 MB were NOT saved:
+2026-11-30T10:56:25.9731056Z /var/snap/lxd/common/lx
