@@ -24,3 +24,15 @@
 2026-11-30 09:25:05,782 INFO    ariznodes.ai: AI training complete: 53 files, 354 chunks in 0.11s • DeepSeek key: set
 2026-11-30 09:25:05,782 INFO    ariznodes: Dashboard listening on http://127.0.0.1:8080
 2026-11-30 09:25:08,642 INFO    ariznodes: Logged in as VeloCloud V7#4924 (1576885516073435177) • 0 guilds • V7.0.0
+2026-11-30 09:29:03,635 WARNING discord.client: PyNaCl is not installed, voice will NOT be supported
+2026-11-30 09:29:03,635 WARNING discord.client: davey is not installed, voice will NOT be supported
+2026-11-30 09:29:04,091 INFO    ariznodes.ai: AI training started (indexing bot, website and install.sh)…
+2026-11-30 09:29:04,248 INFO    ariznodes.ai: AI training complete: 53 files, 354 chunks in 0.12s • DeepSeek key: set
+2026-11-30 09:29:04,249 INFO    ariznodes: Dashboard listening on http://127.0.0.1:8080
+2026-11-30 09:29:07,047 INFO    ariznodes: Logged in as VeloCloud V7#4924 (1576885516073435177) • 0 guilds • V7.0.0
+2026-11-30 09:29:15,265 WARNING discord.client: PyNaCl is not installed, voice will NOT be supported
+2026-11-30 09:29:15,265 WARNING discord.client: davey is not installed, voice will NOT be supported
+2026-11-30 09:29:15,747 INFO    ariznodes.ai: AI training started (indexing bot, website and install.sh)…
+2026-11-30 09:29:15,901 INFO    ariznodes.ai: AI training complete: 53 files, 354 chunks in 0.11s • DeepSeek key: set
+2026-11-30 09:29:15,901 INFO    ariznodes: Dashboard listening on http://127.0.0.1:8080
+2026-11-30 09:30:07,219 INFO    ariznodes: Logged in as VeloCloud V7#4924 (1576885516073435177) • 0 guilds • V7.0.0
