@@ -66,3 +66,5 @@ Traceback (most recent call last):
     if view is not MISSING and not view.is_finished():
                                    ^^^^^^^^^^^^^^^^
 AttributeError: 'NoneType' object has no attribute 'is_finished'
+2026-11-30 10:41:53,949 WARNING discord.client: PyNaCl is not installed, voice will NOT be supported
+2026-11-30 10:41:53,949 WARNING discord.client: davey is not installed, voice will NOT be supported
