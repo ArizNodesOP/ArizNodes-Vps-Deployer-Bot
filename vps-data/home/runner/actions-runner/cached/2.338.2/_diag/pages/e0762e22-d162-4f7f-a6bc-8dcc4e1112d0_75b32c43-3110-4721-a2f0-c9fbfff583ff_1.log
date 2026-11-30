@@ -1061,4 +1061,329 @@
 2026-11-30T09:25:50.5981751Z 
 2026-11-30T09:25:50.5981825Z     
 2026-11-30T09:25:50.5982002Z      (?) Learn how to resolve a blocked push
-2026-11-30T09:25:50.5982667Z      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-
+2026-11-30T09:25:50.5982667Z      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push
+2026-11-30T09:25:50.5983299Z     
+2026-11-30T09:25:50.5983446Z     
+2026-11-30T09:25:50.5983675Z       —— Discord Bot Token —————————————————————————————————
+2026-11-30T09:25:50.5983922Z        locations:
+2026-11-30T09:25:50.5984135Z          - commit: 4095693fb7b3f5cd4d2cf843811c5f8633e341f8
+2026-11-30T09:25:50.5984550Z            path: vps-data/opt/ariznodes/.env:5
+2026-11-30T09:25:50.5984770Z     
+2026-11-30T09:25:50.5985024Z        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.
+2026-11-30T09:25:50.5985580Z        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3MoxSlFNvjHQUuWIGqiE9yftJ7N
+2026-11-30T09:25:50.5986184Z     
+2026-11-30T09:25:50.5986371Z     
+2026-11-30T09:25:50.5986599Z       —— Discord Bot Token —————————————————————————————————
+2026-11-30T09:25:50.5986839Z        locations:
+2026-11-30T09:25:50.5987043Z          - commit: 2b06c185eb1e91476030a50e496533516df8a539
+2026-11-30T09:25:50.5987417Z            path: vps-data/opt/ariznodes/.env:5
+2026-11-30T09:25:50.5987735Z          - commit: d1d3a288b9d69bba8662368ab59a8631a91b818c
+2026-11-30T09:25:50.5988121Z            path: vps-data/opt/ariznodes/.env:5
+2026-11-30T09:25:50.5988509Z          - commit: e80fd59a250777aca99ffe19b028b31c3af5a5b6
+2026-11-30T09:25:50.5988903Z            path: vps-data/opt/ariznodes/.env:5
+2026-11-30T09:25:50.5989217Z     
+2026-11-30T09:25:50.5989589Z        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.
+2026-11-30T09:25:50.5990180Z        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3MoukCaZE2d6OYOh43jmamkxXZH
+2026-11-30T09:25:50.5990625Z     
+2026-11-30T09:25:50.5990772Z     
+2026-11-30T09:25:50.5991000Z       —— DeepSeek API Key ——————————————————————————————————
+2026-11-30T09:25:50.5991245Z        locations:
+2026-11-30T09:25:50.5991446Z          - commit: 2b06c185eb1e91476030a50e496533516df8a539
+2026-11-30T09:25:50.5991725Z            path: vps-data/opt/ariznodes/.env:54
+2026-11-30T09:25:50.5991984Z          - commit: 4095693fb7b3f5cd4d2cf843811c5f8633e341f8
+2026-11-30T09:25:50.5992234Z            path: vps-data/opt/ariznodes/.env:54
+2026-11-30T09:25:50.5992449Z     
+2026-11-30T09:25:50.5992691Z        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.
+2026-11-30T09:25:50.5993228Z        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3Mow5l3jAWbU9pgEhzajDO5fFHF
+2026-11-30T09:25:50.5993662Z     
+2026-11-30T09:25:50.5993750Z 
+2026-11-30T09:25:50.5993754Z 
+2026-11-30T09:25:50.5993822Z )
+2026-11-30T09:25:50.5994116Z error: failed to push some refs to 'https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot'
+2026-11-30T09:25:55.8369101Z Push failed after retries; will retry next cycle.
+2026-11-30T09:30:55.8472712Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-11-30T09:30:58.6329747Z WARNING: files over 90 MB were NOT saved:
+2026-11-30T09:30:58.6349671Z /var/snap/lxd/common/lxd/disks/default.img
+2026-11-30T09:30:58.6350400Z /var/snap/lxd/common/lxd/images/12a0de07e1683f41b169af0612897eae462efdeb84322281e91724c97e32fe0d.rootfs
+2026-11-30T09:31:08.5059785Z remote: error: GH013: Repository rule violations found for refs/heads/main.        
+2026-11-30T09:31:08.5060393Z remote: 
+2026-11-30T09:31:08.5060594Z remote: - GITHUB PUSH PROTECTION        
+2026-11-30T09:31:08.5061110Z remote:   —————————————————————————————————————————        
+2026-11-30T09:31:08.5061462Z remote:     Resolve the following violations before pushing again        
+2026-11-30T09:31:08.5061766Z remote: 
+2026-11-30T09:31:08.5061961Z remote:     - Push cannot contain secrets        
+2026-11-30T09:31:08.5062200Z remote: 
+2026-11-30T09:31:08.5062358Z remote:             
+2026-11-30T09:31:08.5062588Z remote:      (?) Learn how to resolve a blocked push        
+2026-11-30T09:31:08.5063374Z remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push        
+2026-11-30T09:31:08.5064797Z remote:             
+2026-11-30T09:31:08.5065050Z remote:             
+2026-11-30T09:31:08.5065470Z remote:       —— Discord Bot Token —————————————————————————————————        
+2026-11-30T09:31:08.5066210Z remote:        locations:        
+2026-11-30T09:31:08.5066555Z remote:          - blob id: 3aa27cd850a97a9187980689be9a0f659bafa996        
+2026-11-30T09:31:08.5066907Z remote:          - blob id: 47a7c4a9b7928ede7bded23790937322092193fb        
+2026-11-30T09:31:08.5067186Z remote:             
+2026-11-30T09:31:08.5067499Z remote:        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.        
+2026-11-30T09:31:08.5068168Z remote:        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3MoxSlFNvjHQUuWIGqiE9yftJ7N        
+2026-11-30T09:31:08.5068686Z remote:             
+2026-11-30T09:31:08.5068854Z remote:             
+2026-11-30T09:31:08.5069150Z remote:       —— Discord Bot Token —————————————————————————————————        
+2026-11-30T09:31:08.5069439Z remote:        locations:        
+2026-11-30T09:31:08.5069709Z remote:          - blob id: 0042efdbe5ba3a9f38f8945861c9f25989ca9767        
+2026-11-30T09:31:08.5070059Z remote:          - blob id: bf1bd05a046f6d84c6e73dd724476317112e9ac9        
+2026-11-30T09:31:08.5070385Z remote:          - blob id: c2e08e1d99738881d95902fad05b3e5d03dfdbbd        
+2026-11-30T09:31:08.5070656Z remote:             
+2026-11-30T09:31:08.5070957Z remote:        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.        
+2026-11-30T09:31:08.5071615Z remote:        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3MoukCaZE2d6OYOh43jmamkxXZH        
+2026-11-30T09:31:08.5072118Z remote:             
+2026-11-30T09:31:08.5072293Z remote:             
+2026-11-30T09:31:08.5072582Z remote:       —— DeepSeek API Key ——————————————————————————————————        
+2026-11-30T09:31:08.5072865Z remote:        locations:        
+2026-11-30T09:31:08.5073158Z remote:          - blob id: 47a7c4a9b7928ede7bded23790937322092193fb        
+2026-11-30T09:31:08.5073510Z remote:          - blob id: 0042efdbe5ba3a9f38f8945861c9f25989ca9767        
+2026-11-30T09:31:08.5073865Z remote:          - blob id: 3aa27cd850a97a9187980689be9a0f659bafa996        
+2026-11-30T09:31:08.5074146Z remote:             
+2026-11-30T09:31:08.5074463Z remote:        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.        
+2026-11-30T09:31:08.5075080Z remote:        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3Mow5l3jAWbU9pgEhzajDO5fFHF        
+2026-11-30T09:31:08.5075563Z remote:             
+2026-11-30T09:31:08.5075734Z remote:             
+2026-11-30T09:31:08.5076162Z remote:     ——[ WARNING ]—————————————————————————————————————————        
+2026-11-30T09:31:08.5076591Z remote:      Scan incomplete: This push was large and we didn't finish on time.        
+2026-11-30T09:31:08.5076962Z remote:      It can still contain undetected secrets.        
+2026-11-30T09:31:08.5077221Z remote:             
+2026-11-30T09:31:08.5077516Z remote:      (?) Use the following command to find the path of the detected secret(s):        
+2026-11-30T09:31:08.5077908Z remote:          git rev-list --objects --all | grep blobid        
+2026-11-30T09:31:08.5078276Z remote:     ——————————————————————————————————————————————————————        
+2026-11-30T09:31:08.5078537Z remote: 
+2026-11-30T09:31:08.5078701Z remote: 
+2026-11-30T09:31:08.5078931Z To https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot
+2026-11-30T09:31:08.5079360Z  ! [remote rejected] HEAD -> main (error: GH013: Repository rule violations found for refs/heads/main.
+2026-11-30T09:31:08.5079651Z 
+2026-11-30T09:31:08.5079734Z - GITHUB PUSH PROTECTION
+2026-11-30T09:31:08.5080122Z   —————————————————————————————————————————
+2026-11-30T09:31:08.5080398Z     Resolve the following violations before pushing again
+2026-11-30T09:31:08.5080577Z 
+2026-11-30T09:31:08.5080675Z     - Push cannot contain secrets
+2026-11-30T09:31:08.5080809Z 
+2026-11-30T09:31:08.5080881Z     
+2026-11-30T09:31:08.5081061Z      (?) Learn how to resolve a blocked push
+2026-11-30T09:31:08.5081833Z      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push
+2026-11-30T09:31:08.5082749Z     
+2026-11-30T09:31:08.5082960Z     
+2026-11-30T09:31:08.5083299Z       —— Discord Bot Token —————————————————————————————————
+2026-11-30T09:31:08.5083664Z        locations:
+2026-11-30T09:31:08.5083982Z          - blob id: 3aa27cd850a97a9187980689be9a0f659bafa996
+2026-11-30T09:31:08.5084403Z          - blob id: 47a7c4a9b7928ede7bded23790937322092193fb
+2026-11-30T09:31:08.5084784Z     
+2026-11-30T09:31:08.5085164Z        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.
+2026-11-30T09:31:08.5085857Z        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3MoxSlFNvjHQUuWIGqiE9yftJ7N
+2026-11-30T09:31:08.5086504Z     
+2026-11-30T09:31:08.5086659Z     
+2026-11-30T09:31:08.5086923Z       —— Discord Bot Token —————————————————————————————————
+2026-11-30T09:31:08.5087164Z        locations:
+2026-11-30T09:31:08.5087374Z          - blob id: 0042efdbe5ba3a9f38f8945861c9f25989ca9767
+2026-11-30T09:31:08.5087647Z          - blob id: bf1bd05a046f6d84c6e73dd724476317112e9ac9
+2026-11-30T09:31:08.5087911Z          - blob id: c2e08e1d99738881d95902fad05b3e5d03dfdbbd
+2026-11-30T09:31:08.5088139Z     
+2026-11-30T09:31:08.5088387Z        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.
+2026-11-30T09:31:08.5088926Z        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3MoukCaZE2d6OYOh43jmamkxXZH
+2026-11-30T09:31:08.5089366Z     
+2026-11-30T09:31:08.5089522Z     
+2026-11-30T09:31:08.5089742Z       —— DeepSeek API Key ——————————————————————————————————
+2026-11-30T09:31:08.5089977Z        locations:
+2026-11-30T09:31:08.5090176Z          - blob id: 47a7c4a9b7928ede7bded23790937322092193fb
+2026-11-30T09:31:08.5090451Z          - blob id: 0042efdbe5ba3a9f38f8945861c9f25989ca9767
+2026-11-30T09:31:08.5090712Z          - blob id: 3aa27cd850a97a9187980689be9a0f659bafa996
+2026-11-30T09:31:08.5090936Z     
+2026-11-30T09:31:08.5091169Z        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.
+2026-11-30T09:31:08.5091700Z        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3Mow5l3jAWbU9pgEhzajDO5fFHF
+2026-11-30T09:31:08.5092136Z     
+2026-11-30T09:31:08.5092277Z     
+2026-11-30T09:31:08.5092504Z     ——[ WARNING ]—————————————————————————————————————————
+2026-11-30T09:31:08.5092819Z      Scan incomplete: This push was large and we didn't finish on time.
+2026-11-30T09:31:08.5093141Z      It can still contain undetected secrets.
+2026-11-30T09:31:08.5093369Z     
+2026-11-30T09:31:08.5093602Z      (?) Use the following command to find the path of the detected secret(s):
+2026-11-30T09:31:08.5093923Z          git rev-list --objects --all | grep blobid
+2026-11-30T09:31:08.5094228Z     ——————————————————————————————————————————————————————
+2026-11-30T09:31:08.5094391Z 
+2026-11-30T09:31:08.5094395Z 
+2026-11-30T09:31:08.5094462Z )
+2026-11-30T09:31:08.5094765Z error: failed to push some refs to 'https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot'
+2026-11-30T09:31:21.6437175Z remote: error: GH013: Repository rule violations found for refs/heads/main.        
+2026-11-30T09:31:21.6437771Z remote: 
+2026-11-30T09:31:21.6438038Z remote: - GITHUB PUSH PROTECTION        
+2026-11-30T09:31:21.6438691Z remote:   —————————————————————————————————————————        
+2026-11-30T09:31:21.6439177Z remote:     Resolve the following violations before pushing again        
+2026-11-30T09:31:21.6440053Z remote: 
+2026-11-30T09:31:21.6440310Z remote:     - Push cannot contain secrets        
+2026-11-30T09:31:21.6440635Z remote: 
+2026-11-30T09:31:21.6440796Z remote:             
+2026-11-30T09:31:21.6441033Z remote:      (?) Learn how to resolve a blocked push        
+2026-11-30T09:31:21.6441988Z remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push        
+2026-11-30T09:31:21.6443051Z remote:             
+2026-11-30T09:31:21.6443291Z remote:             
+2026-11-30T09:31:21.6443727Z remote:       —— Discord Bot Token —————————————————————————————————        
+2026-11-30T09:31:21.6444163Z remote:        locations:        
+2026-11-30T09:31:21.6444610Z remote:          - commit: 4095693fb7b3f5cd4d2cf843811c5f8633e341f8        
+2026-11-30T09:31:21.6445006Z remote:            path: vps-data/opt/ariznodes/.env:5        
+2026-11-30T09:31:21.6445341Z remote:          - commit: eee327276537176f443c3549068d59b8d5e5518f        
+2026-11-30T09:31:21.6445653Z remote:            path: vps-data/opt/ariznodes/.env:5        
+2026-11-30T09:31:21.6445900Z remote:             
+2026-11-30T09:31:21.6446389Z remote:        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.        
+2026-11-30T09:31:21.6447062Z remote:        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3MoxSlFNvjHQUuWIGqiE9yftJ7N        
+2026-11-30T09:31:21.6447556Z remote:             
+2026-11-30T09:31:21.6447734Z remote:             
+2026-11-30T09:31:21.6448034Z remote:       —— Discord Bot Token —————————————————————————————————        
+2026-11-30T09:31:21.6448326Z remote:        locations:        
+2026-11-30T09:31:21.6448601Z remote:          - commit: 2b06c185eb1e91476030a50e496533516df8a539        
+2026-11-30T09:31:21.6448919Z remote:            path: vps-data/opt/ariznodes/.env:5        
+2026-11-30T09:31:21.6449244Z remote:          - commit: d1d3a288b9d69bba8662368ab59a8631a91b818c        
+2026-11-30T09:31:21.6449557Z remote:            path: vps-data/opt/ariznodes/.env:5        
+2026-11-30T09:31:21.6449864Z remote:          - commit: e80fd59a250777aca99ffe19b028b31c3af5a5b6        
+2026-11-30T09:31:21.6450164Z remote:            path: vps-data/opt/ariznodes/.env:5        
+2026-11-30T09:31:21.6450411Z remote:             
+2026-11-30T09:31:21.6450716Z remote:        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.        
+2026-11-30T09:31:21.6451351Z remote:        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3MoukCaZE2d6OYOh43jmamkxXZH        
+2026-11-30T09:31:21.6451865Z remote:             
+2026-11-30T09:31:21.6452043Z remote:             
+2026-11-30T09:31:21.6452338Z remote:       —— DeepSeek API Key ——————————————————————————————————        
+2026-11-30T09:31:21.6452637Z remote:        locations:        
+2026-11-30T09:31:21.6453065Z remote:          - commit: eee327276537176f443c3549068d59b8d5e5518f        
+2026-11-30T09:31:21.6453394Z remote:            path: vps-data/opt/ariznodes/.env:53        
+2026-11-30T09:31:21.6453717Z remote:          - commit: 2b06c185eb1e91476030a50e496533516df8a539        
+2026-11-30T09:31:21.6454038Z remote:            path: vps-data/opt/ariznodes/.env:54        
+2026-11-30T09:31:21.6454475Z remote:          - commit: 4095693fb7b3f5cd4d2cf843811c5f8633e341f8        
+2026-11-30T09:31:21.6454788Z remote:            path: vps-data/opt/ariznodes/.env:54        
+2026-11-30T09:31:21.6455039Z remote:             
+2026-11-30T09:31:21.6455351Z remote:        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.        
+2026-11-30T09:31:21.6455968Z remote:        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3Mow5l3jAWbU9pgEhzajDO5fFHF        
+2026-11-30T09:31:21.6456621Z remote:             
+2026-11-30T09:31:21.6456807Z remote: 
+2026-11-30T09:31:21.6456966Z remote: 
+2026-11-30T09:31:21.6457207Z To https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot
+2026-11-30T09:31:21.6457636Z  ! [remote rejected] HEAD -> main (error: GH013: Repository rule violations found for refs/heads/main.
+2026-11-30T09:31:21.6457925Z 
+2026-11-30T09:31:21.6458020Z - GITHUB PUSH PROTECTION
+2026-11-30T09:31:21.6458266Z   —————————————————————————————————————————
+2026-11-30T09:31:21.6458533Z     Resolve the following violations before pushing again
+2026-11-30T09:31:21.6458713Z 
+2026-11-30T09:31:21.6458805Z     - Push cannot contain secrets
+2026-11-30T09:31:21.6458949Z 
+2026-11-30T09:31:21.6459065Z     
+2026-11-30T09:31:21.6459305Z      (?) Learn how to resolve a blocked push
+2026-11-30T09:31:21.6460357Z      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push
+2026-11-30T09:31:21.6461388Z     
+2026-11-30T09:31:21.6461618Z     
+2026-11-30T09:31:21.6461959Z       —— Discord Bot Token —————————————————————————————————
+2026-11-30T09:31:21.6462295Z        locations:
+2026-11-30T09:31:21.6462507Z          - commit: 4095693fb7b3f5cd4d2cf843811c5f8633e341f8
+2026-11-30T09:31:21.6462783Z            path: vps-data/opt/ariznodes/.env:5
+2026-11-30T09:31:21.6463059Z          - commit: eee327276537176f443c3549068d59b8d5e5518f
+2026-11-30T09:31:21.6463309Z            path: vps-data/opt/ariznodes/.env:5
+2026-11-30T09:31:21.6463523Z     
+2026-11-30T09:31:21.6463833Z        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.
+2026-11-30T09:31:21.6464553Z        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3MoxSlFNvjHQUuWIGqiE9yftJ7N
+2026-11-30T09:31:21.6465047Z     
+2026-11-30T09:31:21.6465198Z     
+2026-11-30T09:31:21.6465436Z       —— Discord Bot Token —————————————————————————————————
+2026-11-30T09:31:21.6465683Z        locations:
+2026-11-30T09:31:21.6465898Z          - commit: 2b06c185eb1e91476030a50e496533516df8a539
+2026-11-30T09:31:21.6466305Z            path: vps-data/opt/ariznodes/.env:5
+2026-11-30T09:31:21.6466562Z          - commit: d1d3a288b9d69bba8662368ab59a8631a91b818c
+2026-11-30T09:31:21.6466813Z            path: vps-data/opt/ariznodes/.env:5
+2026-11-30T09:31:21.6467065Z          - commit: e80fd59a250777aca99ffe19b028b31c3af5a5b6
+2026-11-30T09:31:21.6467321Z            path: vps-data/opt/ariznodes/.env:5
+2026-11-30T09:31:21.6467540Z     
+2026-11-30T09:31:21.6467819Z        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.
+2026-11-30T09:31:21.6468378Z        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3MoukCaZE2d6OYOh43jmamkxXZH
+2026-11-30T09:31:21.6468819Z     
+2026-11-30T09:31:21.6468966Z     
+2026-11-30T09:31:21.6469192Z       —— DeepSeek API Key ——————————————————————————————————
+2026-11-30T09:31:21.6469430Z        locations:
+2026-11-30T09:31:21.6469773Z          - commit: eee327276537176f443c3549068d59b8d5e5518f
+2026-11-30T09:31:21.6470029Z            path: vps-data/opt/ariznodes/.env:53
+2026-11-30T09:31:21.6470282Z          - commit: 2b06c185eb1e91476030a50e496533516df8a539
+2026-11-30T09:31:21.6470543Z            path: vps-data/opt/ariznodes/.env:54
+2026-11-30T09:31:21.6470796Z          - commit: 4095693fb7b3f5cd4d2cf843811c5f8633e341f8
+2026-11-30T09:31:21.6471151Z            path: vps-data/opt/ariznodes/.env:54
+2026-11-30T09:31:21.6471370Z     
+2026-11-30T09:31:21.6471614Z        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.
+2026-11-30T09:31:21.6472154Z        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3Mow5l3jAWbU9pgEhzajDO5fFHF
+2026-11-30T09:31:21.6472622Z     
+2026-11-30T09:31:21.6472719Z 
+2026-11-30T09:31:21.6472723Z 
+2026-11-30T09:31:21.6472790Z )
+2026-11-30T09:31:21.6473089Z error: failed to push some refs to 'https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot'
+2026-11-30T09:31:35.5382308Z remote: error: GH013: Repository rule violations found for refs/heads/main.        
+2026-11-30T09:31:35.5382832Z remote: 
+2026-11-30T09:31:35.5383035Z remote: - GITHUB PUSH PROTECTION        
+2026-11-30T09:31:35.5383537Z remote:   —————————————————————————————————————————        
+2026-11-30T09:31:35.5383925Z remote:     Resolve the following violations before pushing again        
+2026-11-30T09:31:35.5384222Z remote: 
+2026-11-30T09:31:35.5384447Z remote:     - Push cannot contain secrets        
+2026-11-30T09:31:35.5384695Z remote: 
+2026-11-30T09:31:35.5384851Z remote:             
+2026-11-30T09:31:35.5385076Z remote:      (?) Learn how to resolve a blocked push        
+2026-11-30T09:31:35.5386360Z remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push        
+2026-11-30T09:31:35.5387405Z remote:             
+2026-11-30T09:31:35.5387661Z remote:             
+2026-11-30T09:31:35.5388066Z remote:       —— Discord Bot Token —————————————————————————————————        
+2026-11-30T09:31:35.5388485Z remote:        locations:        
+2026-11-30T09:31:35.5388866Z remote:          - commit: 4095693fb7b3f5cd4d2cf843811c5f8633e341f8        
+2026-11-30T09:31:35.5389353Z remote:            path: vps-data/opt/ariznodes/.env:5        
+2026-11-30T09:31:35.5389818Z remote:          - commit: eee327276537176f443c3549068d59b8d5e5518f        
+2026-11-30T09:31:35.5390299Z remote:            path: vps-data/opt/ariznodes/.env:5        
+2026-11-30T09:31:35.5390660Z remote:             
+2026-11-30T09:31:35.5391111Z remote:        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.        
+2026-11-30T09:31:35.5392092Z remote:        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3MoxSlFNvjHQUuWIGqiE9yftJ7N        
+2026-11-30T09:31:35.5392852Z remote:             
+2026-11-30T09:31:35.5393099Z remote:             
+2026-11-30T09:31:35.5393525Z remote:       —— Discord Bot Token —————————————————————————————————        
+2026-11-30T09:31:35.5393949Z remote:        locations:        
+2026-11-30T09:31:35.5394336Z remote:          - commit: 2b06c185eb1e91476030a50e496533516df8a539        
+2026-11-30T09:31:35.5394807Z remote:            path: vps-data/opt/ariznodes/.env:5        
+2026-11-30T09:31:35.5395272Z remote:          - commit: d1d3a288b9d69bba8662368ab59a8631a91b818c        
+2026-11-30T09:31:35.5395740Z remote:            path: vps-data/opt/ariznodes/.env:5        
+2026-11-30T09:31:35.5396367Z remote:          - commit: e80fd59a250777aca99ffe19b028b31c3af5a5b6        
+2026-11-30T09:31:35.5396860Z remote:            path: vps-data/opt/ariznodes/.env:5        
+2026-11-30T09:31:35.5397226Z remote:             
+2026-11-30T09:31:35.5397633Z remote:        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.        
+2026-11-30T09:31:35.5398571Z remote:        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3MoukCaZE2d6OYOh43jmamkxXZH        
+2026-11-30T09:31:35.5399728Z remote:             
+2026-11-30T09:31:35.5399940Z remote:             
+2026-11-30T09:31:35.5400396Z remote:       —— DeepSeek API Key ——————————————————————————————————        
+2026-11-30T09:31:35.5400951Z remote:        locations:        
+2026-11-30T09:31:35.5401314Z remote:          - commit: eee327276537176f443c3549068d59b8d5e5518f        
+2026-11-30T09:31:35.5401806Z remote:            path: vps-data/opt/ariznodes/.env:53        
+2026-11-30T09:31:35.5402297Z remote:          - commit: 2b06c185eb1e91476030a50e496533516df8a539        
+2026-11-30T09:31:35.5402764Z remote:            path: vps-data/opt/ariznodes/.env:54        
+2026-11-30T09:31:35.5403194Z remote:          - commit: 4095693fb7b3f5cd4d2cf843811c5f8633e341f8        
+2026-11-30T09:31:35.5403642Z remote:            path: vps-data/opt/ariznodes/.env:54        
+2026-11-30T09:31:35.5403977Z remote:             
+2026-11-30T09:31:35.5404461Z remote:        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.        
+2026-11-30T09:31:35.5405439Z remote:        https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot/security/secret-scanning/unblock-secret/3Mow5l3jAWbU9pgEhzajDO5fFHF        
+2026-11-30T09:31:35.5406296Z remote:             
+2026-11-30T09:31:35.5406525Z remote: 
+2026-11-30T09:31:35.5406752Z remote: 
+2026-11-30T09:31:35.5406978Z To https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot
+2026-11-30T09:31:35.5407398Z  ! [remote rejected] HEAD -> main (error: GH013: Repository rule violations found for refs/heads/main.
+2026-11-30T09:31:35.5407692Z 
+2026-11-30T09:31:35.5407779Z - GITHUB PUSH PROTECTION
+2026-11-30T09:31:35.5408032Z   —————————————————————————————————————————
+2026-11-30T09:31:35.5408320Z     Resolve the following violations before pushing again
+2026-11-30T09:31:35.5408509Z 
+2026-11-30T09:31:35.5408601Z     - Push cannot contain secrets
+2026-11-30T09:31:35.5408750Z 
+2026-11-30T09:31:35.5408815Z     
+2026-11-30T09:31:35.5408989Z      (?) Learn how to resolve a blocked push
+2026-11-30T09:31:35.5409649Z      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push
+2026-11-30T09:31:35.5410270Z     
+2026-11-30T09:31:35.5410422Z     
+2026-11-30T09:31:35.5410654Z       —— Discord Bot Token —————————————————————————————————
+2026-11-30T09:31:35.5410919Z        locations:
+2026-11-30T09:31:35.5411138Z          - commit: 4095693fb7b3f5cd4d2cf843811c5f8633e341f8
+2026-11-30T09:31:35.5411516Z            path: vps-data/opt/ariznodes/.env:5
+2026-11-30T09:31:35.5411864Z          - commit: eee327276537176f443c3549068d59b8d5e5518f
+2026-11-30T09:31:35.5412207Z            path: vps-data/opt/ariznodes/.env:5
+2026-11-30T09:31:3

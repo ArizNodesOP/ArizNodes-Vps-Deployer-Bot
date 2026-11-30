@@ -1,0 +1,280 @@
+systemd 249.11-0ubuntu3.23 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY -P11KIT -QRENCODE +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+Detected virtualization lxc.
+Detected architecture x86-64.
+
+Welcome to Ubuntu 22.04.5 LTS!
+
+Initializing machine ID from random generator.
+Configuration file /run/systemd/system/netplan-ovs-cleanup.service is marked world-inaccessible. This has no effect as configuration data is accessible via APIs without restrictions. Proceeding anyway.
+/lib/systemd/system/snapd.service:23: Unknown key name 'RestartMode' in section 'Service', ignoring.
+Queued start job for default target Graphical Interface.
+[  OK  ] Created slice Slice /system/modprobe.
+[  OK  ] Created slice User and Session Slice.
+[  OK  ] Started Forward Password Requests to Wall Directory Watch.
+[UNSUPP] Starting of Arbitrary Executable Fi…ystem Automount Point unsupported.
+[  OK  ] Reached target Slice Units.
+[  OK  ] Reached target Mounting snaps.
+[  OK  ] Reached target Swaps.
+[  OK  ] Reached target Local Verity Protected Volumes.
+[  OK  ] Listening on Device-mapper event daemon FIFOs.
+[  OK  ] Listening on LVM2 poll daemon socket.
+[  OK  ] Listening on Syslog Socket.
+[  OK  ] Listening on initctl Compatibility Named Pipe.
+[  OK  ] Listening on Journal Socket (/dev/log).
+[  OK  ] Listening on Journal Socket.
+[  OK  ] Listening on Network Service Netlink Socket.
+[  OK  ] Listening on udev Control Socket.
+[  OK  ] Listening on udev Kernel Socket.
+         Starting Journal Service...
+         Starting Set the console keyboard layout...
+         Starting Load Kernel Module configfs...
+         Starting Load Kernel Module drm...
+         Starting Load Kernel Module efi_pstore...
+         Starting Load Kernel Module fuse...
+         Starting Remount Root and Kernel File Systems...
+         Starting Apply Kernel Variables...
+         Starting Coldplug All udev Devices...
+modprobe@configfs.service: Deactivated successfully.
+[  OK  ] Finished Load Kernel Module configfs.
+modprobe@drm.service: Deactivated successfully.
+[  OK  ] Finished Load Kernel Module drm.
+modprobe@efi_pstore.service: Deactivated successfully.
+[  OK  ] Finished Load Kernel Module efi_pstore.
+modprobe@fuse.service: Deactivated successfully.
+[  OK  ] Finished Load Kernel Module fuse.
+[  OK  ] Finished Remount Root and Kernel File Systems.
+         Starting Create System Users...
+[  OK  ] Started Journal Service.
+[  OK  ] Finished Apply Kernel Variables.
+         Starting Flush Journal to Persistent Storage...
+[  OK  ] Finished Create System Users.
+         Starting Create Static Device Nodes in /dev...
+[  OK  ] Finished Set the console keyboard layout.
+[  OK  ] Finished Create Static Device Nodes in /dev.
+[  OK  ] Reached target Preparation for Local File Systems.
+         Mounting Mount unit for core22, revision 2987...
+         Mounting Mount unit for lxd, revision 41283...
+         Mounting Mount unit for snapd, revision 28332...
+         Starting Rule-based Manager for Device Events and Files...
+[  OK  ] Finished Flush Journal to Persistent Storage.
+[  OK  ] Mounted Mount unit for core22, revision 2987.
+[  OK  ] Mounted Mount unit for snapd, revision 28332.
+[  OK  ] Mounted Mount unit for lxd, revision 41283.
+[  OK  ] Reached target Mounted snaps.
+[  OK  ] Reached target Local File Systems.
+         Starting Load AppArmor profiles...
+         Starting Set console font and keymap...
+         Starting Create final runtime dir for shutdown pivot root...
+         Starting Tell Plymouth To Write Out Runtime Data...
+         Starting Create Volatile Files and Directories...
+         Starting Uncomplicated firewall...
+[  OK  ] Finished Create final runtime dir for shutdown pivot root.
+[  OK  ] Finished Tell Plymouth To Write Out Runtime Data.
+[  OK  ] Finished Uncomplicated firewall.
+[  OK  ] Finished Create Volatile Files and Directories.
+[  OK  ] Reached target System Time Set.
+         Starting Record System Boot/Shutdown in UTMP...
+         Starting Cloud-init: Local Stage (pre-network)...
+[  OK  ] Finished Record System Boot/Shutdown in UTMP.
+[  OK  ] Finished Coldplug All udev Devices.
+[  OK  ] Started Rule-based Manager for Device Events and Files.
+[  OK  ] Started Dispatch Password Requests to Console Directory Watch.
+[  OK  ] Reached target Local Encrypted Volumes.
+[  OK  ] Finished Set console font and keymap.
+[ 2333.435213] cloud-init[266]: Cloud-init v. 26.1-0ubuntu1~22.04.1 running 'init-local' at Mon, 30 Nov 2026 09:35:47 +0000. Up 1.28 seconds.
+[  OK  ] Finished Cloud-init: Local Stage (pre-network).
+[  OK  ] Finished Load AppArmor profiles.
+[  OK  ] Reached target Preparation for Network.
+         Starting Load AppArmor profiles managed internally by snapd...
+         Starting Network Configuration...
+[  OK  ] Started Network Configuration.
+         Starting Wait for Network to be Configured...
+         Starting Network Name Resolution...
+[  OK  ] Started Network Name Resolution.
+[  OK  ] Reached target Network.
+[  OK  ] Reached target Host and Network Name Lookups.
+[  OK  ] Finished Wait for Network to be Configured.
+         Starting Cloud-init: Network Stage...
+[ 2334.461628] cloud-init[298]: Cloud-init v. 26.1-0ubuntu1~22.04.1 running 'init' at Mon, 30 Nov 2026 09:35:48 +0000. Up 2.33 seconds.
+[ 2334.476220] cloud-init[298]: ci-info: ++++++++++++++++++++++++++++++++++++++Net device info+++++++++++++++++++++++++++++++++++++++
+[ 2334.476326] cloud-init[298]: ci-info: +--------+------+-----------------------------+---------------+--------+-------------------+
+[ 2334.476361] cloud-init[298]: ci-info: | Device |  Up  |           Address           |      Mask     | Scope  |     Hw-Address    |
+[ 2334.476394] cloud-init[298]: ci-info: +--------+------+-----------------------------+---------------+--------+-------------------+
+[ 2334.476427] cloud-init[298]: ci-info: |  eth0  | True |        10.177.214.63        | 255.255.255.0 | global | 00:16:3e:51:a1:98 |
+[ 2334.476473] cloud-init[298]: ci-info: |  eth0  | True | fe80::216:3eff:fe51:a198/64 |       .       |  link  | 00:16:3e:51:a1:98 |
+[ 2334.476505] cloud-init[298]: ci-info: |   lo   | True |          127.0.0.1          |   255.0.0.0   |  host  |         .         |
+[ 2334.476536] cloud-init[298]: ci-info: |   lo   | True |           ::1/128           |       .       |  host  |         .         |
+[ 2334.476567] cloud-init[298]: ci-info: +--------+------+-----------------------------+---------------+--------+-------------------+
+[ 2334.476598] cloud-init[298]: ci-info: +++++++++++++++++++++++++++++++Route IPv4 info+++++++++++++++++++++++++++++++
+[ 2334.476630] cloud-init[298]: ci-info: +-------+--------------+--------------+-----------------+-----------+-------+
+[ 2334.476669] cloud-init[298]: ci-info: | Route | Destination  |   Gateway    |     Genmask     | Interface | Flags |
+[ 2334.476701] cloud-init[298]: ci-info: +-------+--------------+--------------+-----------------+-----------+-------+
+[ 2334.476733] cloud-init[298]: ci-info: |   0   |   0.0.0.0    | 10.177.214.1 |     0.0.0.0     |    eth0   |   UG  |
+[ 2334.477283] cloud-init[298]: ci-info: |   1   | 10.177.214.0 |   0.0.0.0    |  255.255.255.0  |    eth0   |   U   |
+[ 2334.477346] cloud-init[298]: ci-info: |   2   | 10.177.214.1 |   0.0.0.0    | 255.255.255.255 |    eth0   |   UH  |
+[ 2334.477382] cloud-init[298]: ci-info: +-------+--------------+--------------+-----------------+-----------+-------+
+[ 2334.477415] cloud-init[298]: ci-info: +++++++++++++++++++Route IPv6 info+++++++++++++++++++
+[ 2334.477447] cloud-init[298]: ci-info: +-------+-------------+---------+-----------+-------+
+[ 2334.477478] cloud-init[298]: ci-info: | Route | Destination | Gateway | Interface | Flags |
+[ 2334.477509] cloud-init[298]: ci-info: +-------+-------------+---------+-----------+-------+
+[ 2334.477540] cloud-init[298]: ci-info: |   0   |  fe80::/64  |    ::   |    eth0   |   U   |
+[ 2334.477572] cloud-init[298]: ci-info: |   2   |    local    |    ::   |    eth0   |   U   |
+[ 2334.477612] cloud-init[298]: ci-info: |   3   |  multicast  |    ::   |    eth0   |   U   |
+[ 2334.477654] cloud-init[298]: ci-info: +-------+-------------+---------+-----------+-------+
+[ 2335.200270] cloud-init[298]: Generating public/private rsa key pair.
+[ 2335.200399] cloud-init[298]: Your identification has been saved in /etc/ssh/ssh_host_rsa_key
+[ 2335.200435] cloud-init[298]: Your public key has been saved in /etc/ssh/ssh_host_rsa_key.pub
+[ 2335.200467] cloud-init[298]: The key fingerprint is:
+[ 2335.200498] cloud-init[298]: SHA256:fpSlYeyCceNsAqOhfgtMrumEZ/eLT8V8TFYhnfqvAwU root@vasplazi6767-vps-1
+[ 2335.200538] cloud-init[298]: The key's randomart image is:
+[ 2335.200568] cloud-init[298]: +---[RSA 3072]----+
+[ 2335.200606] cloud-init[298]: |          ..oo   |
+[ 2335.200645] cloud-init[298]: |         .Eoo    |
+[ 2335.200676] cloud-init[298]: |  . o . o *o.    |
+[ 2335.200706] cloud-init[298]: | . o o O B.=.    |
+[ 2335.200737] cloud-init[298]: |...   o S Bo     |
+[ 2335.200768] cloud-init[298]: |*      = +. .    |
+[ 2335.200807] cloud-init[298]: |.*o.. . . .. .   |
+[ 2335.200845] cloud-init[298]: |o+o..+   .  . .  |
+[ 2335.200883] cloud-init[298]: |+. ...+.    .o   |
+[ 2335.200914] cloud-init[298]: +----[SHA256]-----+
+[ 2335.200948] cloud-init[298]: Generating public/private ecdsa key pair.
+[ 2335.200978] cloud-init[298]: Your identification has been saved in /etc/ssh/ssh_host_ecdsa_key
+[ 2335.201025] cloud-init[298]: Your public key has been saved in /etc/ssh/ssh_host_ecdsa_key.pub
+[ 2335.201057] cloud-init[298]: The key fingerprint is:
+[ 2335.201088] cloud-init[298]: SHA256:e/paMmJM3FNLastXjXdgKgjJmzzew3ZCX43xG5zOY6M root@vasplazi6767-vps-1
+[ 2335.201118] cloud-init[298]: The key's randomart image is:
+[ 2335.201157] cloud-init[298]: +---[ECDSA 256]---+
+[ 2335.201188] cloud-init[298]: |                 |
+[ 2335.201217] cloud-init[298]: |     . .         |
+[ 2335.201256] cloud-init[298]: |      +   o . o  |
+[ 2335.201287] cloud-init[298]: |     o = = . @ o |
+[ 2335.201317] cloud-init[298]: |      B S o * O .|
+[ 2335.201347] cloud-init[298]: |     + B = + + + |
+[ 2335.201385] cloud-init[298]: |      = % *   B  |
+[ 2335.201416] cloud-init[298]: |     . o @   o o |
+[ 2335.201447] cloud-init[298]: |        oo. E    |
+[ 2335.201477] cloud-init[298]: +----[SHA256]-----+
+[ 2335.201507] cloud-init[298]: Generating public/private ed25519 key pair.
+[ 2335.201538] cloud-init[298]: Your identification has been saved in /etc/ssh/ssh_host_ed25519_key
+[ 2335.201569] cloud-init[298]: Your public key has been saved in /etc/ssh/ssh_host_ed25519_key.pub
+[ 2335.201599] cloud-init[298]: The key fingerprint is:
+[ 2335.201637] cloud-init[298]: SHA256:M1mt84eO0HKIRFmOg3kK5p1TtL8shAOg2TWrUWj/QxQ root@vasplazi6767-vps-1
+[ 2335.201668] cloud-init[298]: The key's randomart image is:
+[ 2335.201699] cloud-init[298]: +--[ED25519 256]--+
+[ 2335.201729] cloud-init[298]: |.  .+ E..        |
+[ 2335.201760] cloud-init[298]: |.+oo *.*   .     |
+[ 2335.201790] cloud-init[298]: |o.*.+.O . . .    |
+[ 2335.201820] cloud-init[298]: | o *.B.o o .     |
+[ 2335.201851] cloud-init[298]: |  o Boo S o      |
+[ 2335.201881] cloud-init[298]: |     =oo * o .   |
+[ 2335.201918] cloud-init[298]: |      o.* o o .  |
+[ 2335.201949] cloud-init[298]: |       . + o .   |
+[ 2335.201979] cloud-init[298]: |          . .    |
+[ 2335.202021] cloud-init[298]: +----[SHA256]-----+
+[  OK  ] Finished Cloud-init: Network Stage.
+[  OK  ] Reached target Cloud-config availability.
+[  OK  ] Reached target Network is Online.
+[  OK  ] Listening on cloud-init hotplug hook socket.
+[  OK  ] Reached target Preparation for Remote File Systems.
+[  OK  ] Reached target Remote File Systems.
+[  OK  ] Finished Availability of block devices.
+[  OK  ] Finished Load AppArmor profiles managed internally by snapd.
+[  OK  ] Reached target System Initialization.
+[  OK  ] Started Daily apt download activities.
+[  OK  ] Started Daily apt upgrade and clean activities.
+[  OK  ] Started Daily dpkg database backup timer.
+[  OK  ] Started Periodic ext4 Online Metadata Check for All Filesystems.
+[  OK  ] Started Daily rotation of log files.
+[  OK  ] Started Daily man-db regeneration.
+[  OK  ] Started Message of the Day.
+[  OK  ] Started Daily Cleanup of Temporary Directories.
+[  OK  ] Started Download data for packages …at failed at package install time.
+[  OK  ] Started Check to see whether there …a new version of Ubuntu available.
+[  OK  ] Reached target Path Units.
+[  OK  ] Reached target Timer Units.
+[  OK  ] Listening on Unix socket for apport crash forwarding.
+[  OK  ] Listening on D-Bus System Message Bus Socket.
+[  OK  ] Listening on Open-iSCSI iscsid Socket.
+         Starting Socket activation for snappy daemon...
+[  OK  ] Listening on UUID daemon activation socket.
+[  OK  ] Listening on Socket activation for snappy daemon.
+[  OK  ] Reached target Socket Units.
+[  OK  ] Reached target Basic System.
+         Starting LSB: automatic crash report generation...
+[  OK  ] Started Regular background program processing daemon.
+[  OK  ] Started D-Bus System Message Bus.
+[  OK  ] Started Save initial kernel messages after boot.
+         Starting Remove Stale Online ext4 Metadata Check Snapshots...
+         Starting Dispatcher daemon for systemd-networkd...
+         Starting System Logging Service...
+         Starting Secure Boot updates for DB and DBX...
+[  OK  ] Reached target Preparation for Logins.
+         Starting Wait until snapd is fully seeded...
+         Starting Snap Daemon...
+         Starting OpenBSD Secure Shell server...
+         Starting User Login Management...
+         Starting Permit User Sessions...
+[  OK  ] Started Ubuntu Pro Background Auto Attach.
+[  OK  ] Finished Permit User Sessions.
+         Starting Hold until boot process finishes up...
+         Starting Terminate Plymouth Boot Screen...
+[  OK  ] Finished Hold until boot process finishes up.
+[  OK  ] Finished Terminate Plymouth Boot Screen.
+[  OK  ] Started Console Getty.
+[  OK  ] Created slice Slice /system/getty.
+[  OK  ] Reached target Login Prompts.
+[  OK  ] Finished Secure Boot updates for DB and DBX.
+[  OK  ] Started System Logging Service.
+[  OK  ] Started LSB: automatic crash report generation.
+[  OK  ] Started User Login Management.
+         Starting Hostname Service...
+[  OK  ] Started Unattended Upgrades Shutdown.
+[  OK  ] Started OpenBSD Secure Shell server.
+[  OK  ] Started Dispatcher daemon for systemd-networkd.
+         Starting Update APT News...
+         Starting Update the local ESM caches...
+[  OK  ] Started Hostname Service.
+         Starting Authorization Manager...
+[  OK  ] Started Authorization Manager.
+[  OK  ] Finished Remove Stale Online ext4 Metadata Check Snapshots.
+[  OK  ] Started Snap Daemon.
+[  OK  ] Finished Update APT News.
+[  OK  ] Started snap.lxd.hook.install-39562…569f-4f47-abf9-4efc80cda609.scope.
+[  OK  ] Listening on Socket unix for snap application lxd.daemon.
+[  OK  ] Listening on Socket unix for snap application lxd.user-daemon.
+         Starting Service for snap application lxd.activate...
+[  OK  ] Finished Service for snap application lxd.activate.
+[  OK  ] Started snap.lxd.hook.configure-bb5…7168-4c07-9b84-3b4cffa652e0.scope.
+         Starting Time & Date Service...
+[  OK  ] Started Time & Date Service.
+[  OK  ] Finished Update the local ESM caches.
+
+Ubuntu 22.04.5 LTS vasplazi6767-vps-1 console
+
+vasplazi6767-vps-1 login: [  OK  ] Finished Wait until snapd is fully seeded.
+         Starting Cloud-init: Config Stage...
+[  OK  ] Reached target Multi-User System.
+[  OK  ] Reached target Graphical Interface.
+         Starting Record Runlevel Change in UTMP...
+[  OK  ] Finished Record Runlevel Change in UTMP.
+[ 2344.808718] cloud-init[1393]: Cloud-init v. 26.1-0ubuntu1~22.04.1 running 'modules:config' at Mon, 30 Nov 2026 09:35:58 +0000. Up 12.67 seconds.
+[  OK  ] Finished Cloud-init: Config Stage.
+         Starting Cloud-init: Final Stage...
+[ 2345.417778] cloud-init[1403]: Cloud-init v. 26.1-0ubuntu1~22.04.1 running 'modules:final' at Mon, 30 Nov 2026 09:35:59 +0000. Up 13.28 seconds.
+ci-info: no authorized SSH keys fingerprints found for user ubuntu.
+<14>Nov 30 09:35:59 cloud-init: #############################################################
+<14>Nov 30 09:35:59 cloud-init: -----BEGIN SSH HOST KEY FINGERPRINTS-----
+<14>Nov 30 09:35:59 cloud-init: 256 SHA256:e/paMmJM3FNLastXjXdgKgjJmzzew3ZCX43xG5zOY6M root@vasplazi6767-vps-1 (ECDSA)
+<14>Nov 30 09:35:59 cloud-init: 256 SHA256:M1mt84eO0HKIRFmOg3kK5p1TtL8shAOg2TWrUWj/QxQ root@vasplazi6767-vps-1 (ED25519)
+<14>Nov 30 09:35:59 cloud-init: 3072 SHA256:fpSlYeyCceNsAqOhfgtMrumEZ/eLT8V8TFYhnfqvAwU root@vasplazi6767-vps-1 (RSA)
+<14>Nov 30 09:35:59 cloud-init: -----END SSH HOST KEY FINGERPRINTS-----
+<14>Nov 30 09:35:59 cloud-init: #############################################################
+-----BEGIN SSH HOST KEY KEYS-----
+ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBKhuFYLW0MMvA9O0QHsA68LXCaYNbSOWbJh4qoWJ1/TolyyZ2MV3IFHSkPuFXH33D9tabRxg8D695u5DD1LrAto= root@vasplazi6767-vps-1
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFqFpIRHDXl94rXkN2RkS5jYtCFKzolwdEb41Y5FuwWU root@vasplazi6767-vps-1
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDDWK4Tl2mg1QJHiAm+oLhQ9XpU/pkGfk35JG7iw1xZh34/9v7+ZDc9KliEwMVpWtTy4lKMAc+j4AtMOH9ea4ttm1ljavR0hHGtFiZGmWbh7DpeJorXIGTJpFrQoDTcHChayZHP5O1yPamZHgL9Q4SwsZxMcXRA1t0bgAXvKLUyRu7cfP3AYfy6GobVFJe7FJdwv/3WLqzi6FTHSvpM3lgv9mQN2OQyKY9t5HKR29+Mxrx51Ltcsd41ua6Pmwcc1Q7v1jMjon1p+dQVmpKjdzQIz9WUvQkBlFw0hajGSbNctHuWadCRdIrS4ye+gfq0KyXexG8bWoz8Ju+az8VJk0zs/fi3drI4oinDSb5ZLhs72LK80JCAa7fnYk+JEqcnDTENKIaJRnRm16Xzx7NaXGuuBDemKtGiiT7jsMfT3WUGIGcK0kDHPBx43l3Fihng4pbQwKsIu0eMxjNeMzSwvixk46O9lmk6B1dIHvZXAmprk1n4qiHOZxoMXyTwWTRU4Pc= root@vasplazi6767-vps-1
+-----END SSH HOST KEY KEYS-----
+[ 2345.464459] cloud-init[1403]: Cloud-init v. 26.1-0ubuntu1~22.04.1 finished at Mon, 30 Nov 2026 09:35:59 +0000. Datasource DataSourceLXD.  Up 13.35 seconds
+[  OK  ] Finished Cloud-init: Final Stage.
+[  OK  ] Reached target Cloud-init target.
