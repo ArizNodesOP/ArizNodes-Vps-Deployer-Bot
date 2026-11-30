@@ -1,0 +1,999 @@
+{
+ "updated": "Mon, 30 Nov 2026 09:12:12 +0000",
+ "format": "index:1.0",
+ "index": {
+  "com.ubuntu.cloud:released:rax": {
+   "cloudname": "rax",
+   "datatype": "image-ids",
+   "format": "products:1.0",
+   "products": [],
+   "updated": "Wed, 29 Apr 2020 21:11:13 +0000",
+   "clouds": [
+    {
+     "region": "SYD",
+     "endpoint": "https://identity.api.rackspacecloud.com/v2.0/"
+    },
+    {
+     "region": "IAD",
+     "endpoint": "https://identity.api.rackspacecloud.com/v2.0/"
+    },
+    {
+     "region": "DFW",
+     "endpoint": "https://identity.api.rackspacecloud.com/v2.0/"
+    },
+    {
+     "region": "LON",
+     "endpoint": "https://identity.api.rackspacecloud.com/v2.0/"
+    },
+    {
+     "region": "ORD",
+     "endpoint": "https://identity.api.rackspacecloud.com/v2.0/"
+    },
+    {
+     "region": "HKG",
+     "endpoint": "https://identity.api.rackspacecloud.com/v2.0/"
+    }
+   ],
+   "path": "streams/v1/com.ubuntu.cloud:released:rax.json"
+  },
+  "com.ubuntu.cloud:released:aws": {
+   "cloudname": "aws",
+   "datatype": "image-ids",
+   "format": "products:1.0",
+   "products": [
+    "com.ubuntu.cloud:server:11.04:amd64",
+    "com.ubuntu.cloud:server:11.10:amd64",
+    "com.ubuntu.cloud:server:12.04:amd64",
+    "com.ubuntu.cloud:server:12.10:amd64",
+    "com.ubuntu.cloud:server:13.04:amd64",
+    "com.ubuntu.cloud:server:13.10:amd64",
+    "com.ubuntu.cloud:server:14.04:amd64",
+    "com.ubuntu.cloud:server:14.10:amd64",
+    "com.ubuntu.cloud:server:15.04:amd64",
+    "com.ubuntu.cloud:server:15.10:amd64",
+    "com.ubuntu.cloud:server:16.04:amd64",
+    "com.ubuntu.cloud:server:16.04:arm64",
+    "com.ubuntu.cloud:server:16.10:amd64",
+    "com.ubuntu.cloud:server:17.04:amd64",
+    "com.ubuntu.cloud:server:17.10:amd64",
+    "com.ubuntu.cloud:server:18.04:amd64",
+    "com.ubuntu.cloud:server:18.04:arm64",
+    "com.ubuntu.cloud:server:18.10:amd64",
+    "com.ubuntu.cloud:server:18.10:arm64",
+    "com.ubuntu.cloud:server:19.04:amd64",
+    "com.ubuntu.cloud:server:19.04:arm64",
+    "com.ubuntu.cloud:server:19.10:amd64",
+    "com.ubuntu.cloud:server:19.10:arm64",
+    "com.ubuntu.cloud:server:20.04:amd64",
+    "com.ubuntu.cloud:server:20.04:arm64",
+    "com.ubuntu.cloud:server:20.10:amd64",
+    "com.ubuntu.cloud:server:20.10:arm64",
+    "com.ubuntu.cloud:server:21.04:amd64",
+    "com.ubuntu.cloud:server:21.04:arm64",
+    "com.ubuntu.cloud:server:21.10:amd64",
+    "com.ubuntu.cloud:server:21.10:arm64",
+    "com.ubuntu.cloud:server:22.04:amd64",
+    "com.ubuntu.cloud:server:22.04:arm64",
+    "com.ubuntu.cloud:server:22.10:amd64",
+    "com.ubuntu.cloud:server:22.10:arm64",
+    "com.ubuntu.cloud:server:23.04:amd64",
+    "com.ubuntu.cloud:server:23.04:arm64",
+    "com.ubuntu.cloud:server:23.10:amd64",
+    "com.ubuntu.cloud:server:23.10:arm64",
+    "com.ubuntu.cloud:server:24.04:amd64",
+    "com.ubuntu.cloud:server:24.04:arm64",
+    "com.ubuntu.cloud:server:24.10:amd64",
+    "com.ubuntu.cloud:server:24.10:arm64",
+    "com.ubuntu.cloud:server:25.04:amd64",
+    "com.ubuntu.cloud:server:25.04:arm64",
+    "com.ubuntu.cloud:server:25.10:amd64",
+    "com.ubuntu.cloud:server:25.10:arm64",
+    "com.ubuntu.cloud:server:26.04:amd64",
+    "com.ubuntu.cloud:server:26.04:arm64",
+    "com.ubuntu.cloud:server:26.10:amd64",
+    "com.ubuntu.cloud:server:26.10:arm64"
+   ],
+   "updated": "Fri, 27 Nov 2026 21:02:38 +0000",
+   "clouds": [
+    {
+     "region": "af-south-1",
+     "endpoint": "https://ec2.af-south-1.amazonaws.com"
+    },
+    {
+     "region": "ap-east-1",
+     "endpoint": "https://ec2.ap-east-1.amazonaws.com"
+    },
+    {
+     "region": "ap-east-2",
+     "endpoint": "https://ec2.ap-east-2.amazonaws.com"
+    },
+    {
+     "region": "ap-northeast-1",
+     "endpoint": "https://ec2.ap-northeast-1.amazonaws.com"
+    },
+    {
+     "region": "ap-northeast-2",
+     "endpoint": "https://ec2.ap-northeast-2.amazonaws.com"
+    },
+    {
+     "region": "ap-northeast-3",
+     "endpoint": "https://ec2.ap-northeast-3.amazonaws.com"
+    },
+    {
+     "region": "ap-south-1",
+     "endpoint": "https://ec2.ap-south-1.amazonaws.com"
+    },
+    {
+     "region": "ap-south-2",
+     "endpoint": "https://ec2.ap-south-2.amazonaws.com"
+    },
+    {
+     "region": "ap-southeast-1",
+     "endpoint": "https://ec2.ap-southeast-1.amazonaws.com"
+    },
+    {
+     "region": "ap-southeast-2",
+     "endpoint": "https://ec2.ap-southeast-2.amazonaws.com"
+    },
+    {
+     "region": "ap-southeast-3",
+     "endpoint": "https://ec2.ap-southeast-3.amazonaws.com"
+    },
+    {
+     "region": "ap-southeast-4",
+     "endpoint": "https://ec2.ap-southeast-4.amazonaws.com"
+    },
+    {
+     "region": "ap-southeast-5",
+     "endpoint": "https://ec2.ap-southeast-5.amazonaws.com"
+    },
+    {
+     "region": "ap-southeast-6",
+     "endpoint": "https://ec2.ap-southeast-6.amazonaws.com"
+    },
+    {
+     "region": "ap-southeast-7",
+     "endpoint": "https://ec2.ap-southeast-7.amazonaws.com"
+    },
+    {
+     "region": "ca-central-1",
+     "endpoint": "https://ec2.ca-central-1.amazonaws.com"
+    },
+    {
+     "region": "ca-west-1",
+     "endpoint": "https://ec2.ca-west-1.amazonaws.com"
+    },
+    {
+     "region": "eu-central-1",
+     "endpoint": "https://ec2.eu-central-1.amazonaws.com"
+    },
+    {
+     "region": "eu-central-2",
+     "endpoint": "https://ec2.eu-central-2.amazonaws.com"
+    },
+    {
+     "region": "eu-north-1",
+     "endpoint": "https://ec2.eu-north-1.amazonaws.com"
+    },
+    {
+     "region": "eu-south-1",
+     "endpoint": "https://ec2.eu-south-1.amazonaws.com"
+    },
+    {
+     "region": "eu-south-2",
+     "endpoint": "https://ec2.eu-south-2.amazonaws.com"
+    },
+    {
+     "region": "eu-west-1",
+     "endpoint": "https://ec2.eu-west-1.amazonaws.com"
+    },
+    {
+     "region": "eu-west-2",
+     "endpoint": "https://ec2.eu-west-2.amazonaws.com"
+    },
+    {
+     "region": "eu-west-3",
+     "endpoint": "https://ec2.eu-west-3.amazonaws.com"
+    },
+    {
+     "region": "il-central-1",
+     "endpoint": "https://ec2.il-central-1.amazonaws.com"
+    },
+    {
+     "region": "me-central-1",
+     "endpoint": "https://ec2.me-central-1.amazonaws.com"
+    },
+    {
+     "region": "me-south-1",
+     "endpoint": "https://ec2.me-south-1.amazonaws.com"
+    },
+    {
+     "region": "mx-central-1",
+     "endpoint": "https://ec2.mx-central-1.amazonaws.com"
+    },
+    {
+     "region": "sa-east-1",
+     "endpoint": "https://ec2.sa-east-1.amazonaws.com"
+    },
+    {
+     "region": "us-east-1",
+     "endpoint": "https://ec2.us-east-1.amazonaws.com"
+    },
+    {
+     "region": "us-east-2",
+     "endpoint": "https://ec2.us-east-2.amazonaws.com"
+    },
+    {
+     "region": "us-west-1",
+     "endpoint": "https://ec2.us-west-1.amazonaws.com"
+    },
+    {
+     "region": "us-west-2",
+     "endpoint": "https://ec2.us-west-2.amazonaws.com"
+    }
+   ],
+   "path": "streams/v1/com.ubuntu.cloud:released:aws.json"
+  },
+  "com.ubuntu.cloud:released:gce": {
+   "cloudname": "gce",
+   "datatype": "image-ids",
+   "format": "products:1.0",
+   "products": [
+    "com.ubuntu.cloud:server:12.04:amd64",
+    "com.ubuntu.cloud:server:14.04:amd64",
+    "com.ubuntu.cloud:server:14.10:amd64",
+    "com.ubuntu.cloud:server:15.04:amd64",
+    "com.ubuntu.cloud:server:15.10:amd64",
+    "com.ubuntu.cloud:server:16.04:amd64",
+    "com.ubuntu.cloud:server:16.10:amd64",
+    "com.ubuntu.cloud:server:17.04:amd64",
+    "com.ubuntu.cloud:server:17.10:amd64",
+    "com.ubuntu.cloud:server:18.04:arm64",
+    "com.ubuntu.cloud:server:18.04:amd64",
+    "com.ubuntu.cloud:server:18.10:amd64",
+    "com.ubuntu.cloud:server:19.04:amd64",
+    "com.ubuntu.cloud:server:19.10:amd64",
+    "com.ubuntu.cloud:server:20.04:arm64",
+    "com.ubuntu.cloud:server:20.04:amd64",
+    "com.ubuntu.cloud:server:20.10:amd64",
+    "com.ubuntu.cloud:server:21.04:amd64",
+    "com.ubuntu.cloud:server:21.10:amd64",
+    "com.ubuntu.cloud:server:22.04:arm64",
+    "com.ubuntu.cloud:server:22.04:amd64",
+    "com.ubuntu.cloud:server:22.10:amd64",
+    "com.ubuntu.cloud:server:22.10:arm64",
+    "com.ubuntu.cloud:server:23.04:amd64",
+    "com.ubuntu.cloud:server:23.04:arm64",
+    "com.ubuntu.cloud:server:23.10:amd64",
+    "com.ubuntu.cloud:server:23.10:arm64",
+    "com.ubuntu.cloud:server:24.04:amd64",
+    "com.ubuntu.cloud:server:24.04:arm64",
+    "com.ubuntu.cloud:server:24.10:amd64",
+    "com.ubuntu.cloud:server:24.10:arm64",
+    "com.ubuntu.cloud:server:25.04:amd64",
+    "com.ubuntu.cloud:server:25.04:arm64",
+    "com.ubuntu.cloud:server:25.10:amd64",
+    "com.ubuntu.cloud:server:25.10:arm64",
+    "com.ubuntu.cloud:server:26.04:amd64",
+    "com.ubuntu.cloud:server:26.04:arm64",
+    "com.ubuntu.cloud:server:26.10:amd64",
+    "com.ubuntu.cloud:server:26.10:arm64"
+   ],
+   "updated": "Mon, 30 Nov 2026 08:21:02 +0000",
+   "clouds": [
+    {
+     "region": "africa-south1",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "asia-east1",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "asia-east2",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "asia-northeast1",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "asia-northeast2",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "asia-northeast3",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "asia-south1",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "asia-south2",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "asia-southeast1",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "asia-southeast2",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "asia-southeast3",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "australia-southeast1",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "australia-southeast2",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "europe-central2",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "europe-north1",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "europe-north2",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "europe-southwest1",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "europe-west1",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "europe-west10",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "europe-west12",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "europe-west2",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "europe-west3",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "europe-west4",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "europe-west6",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "europe-west8",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "europe-west9",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "me-central1",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "me-central2",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "me-west1",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "northamerica-northeast1",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "northamerica-northeast2",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "northamerica-south1",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "southamerica-east1",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "southamerica-west1",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "us-central1",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "us-east1",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "us-east4",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "us-east5",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "us-south1",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "us-west1",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "us-west2",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "us-west3",
+     "endpoint": "https://www.googleapis.com"
+    },
+    {
+     "region": "us-west4",
+     "endpoint": "https://www.googleapis.com"
+    }
+   ],
+   "path": "streams/v1/com.ubuntu.cloud:released:gce.json"
+  },
+  "com.ubuntu.cloud:released:aws-govcloud": {
+   "cloudname": "aws-govcloud",
+   "datatype": "image-ids",
+   "format": "products:1.0",
+   "products": [
+    "com.ubuntu.cloud:server:16.04:amd64",
+    "com.ubuntu.cloud:server:18.04:amd64",
+    "com.ubuntu.cloud:server:18.04:arm64",
+    "com.ubuntu.cloud:server:20.04:amd64",
+    "com.ubuntu.cloud:server:20.04:arm64",
+    "com.ubuntu.cloud:server:22.04:amd64",
+    "com.ubuntu.cloud:server:22.04:arm64",
+    "com.ubuntu.cloud:server:23.10:amd64",
+    "com.ubuntu.cloud:server:23.10:arm64",
+    "com.ubuntu.cloud:server:24.04:amd64",
+    "com.ubuntu.cloud:server:24.04:arm64",
+    "com.ubuntu.cloud:server:24.10:amd64",
+    "com.ubuntu.cloud:server:24.10:arm64",
+    "com.ubuntu.cloud:server:25.04:amd64",
+    "com.ubuntu.cloud:server:25.04:arm64",
+    "com.ubuntu.cloud:server:25.10:amd64",
+    "com.ubuntu.cloud:server:25.10:arm64",
+    "com.ubuntu.cloud:server:26.04:amd64",
+    "com.ubuntu.cloud:server:26.04:arm64",
+    "com.ubuntu.cloud:server:26.10:amd64",
+    "com.ubuntu.cloud:server:26.10:arm64"
+   ],
+   "updated": "Fri, 06 Nov 2026 21:16:42 +0000",
+   "clouds": [
+    {
+     "region": "us-gov-east-1",
+     "endpoint": "https://ec2.us-gov-east-1.amazonaws.com"
+    },
+    {
+     "region": "us-gov-west-1",
+     "endpoint": "https://ec2.us-gov-west-1.amazonaws.com"
+    }
+   ],
+   "path": "streams/v1/com.ubuntu.cloud:released:aws-govcloud.json"
+  },
+  "com.ubuntu.cloud:released:download": {
+   "datatype": "image-downloads",
+   "path": "streams/v1/com.ubuntu.cloud:released:download.json",
+   "updated": "Fri, 27 Nov 2026 01:16:25 +0000",
+   "products": [
+    "com.ubuntu.cloud:server:10.04:amd64",
+    "com.ubuntu.cloud:server:10.04:i386",
+    "com.ubuntu.cloud:server:10.10:amd64",
+    "com.ubuntu.cloud:server:10.10:i386",
+    "com.ubuntu.cloud:server:11.04:amd64",
+    "com.ubuntu.cloud:server:11.04:i386",
+    "com.ubuntu.cloud:server:11.10:amd64",
+    "com.ubuntu.cloud:server:11.10:i386",
+    "com.ubuntu.cloud:server:12.04:amd64",
+    "com.ubuntu.cloud:server:12.04:armhf",
+    "com.ubuntu.cloud:server:12.04:i386",
+    "com.ubuntu.cloud:server:12.10:amd64",
+    "com.ubuntu.cloud:server:12.10:armhf",
+    "com.ubuntu.cloud:server:12.10:i386",
+    "com.ubuntu.cloud:server:13.04:amd64",
+    "com.ubuntu.cloud:server:13.04:armhf",
+    "com.ubuntu.cloud:server:13.04:i386",
+    "com.ubuntu.cloud:server:13.10:amd64",
+    "com.ubuntu.cloud:server:13.10:armhf",
+    "com.ubuntu.cloud:server:13.10:i386",
+    "com.ubuntu.cloud:server:14.04:amd64",
+    "com.ubuntu.cloud:server:14.04:arm64",
+    "com.ubuntu.cloud:server:14.04:armhf",
+    "com.ubuntu.cloud:server:14.04:i386",
+    "com.ubuntu.cloud:server:14.04:ppc64el",
+    "com.ubuntu.cloud:server:14.10:amd64",
+    "com.ubuntu.cloud:server:14.10:arm64",
+    "com.ubuntu.cloud:server:14.10:armhf",
+    "com.ubuntu.cloud:server:14.10:i386",
+    "com.ubuntu.cloud:server:14.10:ppc64el",
+    "com.ubuntu.cloud:server:15.04:amd64",
+    "com.ubuntu.cloud:server:15.04:arm64",
+    "com.ubuntu.cloud:server:15.04:armhf",
+    "com.ubuntu.cloud:server:15.04:i386",
+    "com.ubuntu.cloud:server:15.04:ppc64el",
+    "com.ubuntu.cloud:server:15.10:amd64",
+    "com.ubuntu.cloud:server:15.10:arm64",
+    "com.ubuntu.cloud:server:15.10:armhf",
+    "com.ubuntu.cloud:server:15.10:i386",
+    "com.ubuntu.cloud:server:15.10:ppc64el",
+    "com.ubuntu.cloud:server:16.04:amd64",
+    "com.ubuntu.cloud:server:16.04:arm64",
+    "com.ubuntu.cloud:server:16.04:armhf",
+    "com.ubuntu.cloud:server:16.04:i386",
+    "com.ubuntu.cloud:server:16.04:powerpc",
+    "com.ubuntu.cloud:server:16.04:ppc64el",
+    "com.ubuntu.cloud:server:16.04:s390x",
+    "com.ubuntu.cloud:server:16.10:amd64",
+    "com.ubuntu.cloud:server:16.10:arm64",
+    "com.ubuntu.cloud:server:16.10:armhf",
+    "com.ubuntu.cloud:server:16.10:i386",
+    "com.ubuntu.cloud:server:16.10:powerpc",
+    "com.ubuntu.cloud:server:16.10:ppc64el",
+    "com.ubuntu.cloud:server:16.10:s390x",
+    "com.ubuntu.cloud:server:17.04:amd64",
+    "com.ubuntu.cloud:server:17.04:arm64",
+    "com.ubuntu.cloud:server:17.04:armhf",
+    "com.ubuntu.cloud:server:17.04:i386",
+    "com.ubuntu.cloud:server:17.04:ppc64el",
+    "com.ubuntu.cloud:server:17.04:s390x",
+    "com.ubuntu.cloud:server:17.10:amd64",
+    "com.ubuntu.cloud:server:17.10:arm64",
+    "com.ubuntu.cloud:server:17.10:armhf",
+    "com.ubuntu.cloud:server:17.10:i386",
+    "com.ubuntu.cloud:server:17.10:ppc64el",
+    "com.ubuntu.cloud:server:17.10:s390x",
+    "com.ubuntu.cloud:server:18.04:amd64",
+    "com.ubuntu.cloud:server:18.04:arm64",
+    "com.ubuntu.cloud:server:18.04:armhf",
+    "com.ubuntu.cloud:server:18.04:i386",
+    "com.ubuntu.cloud:server:18.04:ppc64el",
+    "com.ubuntu.cloud:server:18.04:s390x",
+    "com.ubuntu.cloud:server:18.10:amd64",
+    "com.ubuntu.cloud:server:18.10:arm64",
+    "com.ubuntu.cloud:server:18.10:armhf",
+    "com.ubuntu.cloud:server:18.10:i386",
+    "com.ubuntu.cloud:server:18.10:ppc64el",
+    "com.ubuntu.cloud:server:18.10:s390x",
+    "com.ubuntu.cloud:server:19.04:amd64",
+    "com.ubuntu.cloud:server:19.04:arm64",
+    "com.ubuntu.cloud:server:19.04:armhf",
+    "com.ubuntu.cloud:server:19.04:i386",
+    "com.ubuntu.cloud:server:19.04:ppc64el",
+    "com.ubuntu.cloud:server:19.04:s390x",
+    "com.ubuntu.cloud:server:19.10:amd64",
+    "com.ubuntu.cloud:server:19.10:arm64",
+    "com.ubuntu.cloud:server:19.10:armhf",
+    "com.ubuntu.cloud:server:19.10:i386",
+    "com.ubuntu.cloud:server:19.10:ppc64el",
+    "com.ubuntu.cloud:server:19.10:s390x",
+    "com.ubuntu.cloud:server:20.04:amd64",
+    "com.ubuntu.cloud:server:20.04:arm64",
+    "com.ubuntu.cloud:server:20.04:armhf",
+    "com.ubuntu.cloud:server:20.04:ppc64el",
+    "com.ubuntu.cloud:server:20.04:s390x",
+    "com.ubuntu.cloud:server:20.10:amd64",
+    "com.ubuntu.cloud:server:20.10:arm64",
+    "com.ubuntu.cloud:server:20.10:armhf",
+    "com.ubuntu.cloud:server:20.10:ppc64el",
+    "com.ubuntu.cloud:server:20.10:s390x",
+    "com.ubuntu.cloud:server:21.04:amd64",
+    "com.ubuntu.cloud:server:21.04:arm64",
+    "com.ubuntu.cloud:server:21.04:armhf",
+    "com.ubuntu.cloud:server:21.04:ppc64el",
+    "com.ubuntu.cloud:server:21.04:s390x",
+    "com.ubuntu.cloud:server:21.10:amd64",
+    "com.ubuntu.cloud:server:21.10:arm64",
+    "com.ubuntu.cloud:server:21.10:armhf",
+    "com.ubuntu.cloud:server:21.10:ppc64el",
+    "com.ubuntu.cloud:server:21.10:riscv64",
+    "com.ubuntu.cloud:server:21.10:s390x",
+    "com.ubuntu.cloud:server:22.04:amd64",
+    "com.ubuntu.cloud:server:22.04:arm64",
+    "com.ubuntu.cloud:server:22.04:armhf",
+    "com.ubuntu.cloud:server:22.04:ppc64el",
+    "com.ubuntu.cloud:server:22.04:riscv64",
+    "com.ubuntu.cloud:server:22.04:s390x",
+    "com.ubuntu.cloud:server:22.10:amd64",
+    "com.ubuntu.cloud:server:22.10:arm64",
+    "com.ubuntu.cloud:server:22.10:armhf",
+    "com.ubuntu.cloud:server:22.10:ppc64el",
+    "com.ubuntu.cloud:server:22.10:riscv64",
+    "com.ubuntu.cloud:server:22.10:s390x",
+    "com.ubuntu.cloud:server:23.04:amd64",
+    "com.ubuntu.cloud:server:23.04:arm64",
+    "com.ubuntu.cloud:server:23.04:armhf",
+    "com.ubuntu.cloud:server:23.04:ppc64el",
+    "com.ubuntu.cloud:server:23.04:riscv64",
+    "com.ubuntu.cloud:server:23.04:s390x",
+    "com.ubuntu.cloud:server:23.10:amd64",
+    "com.ubuntu.cloud:server:23.10:arm64",
+    "com.ubuntu.cloud:server:23.10:armhf",
+    "com.ubuntu.cloud:server:23.10:ppc64el",
+    "com.ubuntu.cloud:server:23.10:riscv64",
+    "com.ubuntu.cloud:server:23.10:s390x",
+    "com.ubuntu.cloud:server:24.04:amd64",
+    "com.ubuntu.cloud:server:24.04:arm64",
+    "com.ubuntu.cloud:server:24.04:armhf",
+    "com.ubuntu.cloud:server:24.04:ppc64el",
+    "com.ubuntu.cloud:server:24.04:riscv64",
+    "com.ubuntu.cloud:server:24.04:s390x",
+    "com.ubuntu.cloud:server:24.10:amd64",
+    "com.ubuntu.cloud:server:24.10:arm64",
+    "com.ubuntu.cloud:server:24.10:armhf",
+    "com.ubuntu.cloud:server:24.10:ppc64el",
+    "com.ubuntu.cloud:server:24.10:riscv64",
+    "com.ubuntu.cloud:server:24.10:s390x",
+    "com.ubuntu.cloud:server:25.04:amd64",
+    "com.ubuntu.cloud:server:25.04:arm64",
+    "com.ubuntu.cloud:server:25.04:armhf",
+    "com.ubuntu.cloud:server:25.04:ppc64el",
+    "com.ubuntu.cloud:server:25.04:riscv64",
+    "com.ubuntu.cloud:server:25.04:s390x",
+    "com.ubuntu.cloud:server:25.10:amd64",
+    "com.ubuntu.cloud:server:25.10:arm64",
+    "com.ubuntu.cloud:server:25.10:armhf",
+    "com.ubuntu.cloud:server:25.10:ppc64el",
+    "com.ubuntu.cloud:server:25.10:riscv64",
+    "com.ubuntu.cloud:server:25.10:s390x",
+    "com.ubuntu.cloud:server:26.04:amd64",
+    "com.ubuntu.cloud:server:26.04:amd64v3",
+    "com.ubuntu.cloud:server:26.04:arm64",
+    "com.ubuntu.cloud:server:26.04:armhf",
+    "com.ubuntu.cloud:server:26.04:ppc64el",
+    "com.ubuntu.cloud:server:26.04:riscv64",
+    "com.ubuntu.cloud:server:26.04:s390x",
+    "com.ubuntu.cloud:server:26.10:amd64",
+    "com.ubuntu.cloud:server:26.10:amd64v3",
+    "com.ubuntu.cloud:server:26.10:arm64",
+    "com.ubuntu.cloud:server:26.10:armhf",
+    "com.ubuntu.cloud:server:26.10:ppc64el",
+    "com.ubuntu.cloud:server:26.10:riscv64",
+    "com.ubuntu.cloud:server:26.10:s390x"
+   ],
+   "format": "products:1.0"
+  },
+  "com.brightbox:official": {
+   "cloudname": "brightbox",
+   "datatype": "image-ids",
+   "format": "products:1.0",
+   "products": [
+    "com.ubuntu.cloud:server:22.10:amd64",
+    "com.ubuntu.cloud:server:18.04:amd64",
+    "com.ubuntu.cloud:server:14.04:i386",
+    "com.ubuntu.cloud:server:11.04:i386",
+    "com.ubuntu.cloud:server:18.04:i386",
+    "com.ubuntu.cloud:server:16.04:amd64",
+    "com.ubuntu.cloud:server:10.04:amd64",
+    "com.ubuntu.cloud:server:14.04:amd64",
+    "com.ubuntu.cloud:server:10.04:i386",
+    "com.ubuntu.cloud:server:20.04:amd64",
+    "com.ubuntu.cloud:server:16.04:i386",
+    "com.ubuntu.cloud:server:11.04:amd64",
+    "com.ubuntu.cloud:server:22.04:amd64"
+   ],
+   "updated": "Thu, 23 Mar 2023 06:58:28 +0000",
+   "clouds": [
+    {
+     "region": "gb1",
+     "endpoint": "https://api.gb1.brightbox.com"
+    }
+   ],
+   "path": "streams/v1/com.brightbox:official.json"
+  },
+  "com.ubuntu.cloud:released:azure": {
+   "cloudname": "azure",
+   "datatype": "image-ids",
+   "format": "products:1.0",
+   "products": [
+    "com.ubuntu.cloud:server:12.04:amd64",
+    "com.ubuntu.cloud:server:14.04:amd64",
+    "com.ubuntu.cloud:server:16.04:amd64",
+    "com.ubuntu.cloud:server:18.04:amd64",
+    "com.ubuntu.cloud:server:19.04:amd64",
+    "com.ubuntu.cloud:server:19.10:amd64",
+    "com.ubuntu.cloud:server:20.04:amd64",
+    "com.ubuntu.cloud:server:21.04:amd64",
+    "com.ubuntu.cloud:server:21.10:amd64"
+   ],
+   "updated": "Tue, 16 May 2023 06:32:08 +0000",
+   "clouds": [
+    {
+     "region": "Australia Central",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Australia Central 2",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Australia East",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Australia Southeast",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Brazil South",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Brazil Southeast",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Canada Central",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Canada East",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Central India",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Central US",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Central US EUAP",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "China East",
+     "endpoint": "https://management.core.chinacloudapi.cn/"
+    },
+    {
+     "region": "China East 2",
+     "endpoint": "https://management.core.chinacloudapi.cn/"
+    },
+    {
+     "region": "China North",
+     "endpoint": "https://management.core.chinacloudapi.cn/"
+    },
+    {
+     "region": "China North 2",
+     "endpoint": "https://management.core.chinacloudapi.cn/"
+    },
+    {
+     "region": "East Asia",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "East US",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "East US 2",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "East US 2 EUAP",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "France Central",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "France South",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Germany North",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Germany West Central",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Israel Central",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Italy North",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Japan East",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Japan West",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Jio India Central",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Jio India West",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Korea Central",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Korea South",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Malaysia South",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "North Central US",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "North Europe",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Norway East",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Norway West",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Poland Central",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Qatar Central",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "South Africa North",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "South Africa West",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "South Central US",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "South India",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Southeast Asia",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Sweden Central",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Sweden South",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Switzerland North",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "Switzerland West",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "UAE Central",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "UAE North",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "UK South",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "UK West",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "West Central US",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "West Europe",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "West India",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "West US",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "West US 2",
+     "endpoint": "https://management.core.windows.net/"
+    },
+    {
+     "region": "West US 3",
+     "endpoint": "https://management.core.windows.net/"
+    }
+   ],
+   "path": "streams/v1/com.ubuntu.cloud:released:azure.json"
+  },
+  "com.ubuntu.cloud:released:aws-cn": {
+   "cloudname": "aws-cn",
+   "datatype": "image-ids",
+   "format": "products:1.0",
+   "products": [
+    "com.ubuntu.cloud:server:14.04:amd64",
+    "com.ubuntu.cloud:server:16.04:amd64",
+    "com.ubuntu.cloud:server:16.04:arm64",
+    "com.ubuntu.cloud:server:18.04:amd64",
+    "com.ubuntu.cloud:server:18.10:amd64",
+    "com.ubuntu.cloud:server:20.04:amd64",
+    "com.ubuntu.cloud:server:20.04:arm64",
+    "com.ubuntu.cloud:server:22.04:amd64",
+    "com.ubuntu.cloud:server:22.04:arm64",
+    "com.ubuntu.cloud:server:23.10:amd64",
+    "com.ubuntu.cloud:server:23.10:arm64",
+    "com.ubuntu.cloud:server:24.04:amd64",
+    "com.ubuntu.cloud:server:24.04:arm64",
+    "com.ubuntu.cloud:server:24.10:amd64",
+    "com.ubuntu.cloud:server:24.10:arm64",
+    "com.ubuntu.cloud:server:25.04:amd64",
+    "com.ubuntu.cloud:server:25.04:arm64",
+    "com.ubuntu.cloud:server:25.10:amd64",
+    "com.ubuntu.cloud:server:25.10:arm64",
+    "com.ubuntu.cloud:server:26.04:amd64",
+    "com.ubuntu.cloud:server:26.04:arm64",
+    "com.ubuntu.cloud:server:26.10:amd64",
+    "com.ubuntu.cloud:server:26.10:arm64"
+   ],
+   "updated": "Fri, 27 Nov 2026 21:02:38 +0000",
+   "clouds": [
+    {
+     "region": "cn-north-1",
+     "endpoint": "https://ec2.cn-north-1.amazonaws.com.cn"
+    },
+    {
+     "region": "cn-northwest-1",
+     "endpoint": "https://ec2.cn-northwest-1.amazonaws.com.cn"
+    }
+   ],
+   "path": "streams/v1/com.ubuntu.cloud:released:aws-cn.json"
+  }
+ }
+}

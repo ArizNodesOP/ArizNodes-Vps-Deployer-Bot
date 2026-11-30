@@ -12,7 +12,7 @@ from .. import images, lxd
 from .. import ui as T
 from ..base import AzCog, Ctx, admin_only, cmd
 from ..config import cfg
-from ..core import SSH_SCRIPT, UserError
+from ..core import NET_CHECK, SSH_SCRIPT, UserError
 from ..images import PLANS
 from ..pages import Pages, ask, chunk_lines
 from ..views import DeployFlow, ManageView, animate, dm_credentials, code_block
@@ -312,7 +312,7 @@ class VPS(AzCog):
         if status == "Running":
             ip = await lxd.ipv4(remote, v["container"])
             rows.append(f"{T.e('on') if ip else T.e('off')} Internal IP: `{ip or 'none'}`")
-            checks = [("Internet (ping 1.1.1.1)", "ping -c1 -W2 1.1.1.1 >/dev/null 2>&1"),
+            checks = [("Internet (1.1.1.1)", NET_CHECK),
                       ("DNS (google.com)", "getent hosts google.com >/dev/null 2>&1 || nslookup google.com >/dev/null 2>&1"),
                       ("SSH daemon", "(ss -ltn 2>/dev/null || netstat -ltn 2>/dev/null) | grep -q ':22 '")]
             for label, sh in checks:

@@ -207,6 +207,7 @@ NETFIX
 chmod +x "$1"
 }
 
+NETCHK="ping -c1 -W2 1.1.1.1 >/dev/null 2>&1 || (command -v bash >/dev/null 2>&1 && timeout 4 bash -c 'exec 3<>/dev/tcp/1.1.1.1/443' >/dev/null 2>&1) || wget -q -T4 -O /dev/null --spider http://1.1.1.1 >/dev/null 2>&1 || curl -fsS -m4 -o /dev/null http://1.1.1.1 >/dev/null 2>&1"
 # A REAL container test: launch, wait for IP, run a command, check internet, delete.
 selftest() {  # selftest [remote]
   local remote="${1:-}" n="az-selftest-$$" pre="" fail=0 ip="" i
@@ -226,7 +227,7 @@ selftest() {  # selftest [remote]
   for i in $(seq 1 45); do ip="$(lxc list "${pre}" --format csv -c n,4 2>/dev/null | grep "^$n," | grep -oE '([0-9]{1,3}\.){3}[0-9]{1,3}' | head -n1)"; [ -n "$ip" ] && break; sleep 2; done
   [ -n "$ip" ] && ok "Got an IP address ($ip)" || { bad "No IP address (DHCP/bridge problem — run: sudo bash install.sh --fix-network)"; fail=1; }
   if lxc exec "${pre}${n}" -- sh -c 'echo az-ok' 2>/dev/null | grep -q az-ok; then ok "Commands run inside the container"; else bad "Cannot run commands inside the container"; fail=1; fi
-  if lxc exec "${pre}${n}" -- sh -c 'ping -c1 -W3 1.1.1.1 >/dev/null 2>&1'; then ok "Container has internet"; else bad "Container has no internet (run: sudo bash install.sh --fix-network)"; fail=1; fi
+  if lxc exec "${pre}${n}" -- sh -c "$NETCHK"; then ok "Container has internet"; else bad "Container has no internet (run: sudo bash install.sh --fix-network)"; fail=1; fi
   lxc delete --force "${pre}${n}" >>"$LOG" 2>&1 && ok "Test container deleted" || warn "Could not delete $n — remove it with: lxc delete -f $n"
   [ $fail = 0 ] && ok "${B}Containers are real and working.${R}" || warn "Containers are created but something above needs fixing."
   return $fail

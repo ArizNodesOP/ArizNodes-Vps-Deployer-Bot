@@ -70,6 +70,8 @@ elif command -v netstat >/dev/null 2>&1; then netstat -ltn 2>/dev/null | grep -q
 exit 0
 """
 
+NET_CHECK = "ping -c1 -W2 1.1.1.1 >/dev/null 2>&1 || (command -v bash >/dev/null 2>&1 && timeout 4 bash -c 'exec 3<>/dev/tcp/1.1.1.1/443' >/dev/null 2>&1) || wget -q -T4 -O /dev/null --spider http://1.1.1.1 >/dev/null 2>&1 || curl -fsS -m4 -o /dev/null http://1.1.1.1 >/dev/null 2>&1"
+
 SSHX_SCRIPT = r"""
 set +e
 export DEBIAN_FRONTEND=noninteractive
@@ -342,7 +344,7 @@ class Service:
             raise UserError("The VPS started but never got an IP address. Run `-netfix` / check `lxdbr0` on the host.")
         net_ok = False
         for _ in range(15):
-            rc, _, _ = await lxd.exec_sh(remote, name, "ping -c1 -W2 1.1.1.1 >/dev/null 2>&1 || ping -c1 -w2 1.1.1.1 >/dev/null 2>&1", timeout=15, check=False)
+            rc, _, _ = await lxd.exec_sh(remote, name, NET_CHECK, timeout=15, check=False)
             if rc == 0:
                 net_ok = True
                 break
