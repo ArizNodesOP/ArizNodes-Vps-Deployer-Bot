@@ -386,3 +386,37 @@
 [2026-12-07 21:39:41Z INFO JobDispatcher] Successfully renew job 17f917c8-3bcb-53da-8bd2-5cc61a7b147e, job is valid till 12/07/2026 22:24:41
 [2026-12-07 21:40:41Z INFO JobDispatcher] Successfully renew job 17f917c8-3bcb-53da-8bd2-5cc61a7b147e, job is valid till 12/07/2026 22:25:41
 [2026-12-07 21:41:41Z INFO JobDispatcher] Successfully renew job 17f917c8-3bcb-53da-8bd2-5cc61a7b147e, job is valid till 12/07/2026 22:26:41
+[2026-12-07 21:43:41Z ERR  GitHubActionsService] POST request to https://run-actions-2-azure-eastus.actions.githubusercontent.com/320/renewjob failed. System.Net.Http.HttpRequestException: An error occurred while sending the request.
+ ---> System.Net.Http.HttpIOException: The response ended prematurely. (ResponseEnded)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithNtAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean isProxyAuth, HttpConnection connection, HttpConnectionPool connectionPool, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at GitHub.Services.Common.RawHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at GitHub.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+[2026-12-07 21:43:41Z ERR  RunServer] Catch exception during request
+[2026-12-07 21:43:41Z ERR  RunServer] System.Net.Http.HttpRequestException: An error occurred while sending the request.
+ ---> System.Net.Http.HttpIOException: The response ended prematurely. (ResponseEnded)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at GitHub.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync(HttpRequestMessage message, HttpCompletionOption completionOption, Object userState, CancellationToken cancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync[T](HttpRequestMessage message, Boolean readErrorBody, Object userState, CancellationToken cancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync[T](HttpMethod method, IEnumerable`1 additionalHeaders, Uri requestUri, HttpContent content, IEnumerable`1 queryParameters, Boolean readErrorBody, Object userState, CancellationToken cancellationToken)
+   at GitHub.Actions.RunService.WebApi.RunServiceHttpClient.RenewJobAsync(Uri requestUri, Guid planId, Guid jobId, CancellationToken cancellationToken)
+   at GitHub.Runner.Common.RunServer.<>c__DisplayClass8_0.<<RenewJobAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at GitHub.Runner.Common.RunnerService.RetryRequest[T](Func`1 func, CancellationToken cancellationToken, Int32 maxAttempts, Func`2 shouldRetry)
+[2026-12-07 21:43:41Z ERR  RunServer] #####################################################
+[2026-12-07 21:43:41Z ERR  RunServer] System.Net.Http.HttpIOException: The response ended prematurely. (ResponseEnded)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+[2026-12-07 21:43:41Z WARN RunServer] Back off 9.841 seconds before next retry. 4 attempt left.
+[2026-12-07 21:43:51Z INFO JobDispatcher] Successfully renew job 17f917c8-3bcb-53da-8bd2-5cc61a7b147e, job is valid till 12/07/2026 22:28:51
+[2026-12-07 21:44:51Z INFO JobDispatcher] Successfully renew job 17f917c8-3bcb-53da-8bd2-5cc61a7b147e, job is valid till 12/07/2026 22:29:51
+[2026-12-07 21:45:51Z INFO JobDispatcher] Successfully renew job 17f917c8-3bcb-53da-8bd2-5cc61a7b147e, job is valid till 12/07/2026 22:30:51
+[2026-12-07 21:46:51Z INFO JobDispatcher] Successfully renew job 17f917c8-3bcb-53da-8bd2-5cc61a7b147e, job is valid till 12/07/2026 22:31:51
+[2026-12-07 21:47:51Z INFO JobDispatcher] Successfully renew job 17f917c8-3bcb-53da-8bd2-5cc61a7b147e, job is valid till 12/07/2026 22:32:51
