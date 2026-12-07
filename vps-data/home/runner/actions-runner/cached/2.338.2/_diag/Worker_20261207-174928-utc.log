@@ -9317,3 +9317,172 @@ Object name: 'System.Net.WebSockets.ClientWebSocket'.
 [2026-12-07 23:19:39Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
 [2026-12-07 23:19:39Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
 [2026-12-07 23:19:41Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'c0748c9e-2b44-4788-bf94-ad0452d09029', success rate: 1/1.
+[2026-12-07 23:19:44Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'c0748c9e-2b44-4788-bf94-ad0452d09029', success rate: 1/1.
+[2026-12-07 23:19:49Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:19:49Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:19:49Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:19:59Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:19:59Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:19:59Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:20:09Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:20:09Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:20:09Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:20:19Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:20:19Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:20:19Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:20:29Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:20:29Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:20:29Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:20:39Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:20:39Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:20:39Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:20:49Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:20:49Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:20:49Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:20:59Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:20:59Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:20:59Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:21:09Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:21:09Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:21:09Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:21:19Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:21:19Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:21:19Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:21:29Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:21:29Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:21:29Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:21:39Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:21:39Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:21:39Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:21:49Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:21:49Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:21:49Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:21:59Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:21:59Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:21:59Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:22:09Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:22:09Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:22:09Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:22:19Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:22:19Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:22:19Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:22:29Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:22:29Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:22:29Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:22:39Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:22:39Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:22:39Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:22:49Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:22:49Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:22:49Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:22:59Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:22:59Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:22:59Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:23:09Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:23:09Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:23:09Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:23:19Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:23:19Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:23:19Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:23:29Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:23:29Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:23:29Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:23:39Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:23:39Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:23:39Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:23:49Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:23:49Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:23:49Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:23:59Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:23:59Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:23:59Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:24:09Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:24:09Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:24:09Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:24:19Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:24:19Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:24:19Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:24:29Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:24:29Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:24:29Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:24:36Z INFO BrokerServer] Runner websocket received a ping: ping 2026-12-07T23:24:36Z
+[2026-12-07 23:24:36Z INFO BrokerServer] Runner replied via websocket with: ping 2026-12-07T23:24:36Z
+[2026-12-07 23:24:39Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:24:39Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:24:39Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:24:44Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'c0748c9e-2b44-4788-bf94-ad0452d09029', success rate: 1/1.
+[2026-12-07 23:24:45Z INFO ProcessInvokerWrapper] Finished process 2385 with exit code 0, and elapsed time 05:35:05.0091279.
+[2026-12-07 23:24:45Z INFO CreateStepSummaryCommand] Step Summary file (/home/runner/work/_temp/_runner_file_commands/step_summary_a63328fe-c9ea-4a90-9084-e5819d2bdf75) is empty; skipping attachment upload
+[2026-12-07 23:24:45Z INFO CreateArtifactsFileCommand] Processing $GITHUB_ARTIFACTS file '/home/runner/work/_temp/_runner_file_commands/artifacts_a63328fe-c9ea-4a90-9084-e5819d2bdf75'
+[2026-12-07 23:24:45Z INFO CreateArtifactsFileCommand] $GITHUB_ARTIFACTS file is empty; nothing to process.
+[2026-12-07 23:24:45Z INFO StepsRunner] Step result: 
+[2026-12-07 23:24:45Z INFO ExecutionContext] Publish step telemetry for current step {
+  "action": "sh",
+  "type": "run",
+  "stage": "Main",
+  "stepId": "c0748c9e-2b44-4788-bf94-ad0452d09029",
+  "stepContextName": "__run_4",
+  "result": "succeeded",
+  "errorMessages": [],
+  "executionTimeInSeconds": 20106,
+  "startTime": "2026-12-07T17:49:40.6693392Z",
+  "finishTime": "2026-12-07T23:24:45.7726768Z"
+}.
+[2026-12-07 23:24:45Z INFO StepsRunner] No need for updating job result with current step result 'Succeeded'.
+[2026-12-07 23:24:45Z INFO StepsRunner] Current state: job state = ''
+[2026-12-07 23:24:45Z INFO StepsRunner] Processing step: DisplayName='Final backup'
+[2026-12-07 23:24:45Z INFO StepsRunner] Evaluating: always()
+[2026-12-07 23:24:45Z INFO StepsRunner] Result: true
+[2026-12-07 23:24:45Z INFO StepsRunner] Starting the step.
+[2026-12-07 23:24:45Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:24:45Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:24:45Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:24:45Z INFO HostContext] Well known directory 'Temp': '/home/runner/work/_temp'
+[2026-12-07 23:24:45Z INFO ExecutionContext] Write event payload to /home/runner/work/_temp/_github_workflow/event.json
+[2026-12-07 23:24:45Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:24:45Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:24:45Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:24:45Z INFO HostContext] Well known directory 'Temp': '/home/runner/work/_temp'
+[2026-12-07 23:24:45Z INFO ExtensionManager] Getting extensions for interface: 'GitHub.Runner.Worker.IFileCommandExtension'
+[2026-12-07 23:24:45Z INFO ArtifactsListFileCommand] Wrote $GITHUB_ARTIFACTS_LIST with 0 subject(s) to '/home/runner/work/_temp/_runner_file_commands/artifacts_list_69e54408-90fc-4404-81fa-1becc8259422'
+[2026-12-07 23:24:45Z INFO ExtensionManager] Getting extensions for interface: 'GitHub.Runner.Worker.IActionCommandExtension'
+[2026-12-07 23:24:45Z INFO ActionCommandManager] Register action command extension for command internal-set-repo-path
+[2026-12-07 23:24:45Z INFO ActionCommandManager] Register action command extension for command set-env
+[2026-12-07 23:24:45Z INFO ActionCommandManager] Register action command extension for command set-output
+[2026-12-07 23:24:45Z INFO ActionCommandManager] Register action command extension for command save-state
+[2026-12-07 23:24:45Z INFO ActionCommandManager] Register action command extension for command add-path
+[2026-12-07 23:24:45Z INFO ActionCommandManager] Register action command extension for command add-mask
+[2026-12-07 23:24:45Z INFO ActionCommandManager] Register action command extension for command add-matcher
+[2026-12-07 23:24:45Z INFO ActionCommandManager] Register action command extension for command remove-matcher
+[2026-12-07 23:24:45Z INFO ActionCommandManager] Register action command extension for command warning
+[2026-12-07 23:24:45Z INFO ActionCommandManager] Register action command extension for command error
+[2026-12-07 23:24:45Z INFO ActionCommandManager] Register action command extension for command notice
+[2026-12-07 23:24:45Z INFO ActionCommandManager] Register action command extension for command debug
+[2026-12-07 23:24:45Z INFO ActionCommandManager] Register action command extension for command group
+[2026-12-07 23:24:45Z INFO ActionCommandManager] Register action command extension for command endgroup
+[2026-12-07 23:24:45Z INFO ActionCommandManager] Register action command extension for command echo
+[2026-12-07 23:24:45Z INFO ScriptHandler] Which2: 'bash'
+[2026-12-07 23:24:45Z INFO ScriptHandler] Location: '/usr/bin/bash'
+[2026-12-07 23:24:45Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-07 23:24:45Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-07 23:24:45Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-07 23:24:45Z INFO HostContext] Well known directory 'Temp': '/home/runner/work/_temp'
+[2026-12-07 23:24:45Z INFO ScriptHandler] Which2: 'bash'
+[2026-12-07 23:24:45Z INFO ScriptHandler] Location: '/usr/bin/bash'
+[2026-12-07 23:24:45Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-07 23:24:45Z INFO ProcessInvokerWrapper]   File name: '/usr/bin/bash'
+[2026-12-07 23:24:45Z INFO ProcessInvokerWrapper]   Arguments: '-e /home/runner/work/_temp/5c805508-cfe2-450e-b393-c38372410c9e.sh'
+[2026-12-07 23:24:45Z INFO ProcessInvokerWrapper]   Working directory: '/home/runner/work/ArizNodes-Vps-Deployer-Bot/ArizNodes-Vps-Deployer-Bot'
+[2026-12-07 23:24:45Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-07 23:24:45Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-12-07 23:24:45Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2026-12-07 23:24:45Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-07 23:24:45Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2026-12-07 23:24:45Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-07 23:24:45Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2026-12-07 23:24:45Z INFO ProcessInvokerWrapper] Updated oom_score_adj to 500 for PID: 9786.
+[2026-12-07 23:24:45Z INFO ProcessInvokerWrapper] Process started with process id 9786, waiting for process exit.
+[2026-12-07 23:24:46Z INFO JobServerQueue] Got a step log file to send to results service.
+[2026-12-07 23:24:46Z INFO JobServerQueue] Starting upload of step log file to results service ResultsLog, /home/runner/actions-runner/cached/2.338.2/_diag/blocks/30935b98-63af-804d-a12e-43f472e0cc31_c0748c9e-2b44-4788-bf94-ad0452d09029.1
+[2026-12-07 23:24:46Z INFO JobServerQueue] Try to upload 1 log files or attachments, success rate: 1/1.
+[2026-12-07 23:24:46Z INFO JobServerQueue] Try to append 1 batches web console lines for record '67b65b2f-40cf-4527-b2a6-782e0eb0c649', success rate: 1/1.
