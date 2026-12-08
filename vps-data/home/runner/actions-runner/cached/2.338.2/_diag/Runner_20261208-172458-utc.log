@@ -166,3 +166,18 @@
 [2026-12-08 17:35:13Z WARN GitHubActionsService] Attempt 1 of POST request to https://run-actions-1-azure-eastus.actions.githubusercontent.com/101/renewjob failed (HTTP Status: ServiceUnavailable). The operation will be retried in 10.913 seconds.
 [2026-12-08 17:35:34Z WARN GitHubActionsService] Attempt 2 of POST request to https://run-actions-1-azure-eastus.actions.githubusercontent.com/101/renewjob failed (HTTP Status: ServiceUnavailable). The operation will be retried in 13.375 seconds.
 [2026-12-08 17:35:53Z WARN GitHubActionsService] Attempt 3 of POST request to https://run-actions-1-azure-eastus.actions.githubusercontent.com/101/renewjob failed (HTTP Status: ServiceUnavailable). The operation will be retried in 16.125 seconds.
+[2026-12-08 17:36:15Z ERR  GitHubActionsService] Attempt 4 of POST request to https://run-actions-1-azure-eastus.actions.githubusercontent.com/101/renewjob failed (HTTP Status: ServiceUnavailable). The maximum number of attempts has been reached.
+[2026-12-08 17:36:15Z ERR  RunServer] Catch exception during request
+[2026-12-08 17:36:15Z ERR  RunServer] System.Exception: Failed to renew job: Error: Service Unavailable. upstream connect error or disconnect/reset before headers. retried and the latest reset reason: connection timeout
+   at GitHub.Actions.RunService.WebApi.RunServiceHttpClient.RenewJobAsync(Uri requestUri, Guid planId, Guid jobId, CancellationToken cancellationToken)
+   at GitHub.Runner.Common.RunServer.<>c__DisplayClass8_0.<<RenewJobAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at GitHub.Runner.Common.RunnerService.RetryRequest[T](Func`1 func, CancellationToken cancellationToken, Int32 maxAttempts, Func`2 shouldRetry)
+[2026-12-08 17:36:15Z WARN RunServer] Back off 6.958 seconds before next retry. 4 attempt left.
+[2026-12-08 17:36:33Z WARN GitHubActionsService] Attempt 1 of POST request to https://run-actions-1-azure-eastus.actions.githubusercontent.com/101/renewjob failed (HTTP Status: ServiceUnavailable). The operation will be retried in 10.819 seconds.
+[2026-12-08 17:36:48Z WARN GitHubActionsService] Attempt 2 of POST request to https://run-actions-1-azure-eastus.actions.githubusercontent.com/101/renewjob failed (HTTP Status: ServiceUnavailable). The operation will be retried in 12.856 seconds.
+[2026-12-08 17:37:11Z WARN GitHubActionsService] Attempt 3 of POST request to https://run-actions-1-azure-eastus.actions.githubusercontent.com/101/renewjob failed (HTTP Status: ServiceUnavailable). The operation will be retried in 16.811 seconds.
+[2026-12-08 17:37:28Z INFO JobDispatcher] Successfully renew job e50f478f-bd7e-5440-8b99-982bc6a0fb5f, job is valid till 12/08/2026 18:22:28
+[2026-12-08 17:38:28Z INFO JobDispatcher] Successfully renew job e50f478f-bd7e-5440-8b99-982bc6a0fb5f, job is valid till 12/08/2026 18:23:28
+[2026-12-08 17:39:28Z INFO JobDispatcher] Successfully renew job e50f478f-bd7e-5440-8b99-982bc6a0fb5f, job is valid till 12/08/2026 18:24:28
+[2026-12-08 17:40:28Z INFO JobDispatcher] Successfully renew job e50f478f-bd7e-5440-8b99-982bc6a0fb5f, job is valid till 12/08/2026 18:25:28
