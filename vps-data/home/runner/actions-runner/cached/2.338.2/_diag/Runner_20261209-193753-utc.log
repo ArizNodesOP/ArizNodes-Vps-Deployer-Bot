@@ -1,0 +1,162 @@
+[2026-12-09 19:37:53Z INFO HostContext] No proxy settings were found based on environmental variables (http_proxy/https_proxy/HTTP_PROXY/HTTPS_PROXY)
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-09 19:37:53Z INFO HostContext] Well known config file 'Credentials': '/home/runner/actions-runner/cached/2.338.2/.credentials'
+[2026-12-09 19:37:53Z INFO HostContext] Pull OrchestrationId f8d0a62f-8378-8a34-8929-2116659ef0b9.Build-VPS.__default from runner JWT claims
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-09 19:37:53Z INFO HostContext] Well known config file 'Runner': '/home/runner/actions-runner/cached/2.338.2/.runner'
+[2026-12-09 19:37:53Z INFO Listener] Runner is built for Linux (X64) - linux-x64.
+[2026-12-09 19:37:53Z INFO Listener] RuntimeInformation: Ubuntu 26.04.1 LTS.
+[2026-12-09 19:37:53Z INFO Listener] Version: 2.338.2
+[2026-12-09 19:37:53Z INFO Listener] Commit: d1eb12d4b115c301201de27d667284e1a80f2ab5
+[2026-12-09 19:37:53Z INFO Listener] Culture: 
+[2026-12-09 19:37:53Z INFO Listener] UI Culture: 
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-09 19:37:53Z INFO Listener] Validating directory permissions for: '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-09 19:37:53Z INFO CommandLineParser] Parse
+[2026-12-09 19:37:53Z INFO CommandLineParser] Parsing 1 args
+[2026-12-09 19:37:53Z INFO CommandLineParser] parsing argument
+[2026-12-09 19:37:53Z INFO CommandLineParser] HasArgs: False
+[2026-12-09 19:37:53Z INFO CommandLineParser] Adding Command: run
+[2026-12-09 19:37:53Z INFO Listener] Arguments parsed
+[2026-12-09 19:37:53Z INFO Runner] ExecuteCommand
+[2026-12-09 19:37:53Z INFO ConfigurationStore] currentAssemblyLocation: /home/runner/actions-runner/cached/2.338.2/bin/Runner.Listener.dll
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-09 19:37:53Z INFO ConfigurationStore] binPath: /home/runner/actions-runner/cached/2.338.2/bin
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-09 19:37:53Z INFO ConfigurationStore] RootFolder: /home/runner/actions-runner/cached/2.338.2
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-09 19:37:53Z INFO HostContext] Well known config file 'Runner': '/home/runner/actions-runner/cached/2.338.2/.runner'
+[2026-12-09 19:37:53Z INFO ConfigurationStore] ConfigFilePath: /home/runner/actions-runner/cached/2.338.2/.runner
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-09 19:37:53Z INFO HostContext] Well known config file 'MigratedRunner': '/home/runner/actions-runner/cached/2.338.2/.runner_migrated'
+[2026-12-09 19:37:53Z INFO ConfigurationStore] MigratedConfigFilePath: /home/runner/actions-runner/cached/2.338.2/.runner_migrated
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-09 19:37:53Z INFO HostContext] Well known config file 'Credentials': '/home/runner/actions-runner/cached/2.338.2/.credentials'
+[2026-12-09 19:37:53Z INFO ConfigurationStore] CredFilePath: /home/runner/actions-runner/cached/2.338.2/.credentials
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-09 19:37:53Z INFO HostContext] Well known config file 'MigratedCredentials': '/home/runner/actions-runner/cached/2.338.2/.credentials_migrated'
+[2026-12-09 19:37:53Z INFO ConfigurationStore] MigratedCredFilePath: /home/runner/actions-runner/cached/2.338.2/.credentials_migrated
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-09 19:37:53Z INFO HostContext] Well known config file 'Service': '/home/runner/actions-runner/cached/2.338.2/.service'
+[2026-12-09 19:37:53Z INFO ConfigurationStore] ServiceConfigFilePath: /home/runner/actions-runner/cached/2.338.2/.service
+[2026-12-09 19:37:53Z INFO CommandSettings] Flag 'help': 'False'
+[2026-12-09 19:37:53Z INFO CommandSettings] Flag 'version': 'False'
+[2026-12-09 19:37:53Z INFO CommandSettings] Flag 'commit': 'False'
+[2026-12-09 19:37:53Z INFO CommandSettings] Flag 'check': 'False'
+[2026-12-09 19:37:53Z INFO CommandSettings] Command 'configure': 'False'
+[2026-12-09 19:37:53Z INFO CommandSettings] Command 'remove': 'False'
+[2026-12-09 19:37:53Z INFO CommandSettings] Command 'warmup': 'False'
+[2026-12-09 19:37:53Z INFO ConfigurationManager] LoadSettings
+[2026-12-09 19:37:53Z INFO ConfigurationStore] IsConfigured()
+[2026-12-09 19:37:53Z INFO ConfigurationStore] IsConfigured: True
+[2026-12-09 19:37:53Z INFO ConfigurationManager] Is configured: True
+[2026-12-09 19:37:53Z INFO ConfigurationStore] Read setting file: 281 chars
+[2026-12-09 19:37:53Z INFO ConfigurationManager] Settings Loaded
+[2026-12-09 19:37:53Z INFO ConfigurationStore] IsServiceConfigured()
+[2026-12-09 19:37:53Z INFO ConfigurationStore] IsServiceConfigured: False
+[2026-12-09 19:37:53Z INFO CommandSettings] Command 'run': 'True'
+[2026-12-09 19:37:53Z INFO ConfigurationStore] IsConfigured()
+[2026-12-09 19:37:53Z INFO ConfigurationStore] IsConfigured: True
+[2026-12-09 19:37:53Z INFO ConfigurationManager] Is configured: True
+[2026-12-09 19:37:53Z INFO Runner] Could not parse the argument value '' for StartupType. Defaulting to Manual
+[2026-12-09 19:37:53Z INFO Runner] Set runner startup type - Manual
+[2026-12-09 19:37:53Z INFO CommandSettings] Flag 'once': 'False'
+[2026-12-09 19:37:53Z INFO CommandSettings] Flag 'once': 'False'
+[2026-12-09 19:37:53Z INFO Runner] RunAsync
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-09 19:37:53Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-09 19:37:53Z INFO Runner] Validating directory permissions for: '/home/runner/work'
+[2026-12-09 19:37:53Z INFO ConfigurationManager] LoadMigratedSettings
+[2026-12-09 19:37:53Z INFO ConfigurationStore] IsMigratedConfigured()
+[2026-12-09 19:37:53Z INFO ConfigurationStore] IsMigratedConfigured: False
+[2026-12-09 19:37:53Z INFO Runner] Failed to load migrated settings: No migrated configuration found.
+[2026-12-09 19:37:53Z INFO Runner] Falling back to original .runner settings
+[2026-12-09 19:37:53Z INFO Runner] Using BrokerMessageListener
+[2026-12-09 19:37:53Z INFO BrokerMessageListener] Using provided settings
+[2026-12-09 19:37:53Z INFO BrokerMessageListener] {
+  "AgentId": 1000000316,
+  "AgentName": "GitHub Actions 1000000316",
+  "SkipSessionRecover": true,
+  "PoolName": "GitHub Actions",
+  "ServerUrl": "",
+  "WorkFolder": "/home/runner/work",
+  "UseV2Flow": true,
+  "ServerUrlV2": "https://broker.actions.githubusercontent.com"
+}
+[2026-12-09 19:37:53Z INFO BrokerMessageListener] Loading Credentials
+[2026-12-09 19:37:53Z INFO ConfigurationStore] HasCredentials()
+[2026-12-09 19:37:53Z INFO ConfigurationStore] stored True
+[2026-12-09 19:37:53Z INFO CredentialManager] GetCredentialProvider
+[2026-12-09 19:37:53Z INFO CredentialManager] Creating type OAuthAccessToken
+[2026-12-09 19:37:53Z INFO CredentialManager] Creating credential type: OAuthAccessToken
+[2026-12-09 19:37:53Z INFO OAuthAccessTokenCredential] GetVssCredentials
+[2026-12-09 19:37:53Z INFO OAuthAccessTokenCredential] token retrieved: 1543 chars
+[2026-12-09 19:37:53Z INFO OAuthAccessTokenCredential] cred created
+[2026-12-09 19:37:53Z INFO BrokerMessageListener] Attempt to create session.
+[2026-12-09 19:37:53Z INFO BrokerMessageListener] Connecting to the Broker Server...
+[2026-12-09 19:37:53Z INFO ConfigurationStore] HasCredentials()
+[2026-12-09 19:37:53Z INFO ConfigurationStore] stored True
+[2026-12-09 19:37:53Z INFO CredentialManager] GetCredentialProvider
+[2026-12-09 19:37:53Z INFO CredentialManager] Creating type OAuthAccessToken
+[2026-12-09 19:37:53Z INFO CredentialManager] Creating credential type: OAuthAccessToken
+[2026-12-09 19:37:53Z INFO OAuthAccessTokenCredential] GetVssCredentials
+[2026-12-09 19:37:53Z INFO OAuthAccessTokenCredential] token retrieved: 1543 chars
+[2026-12-09 19:37:53Z INFO OAuthAccessTokenCredential] cred created
+[2026-12-09 19:37:53Z INFO BrokerMessageListener] VssConnection created
+[2026-12-09 19:37:53Z INFO Terminal] WRITE LINE: 
+[2026-12-09 19:37:53Z INFO Terminal] WRITE LINE: 
+[2026-12-09 19:37:54Z INFO BrokerMessageListener] Session created.
+[2026-12-09 19:37:54Z INFO Terminal] WRITE LINE: Current runner version: '2.338.2'
+[2026-12-09 19:37:54Z INFO Terminal] WRITE LINE: 2026-12-09 19:37:54Z: Listening for Jobs
+[2026-12-09 19:37:54Z INFO JobDispatcher] Set runner/worker IPC timeout to 30 seconds.
+[2026-12-09 19:37:54Z INFO BrokerMessageListener] Acknowledging runner request 'eaaf25b1-05e1-579c-aad9-2027afcfa9ce'.
+[2026-12-09 19:37:54Z INFO ConfigurationStore] HasCredentials()
+[2026-12-09 19:37:54Z INFO ConfigurationStore] stored True
+[2026-12-09 19:37:54Z INFO CredentialManager] GetCredentialProvider
+[2026-12-09 19:37:54Z INFO CredentialManager] Creating type OAuthAccessToken
+[2026-12-09 19:37:54Z INFO CredentialManager] Creating credential type: OAuthAccessToken
+[2026-12-09 19:37:54Z INFO OAuthAccessTokenCredential] GetVssCredentials
+[2026-12-09 19:37:54Z INFO OAuthAccessTokenCredential] token retrieved: 1543 chars
+[2026-12-09 19:37:54Z INFO OAuthAccessTokenCredential] cred created
+[2026-12-09 19:37:55Z INFO JobDispatcher] Job request 0 for plan f8d0a62f-8378-8a34-8929-2116659ef0b9 job eaaf25b1-05e1-579c-aad9-2027afcfa9ce received.
+[2026-12-09 19:37:55Z INFO JobDispatcher] Pull OrchestrationId f8d0a62f-8378-8a34-8929-2116659ef0b9.Build-VPS.__default from JWT claims
+[2026-12-09 19:37:55Z INFO JobDispatcher] Start dispatcher for one time used runner.
+[2026-12-09 19:37:55Z INFO BrokerMessageListener] Received job status event. JobState: Busy
+[2026-12-09 19:37:55Z INFO BrokerMessageListener] _getMessagesTokenSource is already disposed.
+[2026-12-09 19:37:55Z INFO Terminal] WRITE LINE: 2026-12-09 19:37:55Z: Running job: Build-VPS
+[2026-12-09 19:37:55Z INFO JobDispatcher] Start renew job request 0 for job eaaf25b1-05e1-579c-aad9-2027afcfa9ce.
+[2026-12-09 19:37:55Z INFO Runner] One time used runner received job message.
+[2026-12-09 19:37:56Z INFO JobDispatcher] Successfully renew job eaaf25b1-05e1-579c-aad9-2027afcfa9ce, job is valid till 12/09/2026 20:22:55
+[2026-12-09 19:37:56Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-09 19:37:56Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-09 19:37:56Z INFO ProcessInvokerWrapper]   File name: '/home/runner/actions-runner/cached/2.338.2/bin/Runner.Worker'
+[2026-12-09 19:37:56Z INFO ProcessInvokerWrapper]   Arguments: 'spawnclient 142 145'
+[2026-12-09 19:37:56Z INFO ProcessInvokerWrapper]   Working directory: '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-09 19:37:56Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-09 19:37:56Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-12-09 19:37:56Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'True'
+[2026-12-09 19:37:56Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-09 19:37:56Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2026-12-09 19:37:56Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-09 19:37:56Z INFO ProcessInvokerWrapper]   High priority process: 'True'
+[2026-12-09 19:37:56Z INFO ProcessInvokerWrapper] Process started with process id 2033, waiting for process exit.
+[2026-12-09 19:37:56Z INFO JobDispatcher] Send job request message to worker for job eaaf25b1-05e1-579c-aad9-2027afcfa9ce.
+[2026-12-09 19:37:56Z INFO ProcessChannel] Sending message of length 30398, with hash '97353af16b1aa752b0367e4a48ba5109e25f9ece3257d301ba9eb03f2636874b'
+[2026-12-09 19:37:56Z INFO JobNotification] Entering JobStarted Notification
+[2026-12-09 19:37:56Z INFO JobNotification] Entering StartMonitor
+[2026-12-09 19:38:56Z INFO JobDispatcher] Successfully renew job eaaf25b1-05e1-579c-aad9-2027afcfa9ce, job is valid till 12/09/2026 20:23:56
+[2026-12-09 19:39:56Z INFO JobDispatcher] Successfully renew job eaaf25b1-05e1-579c-aad9-2027afcfa9ce, job is valid till 12/09/2026 20:24:56
+[2026-12-09 19:40:56Z INFO JobDispatcher] Successfully renew job eaaf25b1-05e1-579c-aad9-2027afcfa9ce, job is valid till 12/09/2026 20:25:56
+[2026-12-09 19:41:56Z INFO JobDispatcher] Successfully renew job eaaf25b1-05e1-579c-aad9-2027afcfa9ce, job is valid till 12/09/2026 20:26:56
+[2026-12-09 19:42:56Z INFO JobDispatcher] Successfully renew job eaaf25b1-05e1-579c-aad9-2027afcfa9ce, job is valid till 12/09/2026 20:27:56
+[2026-12-09 19:43:56Z INFO JobDispatcher] Successfully renew job eaaf25b1-05e1-579c-aad9-2027afcfa9ce, job is valid till 12/09/2026 20:28:56
