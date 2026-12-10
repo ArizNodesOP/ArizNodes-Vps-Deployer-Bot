@@ -365,4 +365,44 @@
 2026-12-10T13:03:55.5327574Z Backup pushed to main
 2026-12-10T13:08:55.5439998Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
 2026-12-10T13:08:59.5940138Z Backup pushed to main
-2026-12-10T13:11:53.5388025Z [2m2026-12-10T13:11:53.538355Z[0m [31mERROR[0m [2msshx::controller[0m[2m:[0m disconnected, retrying in 2s... [3merr[0m[2m=[0mstatus: NotFound, message: "session not found", details: [], metadata: MetadataMap { headers: {"content-t
+2026-12-10T13:11:53.5388025Z [2m2026-12-10T13:11:53.538355Z[0m [31mERROR[0m [2msshx::controller[0m[2m:[0m disconnected, retrying in 2s... [3merr[0m[2m=[0mstatus: NotFound, message: "session not found", details: [], metadata: MetadataMap { headers: {"content-type": "application/grpc", "date": "Thu, 10 Dec 2026 13:11:52 GMT", "content-length": "0"} }
+2026-12-10T13:12:55.6952212Z [2m2026-12-10T13:12:55.694792Z[0m [31mERROR[0m [2msshx::controller[0m[2m:[0m disconnected, retrying in 4s... [3merr[0m[2m=[0mstatus: NotFound, message: "session not found", details: [], metadata: MetadataMap { headers: {"content-type": "application/grpc", "date": "Thu, 10 Dec 2026 13:12:55 GMT", "content-length": "0"} }
+2026-12-10T13:12:59.7148379Z [2m2026-12-10T13:12:59.714509Z[0m [31mERROR[0m [2msshx::controller[0m[2m:[0m disconnected, retrying in 8s... [3merr[0m[2m=[0mstatus: NotFound, message: "session not found", details: [], metadata: MetadataMap { headers: {"content-type": "application/grpc", "date": "Thu, 10 Dec 2026 13:12:59 GMT", "content-length": "0"} }
+2026-12-10T13:13:59.6055770Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T13:14:03.7107435Z Backup pushed to main
+2026-12-10T13:14:07.9354462Z [2m2026-12-10T13:14:07.934939Z[0m [31mERROR[0m [2msshx::controller[0m[2m:[0m disconnected, retrying in 16s... [3merr[0m[2m=[0mstatus: NotFound, message: "session not found", details: [], metadata: MetadataMap { headers: {"content-type": "application/grpc", "date": "Thu, 10 Dec 2026 13:14:07 GMT", "content-length": "0"} }
+2026-12-10T13:15:24.3008886Z [2m2026-12-10T13:15:24.300539Z[0m [31mERROR[0m [2msshx::controller[0m[2m:[0m disconnected, retrying in 16s... [3merr[0m[2m=[0mstatus: NotFound, message: "session not found", details: [], metadata: MetadataMap { headers: {"content-type": "application/grpc", "date": "Thu, 10 Dec 2026 13:15:24 GMT", "content-length": "0"} }
+2026-12-10T13:19:03.7219666Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T13:19:07.8504329Z Backup pushed to main
+2026-12-10T13:24:07.8617028Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T13:24:11.8424784Z Backup pushed to main
+2026-12-10T13:29:11.8540409Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T13:29:15.9382516Z Backup pushed to main
+2026-12-10T13:34:15.9496334Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T13:34:20.0180741Z Backup pushed to main
+2026-12-10T13:39:20.0295513Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T13:39:24.1627786Z Backup pushed to main
+2026-12-10T13:44:24.1742246Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T13:44:28.1283675Z Backup pushed to main
+2026-12-10T13:49:28.1396950Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T13:49:32.0211359Z Backup pushed to main
+2026-12-10T13:54:32.0324484Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T13:54:36.8531287Z Backup pushed to main
+2026-12-10T13:59:36.8643101Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T13:59:40.7232431Z Backup pushed to main
+2026-12-10T14:04:40.7344941Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T14:04:44.6601445Z Backup pushed to main
+2026-12-10T14:09:44.6714815Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T14:09:48.8064918Z Backup pushed to main
+2026-12-10T14:14:48.8192734Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T14:14:52.7136018Z Backup pushed to main
+2026-12-10T14:19:52.7249410Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T14:19:56.8960737Z Backup pushed to main
+2026-12-10T14:24:56.9071433Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T14:25:01.0454160Z Backup pushed to main
+2026-12-10T14:30:01.0568460Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T14:30:05.9128797Z Backup pushed to main
+2026-12-10T14:35:05.9240644Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T14:35:10.3847621Z Backup pushed to main
+2026-12-10T14:40:10.3960427Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T14:40:14.5568040
