@@ -310,4 +310,59 @@
 2026-12-10T11:57:32.1049506Z ##[group]Run (
 2026-12-10T11:57:32.1049772Z [36;1m([0m
 2026-12-10T11:57:32.1049974Z [36;1m  while true; do[0m
-2026-12-10T11:57:32.10
+2026-12-10T11:57:32.1050208Z [36;1m    sleep 300[0m
+2026-12-10T11:57:32.1050620Z [36;1m    /tmp/backup.sh || true[0m
+2026-12-10T11:57:32.1050868Z [36;1m  done[0m
+2026-12-10T11:57:32.1051055Z [36;1m) &[0m
+2026-12-10T11:57:32.1051234Z [36;1m[0m
+2026-12-10T11:57:32.1051449Z [36;1mecho "====================================="[0m
+2026-12-10T11:57:32.1051746Z [36;1mecho "STARTING SSHX VPS..."[0m
+2026-12-10T11:57:32.1052035Z [36;1mecho "YOUR SSHX LINK WILL APPEAR BELOW:"[0m
+2026-12-10T11:57:32.1052355Z [36;1mecho "====================================="[0m
+2026-12-10T11:57:32.1052618Z [36;1m[0m
+2026-12-10T11:57:32.1052806Z [36;1mtimeout 335m sshx || true[0m
+2026-12-10T11:57:32.1086760Z shell: /usr/bin/bash -e {0}
+2026-12-10T11:57:32.1087006Z env:
+2026-12-10T11:57:32.1087186Z   BRANCH: main
+2026-12-10T11:57:32.1087381Z   SCAN_ROOTS: / /mnt
+2026-12-10T11:57:32.1087622Z   MAX_MB: 90
+2026-12-10T11:57:32.1087820Z ##[endgroup]
+2026-12-10T11:57:32.1140855Z =====================================
+2026-12-10T11:57:32.1141629Z STARTING SSHX VPS...
+2026-12-10T11:57:32.1142101Z YOUR SSHX LINK WILL APPEAR BELOW:
+2026-12-10T11:57:32.1142553Z =====================================
+2026-12-10T11:57:32.2026875Z 
+2026-12-10T11:57:32.2027677Z   [1;32msshx[0m [32mv0.4.1[0m
+2026-12-10T11:57:32.2028159Z 
+2026-12-10T11:57:32.2028696Z   [32m➜[0m  Link:  [4;36mhttps://sshx.io/s/j03hcQCNPk#lbbPNYOd3MZZxM[0m
+2026-12-10T11:57:32.2029479Z   [32m➜[0m  Shell: [38;5;8m/bin/bash[0m
+2026-12-10T11:57:32.2029825Z 
+2026-12-10T12:03:07.5243322Z Backup pushed to main
+2026-12-10T12:08:07.5357171Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T12:08:11.6233966Z Backup pushed to main
+2026-12-10T12:13:11.6349622Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T12:13:15.6544893Z Backup pushed to main
+2026-12-10T12:18:15.6658363Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T12:18:19.5951668Z Backup pushed to main
+2026-12-10T12:23:19.6066404Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T12:23:23.7176413Z Backup pushed to main
+2026-12-10T12:28:23.7289074Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T12:28:27.7813803Z Backup pushed to main
+2026-12-10T12:33:27.7929748Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T12:33:31.7456608Z Backup pushed to main
+2026-12-10T12:38:31.7570766Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T12:38:35.6213064Z Backup pushed to main
+2026-12-10T12:43:35.6331404Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T12:43:39.6875415Z Backup pushed to main
+2026-12-10T12:47:48.4177523Z [2m2026-12-10T12:47:48.416651Z[0m [31mERROR[0m [2msshx::controller[0m[2m:[0m disconnected, retrying in 1s... [3merr[0m[2m=[0mstatus: Internal, message: "Timeout occurred while waiting for a slot to become available", details: [], metadata: MetadataMap { headers: {"content-type": "application/grpc", "date": "Thu, 10 Dec 2026 12:47:48 GMT", "content-length": "0"} }
+2026-12-10T12:48:39.6989768Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T12:48:43.6040863Z Backup pushed to main
+2026-12-10T12:53:43.6157659Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T12:53:47.4712348Z Backup pushed to main
+2026-12-10T12:58:47.4824693Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T12:58:51.4416088Z Backup pushed to main
+2026-12-10T13:03:51.4528630Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T13:03:55.5327574Z Backup pushed to main
+2026-12-10T13:08:55.5439998Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-10T13:08:59.5940138Z Backup pushed to main
+2026-12-10T13:11:53.5388025Z [2m2026-12-10T13:11:53.538355Z[0m [31mERROR[0m [2msshx::controller[0m[2m:[0m disconnected, retrying in 2s... [3merr[0m[2m=[0mstatus: NotFound, message: "session not found", details: [], metadata: MetadataMap { headers: {"content-t
