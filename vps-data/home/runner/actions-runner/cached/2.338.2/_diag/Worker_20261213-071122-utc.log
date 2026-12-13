@@ -9350,3 +9350,94 @@
 [2026-12-13 12:45:53Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
 [2026-12-13 12:45:53Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
 [2026-12-13 12:45:57Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'ad97cb16-eaa1-42df-b243-82768d741720', success rate: 1/1.
+[2026-12-13 12:46:01Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'ad97cb16-eaa1-42df-b243-82768d741720', success rate: 1/1.
+[2026-12-13 12:46:03Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-13 12:46:03Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-13 12:46:03Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-13 12:46:13Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-13 12:46:13Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-13 12:46:13Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-13 12:46:23Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-13 12:46:23Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-13 12:46:23Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-13 12:46:29Z INFO BrokerServer] Runner websocket received a ping: ping 2026-12-13T12:46:29Z
+[2026-12-13 12:46:29Z INFO BrokerServer] Runner replied via websocket with: ping 2026-12-13T12:46:29Z
+[2026-12-13 12:46:33Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-13 12:46:33Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-13 12:46:33Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-13 12:46:37Z INFO ProcessInvokerWrapper] Finished process 2392 with exit code 0, and elapsed time 05:35:05.0074445.
+[2026-12-13 12:46:37Z INFO CreateStepSummaryCommand] Step Summary file (/home/runner/work/_temp/_runner_file_commands/step_summary_2cf32154-a99f-49c3-a13e-22ea43f71791) is empty; skipping attachment upload
+[2026-12-13 12:46:37Z INFO CreateArtifactsFileCommand] Processing $GITHUB_ARTIFACTS file '/home/runner/work/_temp/_runner_file_commands/artifacts_2cf32154-a99f-49c3-a13e-22ea43f71791'
+[2026-12-13 12:46:37Z INFO CreateArtifactsFileCommand] $GITHUB_ARTIFACTS file is empty; nothing to process.
+[2026-12-13 12:46:37Z INFO StepsRunner] Step result: 
+[2026-12-13 12:46:37Z INFO ExecutionContext] Publish step telemetry for current step {
+  "action": "sh",
+  "type": "run",
+  "stage": "Main",
+  "stepId": "ad97cb16-eaa1-42df-b243-82768d741720",
+  "stepContextName": "__run_4",
+  "result": "succeeded",
+  "errorMessages": [],
+  "executionTimeInSeconds": 20106,
+  "startTime": "2026-12-13T07:11:32.5679496Z",
+  "finishTime": "2026-12-13T12:46:37.5844236Z"
+}.
+[2026-12-13 12:46:37Z INFO StepsRunner] No need for updating job result with current step result 'Succeeded'.
+[2026-12-13 12:46:37Z INFO StepsRunner] Current state: job state = ''
+[2026-12-13 12:46:37Z INFO StepsRunner] Processing step: DisplayName='Final backup'
+[2026-12-13 12:46:37Z INFO StepsRunner] Evaluating: always()
+[2026-12-13 12:46:37Z INFO StepsRunner] Result: true
+[2026-12-13 12:46:37Z INFO StepsRunner] Starting the step.
+[2026-12-13 12:46:37Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-13 12:46:37Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-13 12:46:37Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-13 12:46:37Z INFO HostContext] Well known directory 'Temp': '/home/runner/work/_temp'
+[2026-12-13 12:46:37Z INFO ExecutionContext] Write event payload to /home/runner/work/_temp/_github_workflow/event.json
+[2026-12-13 12:46:37Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-13 12:46:37Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-13 12:46:37Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-13 12:46:37Z INFO HostContext] Well known directory 'Temp': '/home/runner/work/_temp'
+[2026-12-13 12:46:37Z INFO ExtensionManager] Getting extensions for interface: 'GitHub.Runner.Worker.IFileCommandExtension'
+[2026-12-13 12:46:37Z INFO ArtifactsListFileCommand] Wrote $GITHUB_ARTIFACTS_LIST with 0 subject(s) to '/home/runner/work/_temp/_runner_file_commands/artifacts_list_db8ca639-0aed-4ab0-830f-9d42f9bc8dc3'
+[2026-12-13 12:46:37Z INFO ExtensionManager] Getting extensions for interface: 'GitHub.Runner.Worker.IActionCommandExtension'
+[2026-12-13 12:46:37Z INFO ActionCommandManager] Register action command extension for command internal-set-repo-path
+[2026-12-13 12:46:37Z INFO ActionCommandManager] Register action command extension for command set-env
+[2026-12-13 12:46:37Z INFO ActionCommandManager] Register action command extension for command set-output
+[2026-12-13 12:46:37Z INFO ActionCommandManager] Register action command extension for command save-state
+[2026-12-13 12:46:37Z INFO ActionCommandManager] Register action command extension for command add-path
+[2026-12-13 12:46:37Z INFO ActionCommandManager] Register action command extension for command add-mask
+[2026-12-13 12:46:37Z INFO ActionCommandManager] Register action command extension for command add-matcher
+[2026-12-13 12:46:37Z INFO ActionCommandManager] Register action command extension for command remove-matcher
+[2026-12-13 12:46:37Z INFO ActionCommandManager] Register action command extension for command warning
+[2026-12-13 12:46:37Z INFO ActionCommandManager] Register action command extension for command error
+[2026-12-13 12:46:37Z INFO ActionCommandManager] Register action command extension for command notice
+[2026-12-13 12:46:37Z INFO ActionCommandManager] Register action command extension for command debug
+[2026-12-13 12:46:37Z INFO ActionCommandManager] Register action command extension for command group
+[2026-12-13 12:46:37Z INFO ActionCommandManager] Register action command extension for command endgroup
+[2026-12-13 12:46:37Z INFO ActionCommandManager] Register action command extension for command echo
+[2026-12-13 12:46:37Z INFO ScriptHandler] Which2: 'bash'
+[2026-12-13 12:46:37Z INFO ScriptHandler] Location: '/usr/bin/bash'
+[2026-12-13 12:46:37Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-13 12:46:37Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-13 12:46:37Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-13 12:46:37Z INFO HostContext] Well known directory 'Temp': '/home/runner/work/_temp'
+[2026-12-13 12:46:37Z INFO ScriptHandler] Which2: 'bash'
+[2026-12-13 12:46:37Z INFO ScriptHandler] Location: '/usr/bin/bash'
+[2026-12-13 12:46:37Z INFO ProcessInvokerWrapper] Starting process:
+[2026-12-13 12:46:37Z INFO ProcessInvokerWrapper]   File name: '/usr/bin/bash'
+[2026-12-13 12:46:37Z INFO ProcessInvokerWrapper]   Arguments: '-e /home/runner/work/_temp/0d1bcb21-7dc4-47e3-973e-68ffcf90ed47.sh'
+[2026-12-13 12:46:37Z INFO ProcessInvokerWrapper]   Working directory: '/home/runner/work/ArizNodes-Vps-Deployer-Bot/ArizNodes-Vps-Deployer-Bot'
+[2026-12-13 12:46:37Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-12-13 12:46:37Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-12-13 12:46:37Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2026-12-13 12:46:37Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-12-13 12:46:37Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2026-12-13 12:46:37Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-12-13 12:46:37Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2026-12-13 12:46:37Z INFO ProcessInvokerWrapper] Updated oom_score_adj to 500 for PID: 9704.
+[2026-12-13 12:46:37Z INFO ProcessInvokerWrapper] Process started with process id 9704, waiting for process exit.
+[2026-12-13 12:46:37Z INFO JobServerQueue] Try to append 1 batches web console lines for record '6c6b6692-132d-42a3-84cd-d57bff2a716a', success rate: 1/1.
+[2026-12-13 12:46:38Z INFO JobServerQueue] Got a step log file to send to results service.
+[2026-12-13 12:46:38Z INFO JobServerQueue] Starting upload of step log file to results service ResultsLog, /home/runner/actions-runner/cached/2.338.2/_diag/blocks/fb2ceac4-e548-8601-ae8f-aa12128eba7b_ad97cb16-eaa1-42df-b243-82768d741720.1
+[2026-12-13 12:46:39Z INFO JobServerQueue] Try to upload 1 log files or attachments, success rate: 1/1.
+[2026-12-13 12:46:39Z INFO JobServerQueue] Tried to upload 1 file(s) to results, success rate: 1/1.
