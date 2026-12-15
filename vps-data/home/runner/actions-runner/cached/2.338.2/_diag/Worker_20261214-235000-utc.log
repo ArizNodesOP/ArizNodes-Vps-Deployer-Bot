@@ -5170,3 +5170,116 @@
 [2026-12-15 01:42:31Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
 [2026-12-15 01:42:31Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
 [2026-12-15 01:42:34Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'd79fa4be-b2bd-4ff2-9068-a63dc484761b', success rate: 1/1.
+[2026-12-15 01:42:38Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'd79fa4be-b2bd-4ff2-9068-a63dc484761b', success rate: 1/1.
+[2026-12-15 01:42:41Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:42:41Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:42:41Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:42:51Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:42:51Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:42:51Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:43:01Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:43:01Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:43:01Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:43:11Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:43:11Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:43:11Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:43:21Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:43:21Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:43:21Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:43:31Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:43:31Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:43:31Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:43:41Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:43:41Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:43:41Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:43:51Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:43:51Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:43:51Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:44:01Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:44:01Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:44:01Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:44:11Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:44:11Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:44:11Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:44:21Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:44:21Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:44:21Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:44:31Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:44:31Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:44:31Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:44:41Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:44:41Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:44:41Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:44:51Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:44:51Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:44:51Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:45:01Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:45:01Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:45:01Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:45:03Z INFO BrokerServer] Runner websocket received a ping: ping 2026-12-15T01:45:03Z
+[2026-12-15 01:45:03Z INFO BrokerServer] Runner replied via websocket with: ping 2026-12-15T01:45:03Z
+[2026-12-15 01:45:11Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:45:11Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:45:11Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:45:21Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:45:21Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:45:21Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:45:31Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:45:31Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:45:31Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:45:41Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:45:41Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:45:41Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:45:51Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:45:51Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:45:51Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:46:01Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:46:01Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:46:01Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:46:11Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:46:11Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:46:11Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:46:21Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:46:21Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:46:21Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:46:31Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:46:31Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:46:31Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:46:41Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:46:41Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:46:41Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:46:51Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:46:51Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:46:51Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:47:01Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:47:01Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:47:01Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:47:11Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:47:11Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:47:11Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:47:21Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:47:21Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:47:21Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:47:31Z INFO HostContext] Well known directory 'Bin': '/home/runner/actions-runner/cached/2.338.2/bin'
+[2026-12-15 01:47:31Z INFO HostContext] Well known directory 'Root': '/home/runner/actions-runner/cached/2.338.2'
+[2026-12-15 01:47:31Z INFO HostContext] Well known directory 'Work': '/home/runner/work'
+[2026-12-15 01:47:38Z INFO ResultServer] Websocket is not open, let's attempt to connect back again with random backoff 00:00:00.2700000 ms.
+[2026-12-15 01:47:38Z INFO ResultServer] Creating websocket client ...wss://results-receiver.actions.githubusercontent.com/_ws/ingest.sock
+[2026-12-15 01:47:38Z INFO ResultServer] Attempting to start websocket client with delay 00:00:00.2700000.
+[2026-12-15 01:47:38Z INFO ResultServer] Websocket is not open, let's attempt to connect back again with random backoff 00:00:00.2480000 ms.
+[2026-12-15 01:47:38Z INFO ResultServer] Creating websocket client ...wss://results-receiver.actions.githubusercontent.com/_ws/ingest.sock
+[2026-12-15 01:47:38Z INFO ResultServer] Attempting to start websocket client with delay 00:00:00.2480000.
+[2026-12-15 01:47:38Z INFO ResultServer] Websocket is not open, let's attempt to connect back again with random backoff 00:00:00.4840000 ms.
+[2026-12-15 01:47:38Z INFO ResultServer] Creating websocket client ...wss://results-receiver.actions.githubusercontent.com/_ws/ingest.sock
+[2026-12-15 01:47:38Z INFO ResultServer] Attempting to start websocket client with delay 00:00:00.4840000.
+[2026-12-15 01:47:38Z INFO JobServerQueue] Try to append 1 batches web console lines for record 'd79fa4be-b2bd-4ff2-9068-a63dc484761b', success rate: 1/1.
+[2026-12-15 01:47:38Z INFO ResultServer] Exception caught during websocket client connect, retry connection.
+[2026-12-15 01:47:38Z ERR  ResultServer] System.InvalidOperationException: The WebSocket has already been started.
+   at System.Net.WebSockets.ClientWebSocket.ConnectAsync(Uri uri, HttpMessageInvoker invoker, CancellationToken cancellationToken)
+   at GitHub.Runner.Common.ResultServer.ConnectWebSocketClient(String feedStreamUrl, TimeSpan delay, Boolean retryConnection)
+[2026-12-15 01:47:38Z INFO ResultServer] Exception caught during websocket client connect, retry connection.
+[2026-12-15 01:47:38Z ERR  ResultServer] System.ObjectDisposedException: Cannot access a disposed object.
+Object name: 'System.Net.WebSockets.ClientWebSocket'.
+   at System.Net.WebSockets.ClientWebSocket.ConnectAsyncCore(Uri uri, HttpMessageInvoker invoker, CancellationToken cancellationToken)
+   at GitHub.Runner.Common.ResultServer.ConnectWebSocketClient(String feedStreamUrl, TimeSpan delay, Boolean retryConnection)
+[2026-12-15 01:47:38Z INFO ResultServer] Successfully started websocket client.
