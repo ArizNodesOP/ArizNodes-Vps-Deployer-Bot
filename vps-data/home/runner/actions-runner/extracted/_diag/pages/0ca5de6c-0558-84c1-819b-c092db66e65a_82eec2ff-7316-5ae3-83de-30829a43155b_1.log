@@ -310,4 +310,67 @@
 2026-12-17T21:37:30.3462436Z ##[group]Run (
 2026-12-17T21:37:30.3462722Z [36;1m([0m
 2026-12-17T21:37:30.3462944Z [36;1m  while true; do[0m
-2026-12-17T21:37:30
+2026-12-17T21:37:30.3463206Z [36;1m    sleep 300[0m
+2026-12-17T21:37:30.3463568Z [36;1m    /tmp/backup.sh || true[0m
+2026-12-17T21:37:30.3463832Z [36;1m  done[0m
+2026-12-17T21:37:30.3464287Z [36;1m) &[0m
+2026-12-17T21:37:30.3464554Z [36;1m[0m
+2026-12-17T21:37:30.3464786Z [36;1mecho "====================================="[0m
+2026-12-17T21:37:30.3465069Z [36;1mecho "STARTING SSHX VPS..."[0m
+2026-12-17T21:37:30.3465374Z [36;1mecho "YOUR SSHX LINK WILL APPEAR BELOW:"[0m
+2026-12-17T21:37:30.3465670Z [36;1mecho "====================================="[0m
+2026-12-17T21:37:30.3465935Z [36;1m[0m
+2026-12-17T21:37:30.3466207Z [36;1mtimeout 335m sshx || true[0m
+2026-12-17T21:37:30.3492592Z shell: /usr/bin/bash -e {0}
+2026-12-17T21:37:30.3492912Z env:
+2026-12-17T21:37:30.3493170Z   BRANCH: main
+2026-12-17T21:37:30.3493391Z   SCAN_ROOTS: / /mnt
+2026-12-17T21:37:30.3493741Z   MAX_MB: 90
+2026-12-17T21:37:30.3493956Z ##[endgroup]
+2026-12-17T21:37:30.3537057Z =====================================
+2026-12-17T21:37:30.3537503Z STARTING SSHX VPS...
+2026-12-17T21:37:30.3538055Z YOUR SSHX LINK WILL APPEAR BELOW:
+2026-12-17T21:37:30.3538414Z =====================================
+2026-12-17T21:37:30.5158534Z 
+2026-12-17T21:37:30.5159147Z   [1;32msshx[0m [32mv0.4.1[0m
+2026-12-17T21:37:30.5159428Z 
+2026-12-17T21:37:30.5159872Z   [32m➜[0m  Link:  [4;36mhttps://sshx.io/s/mLImW4oU5v#O1FYfEXLqPbCKQ[0m
+2026-12-17T21:37:30.5160336Z   [32m➜[0m  Shell: [38;5;8m/bin/bash[0m
+2026-12-17T21:37:30.5160528Z 
+2026-12-17T21:44:01.3770780Z Backup pushed to main
+2026-12-17T21:49:01.3860985Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-17T21:49:03.9637613Z Backup pushed to main
+2026-12-17T21:54:03.9728958Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-17T21:54:06.4859213Z Backup pushed to main
+2026-12-17T21:59:06.4950479Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-17T21:59:09.0592747Z Backup pushed to main
+2026-12-17T22:04:09.0684463Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-17T22:04:11.7762068Z Backup pushed to main
+2026-12-17T22:09:11.7857636Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-17T22:09:14.4170909Z Backup pushed to main
+2026-12-17T22:14:14.4264520Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-17T22:14:17.0065709Z Backup pushed to main
+2026-12-17T22:19:17.0159304Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-17T22:19:19.6924750Z Backup pushed to main
+2026-12-17T22:24:19.7017167Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-17T22:24:22.3257467Z Backup pushed to main
+2026-12-17T22:29:22.3347651Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-17T22:29:24.9939083Z Backup pushed to main
+2026-12-17T22:34:25.0031175Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-17T22:34:27.5965574Z Backup pushed to main
+2026-12-17T22:39:27.6055324Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-17T22:39:30.1612302Z Backup pushed to main
+2026-12-17T22:44:30.1704021Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-17T22:44:32.7716426Z Backup pushed to main
+2026-12-17T22:49:32.7811174Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-17T22:49:35.4231291Z Backup pushed to main
+2026-12-17T22:54:35.4321921Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-17T22:54:38.0398699Z Backup pushed to main
+2026-12-17T22:59:38.0490583Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-17T22:59:40.7396844Z Backup pushed to main
+2026-12-17T23:04:40.7488467Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-17T23:04:43.7248157Z Backup pushed to main
+2026-12-17T23:09:43.7340387Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-17T23:09:46.3395314Z Backup pushed to main
+2026-12-17T23:14:46.3482801Z rm: cannot remove '/tmp/skipped.list': Operation not permitted
+2026-12-17T
