@@ -1,0 +1,313 @@
+﻿2026-12-18T03:12:57.1439468Z Current runner version: '2.338.2'
+2026-12-18T03:12:57.1458801Z ##[group]Runner Image Provisioner
+2026-12-18T03:12:57.1459442Z Hosted Compute Agent
+2026-12-18T03:12:57.1459964Z Version: 20261207.648
+2026-12-18T03:12:57.1460415Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-18T03:12:57.1460962Z Build Date: 2026-12-07T12:11:09Z
+2026-12-18T03:12:57.1461461Z Worker ID: {ced4c9a8-2556-45c2-9eda-110cb0226fca}
+2026-12-18T03:12:57.1461973Z Region: us-west-2
+2026-12-18T03:12:57.1462382Z Cloud: AWS
+2026-12-18T03:12:57.1462782Z ##[endgroup]
+2026-12-18T03:12:57.1463679Z ##[group]Operating System
+2026-12-18T03:12:57.1464120Z Ubuntu
+2026-12-18T03:12:57.1464490Z 26.04.1
+2026-12-18T03:12:57.1464865Z LTS
+2026-12-18T03:12:57.1465227Z ##[endgroup]
+2026-12-18T03:12:57.1465618Z ##[group]Runner Image
+2026-12-18T03:12:57.1466353Z Image: ubuntu-26.04
+2026-12-18T03:12:57.1466761Z Version: 20261214.36.1
+2026-12-18T03:12:57.1467722Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-18T03:12:57.1468789Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-18T03:12:57.1469539Z ##[endgroup]
+2026-12-18T03:12:57.1470333Z ##[group]GITHUB_TOKEN Permissions
+2026-12-18T03:12:57.1471898Z Contents: write
+2026-12-18T03:12:57.1472321Z Metadata: read
+2026-12-18T03:12:57.1472996Z ##[endgroup]
+2026-12-18T03:12:57.1474514Z Secret source: Actions
+2026-12-18T03:12:57.1475144Z Cache mode: write
+2026-12-18T03:12:57.1475948Z Prepare workflow directory
+2026-12-18T03:12:57.1826272Z Prepare all required actions
+2026-12-18T03:12:57.1875159Z Getting action download info
+2026-12-18T03:12:57.6036723Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-18T03:12:58.5274917Z Complete job name: Build-VPS
+2026-12-18T03:12:58.6068333Z ##[group]Run actions/checkout@v4
+2026-12-18T03:12:58.6069517Z with:
+2026-12-18T03:12:58.6070280Z   ref: main
+2026-12-18T03:12:58.6071003Z   fetch-depth: 0
+2026-12-18T03:12:58.6078890Z   token: ***
+2026-12-18T03:12:58.6079839Z   repository: ArizNodesOP/ArizNodes-Vps-Deployer-Bot
+2026-12-18T03:12:58.6081020Z   ssh-strict: true
+2026-12-18T03:12:58.6081816Z   ssh-user: git
+2026-12-18T03:12:58.6082613Z   persist-credentials: true
+2026-12-18T03:12:58.6083508Z   clean: true
+2026-12-18T03:12:58.6084321Z   sparse-checkout-cone-mode: true
+2026-12-18T03:12:58.6085285Z   fetch-tags: false
+2026-12-18T03:12:58.6086298Z   show-progress: true
+2026-12-18T03:12:58.6087144Z   lfs: false
+2026-12-18T03:12:58.6087957Z   submodules: false
+2026-12-18T03:12:58.6088805Z   set-safe-directory: true
+2026-12-18T03:12:58.6089730Z   allow-unsafe-pr-checkout: false
+2026-12-18T03:12:58.6090934Z env:
+2026-12-18T03:12:58.6091692Z   BRANCH: main
+2026-12-18T03:12:58.6092492Z   SCAN_ROOTS: / /mnt
+2026-12-18T03:12:58.6093417Z   MAX_MB: 90
+2026-12-18T03:12:58.6094177Z ##[endgroup]
+2026-12-18T03:12:58.6896861Z Syncing repository: ArizNodesOP/ArizNodes-Vps-Deployer-Bot
+2026-12-18T03:12:58.6899914Z ##[group]Getting Git version info
+2026-12-18T03:12:58.6902850Z Working directory is '/home/runner/work/ArizNodes-Vps-Deployer-Bot/ArizNodes-Vps-Deployer-Bot'
+2026-12-18T03:12:58.6906170Z [command]/usr/bin/git version
+2026-12-18T03:12:58.6907759Z git version 2.56.1
+2026-12-18T03:12:58.6910881Z ##[endgroup]
+2026-12-18T03:12:58.6923451Z Temporarily overriding HOME='/home/runner/work/_temp/7643b3d8-2041-44f0-951d-b312f78f3f52' before making global git config changes
+2026-12-18T03:12:58.6926173Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-18T03:12:58.6929079Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/ArizNodes-Vps-Deployer-Bot/ArizNodes-Vps-Deployer-Bot
+2026-12-18T03:12:58.7387461Z Deleting the contents of '/home/runner/work/ArizNodes-Vps-Deployer-Bot/ArizNodes-Vps-Deployer-Bot'
+2026-12-18T03:12:58.7390658Z ##[group]Initializing the repository
+2026-12-18T03:12:58.7395057Z [command]/usr/bin/git init /home/runner/work/ArizNodes-Vps-Deployer-Bot/ArizNodes-Vps-Deployer-Bot
+2026-12-18T03:12:58.8396833Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-18T03:12:58.8398734Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-18T03:12:58.8400731Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-18T03:12:58.8402069Z hint: call:
+2026-12-18T03:12:58.8403316Z hint:
+2026-12-18T03:12:58.8404259Z hint: 	git config --global init.defaultBranch <name>
+2026-12-18T03:12:58.8405387Z hint:
+2026-12-18T03:12:58.8406622Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-18T03:12:58.8408267Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-18T03:12:58.8409574Z hint:
+2026-12-18T03:12:58.8410529Z hint: 	git branch -m <name>
+2026-12-18T03:12:58.8411661Z hint:
+2026-12-18T03:12:58.8413117Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-18T03:12:58.8416037Z Initialized empty Git repository in /home/runner/work/ArizNodes-Vps-Deployer-Bot/ArizNodes-Vps-Deployer-Bot/.git/
+2026-12-18T03:12:58.8423481Z [command]/usr/bin/git remote add origin https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot
+2026-12-18T03:12:58.8481053Z ##[endgroup]
+2026-12-18T03:12:58.8482859Z ##[group]Disabling automatic garbage collection
+2026-12-18T03:12:58.8484449Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-18T03:12:58.8507609Z ##[endgroup]
+2026-12-18T03:12:58.8509297Z ##[group]Setting up auth
+2026-12-18T03:12:58.8513048Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-18T03:12:58.8537810Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-18T03:12:59.1536555Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-18T03:12:59.1559949Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-18T03:12:59.1736239Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-18T03:12:59.1759495Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-18T03:12:59.1934734Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-18T03:12:59.1961689Z ##[endgroup]
+2026-12-18T03:12:59.1963620Z ##[group]Fetching the repository
+2026-12-18T03:12:59.1969811Z [command]/usr/bin/git -c protocol.version=2 fetch --prune --no-recurse-submodules origin +refs/heads/*:refs/remotes/origin/* +refs/tags/*:refs/tags/*
+2026-12-18T03:13:01.8488446Z From https://github.com/ArizNodesOP/ArizNodes-Vps-Deployer-Bot
+2026-12-18T03:13:01.8490011Z  * [new branch]        main       -> origin/main
+2026-12-18T03:13:01.8492801Z ##[endgroup]
+2026-12-18T03:13:01.8493427Z ##[group]Determining the checkout info
+2026-12-18T03:13:01.8499139Z [command]/usr/bin/git branch --list --remote origin/main
+2026-12-18T03:13:01.8518133Z   origin/main
+2026-12-18T03:13:01.8520483Z ##[endgroup]
+2026-12-18T03:13:01.8524549Z [command]/usr/bin/git sparse-checkout disable
+2026-12-18T03:13:01.8571895Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-18T03:13:01.8592851Z ##[group]Checking out the ref
+2026-12-18T03:13:01.8595238Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-18T03:13:02.2968695Z Switched to a new branch 'main'
+2026-12-18T03:13:02.2973858Z branch 'main' set up to track 'origin/main'.
+2026-12-18T03:13:02.3032981Z ##[endgroup]
+2026-12-18T03:13:02.3087295Z [command]/usr/bin/git log -1 --format=%H
+2026-12-18T03:13:02.3099141Z d46c84315a889c46282411c18de88ca1a275f08d
+2026-12-18T03:13:02.3254241Z ##[group]Run git config --global user.name "VPS Auto-Saver"
+2026-12-18T03:13:02.3254985Z [36;1mgit config --global user.name "VPS Auto-Saver"[0m
+2026-12-18T03:13:02.3255370Z [36;1mgit config --global user.email "vps@autosaver.com"[0m
+2026-12-18T03:13:02.3255711Z [36;1mgit config --global pull.rebase true[0m
+2026-12-18T03:13:02.3256412Z [36;1mgit config --global --add safe.directory "$GITHUB_WORKSPACE"[0m
+2026-12-18T03:13:02.5743080Z shell: /usr/bin/bash -e {0}
+2026-12-18T03:13:02.5743434Z env:
+2026-12-18T03:13:02.5743696Z   BRANCH: main
+2026-12-18T03:13:02.5743948Z   SCAN_ROOTS: / /mnt
+2026-12-18T03:13:02.5744170Z   MAX_MB: 90
+2026-12-18T03:13:02.5744379Z ##[endgroup]
+2026-12-18T03:13:02.5896892Z ##[group]Run cat > /tmp/backup.sh <<'EOF'
+2026-12-18T03:13:02.5897808Z [36;1mcat > /tmp/backup.sh <<'EOF'[0m
+2026-12-18T03:13:02.5898115Z [36;1m#!/usr/bin/env bash[0m
+2026-12-18T03:13:02.5898548Z [36;1m# Saves every file created/changed since the session started, anywhere on the VPS.[0m
+2026-12-18T03:13:02.5898956Z [36;1mset -uo pipefail[0m
+2026-12-18T03:13:02.5899200Z [36;1mexport LC_ALL=C[0m
+2026-12-18T03:13:02.5899463Z [36;1mcd "$GITHUB_WORKSPACE"[0m
+2026-12-18T03:13:02.5899724Z [36;1mDEST="$GITHUB_WORKSPACE/vps-data"[0m
+2026-12-18T03:13:02.5899993Z [36;1mMARK=/tmp/.vps-session-start[0m
+2026-12-18T03:13:02.5900447Z [36;1m[ -f "$MARK" ] || { echo "Session marker missing (restore did not finish); skipping backup."; exit 0; }[0m
+2026-12-18T03:13:02.5900839Z [36;1mmkdir -p "$DEST/_meta"[0m
+2026-12-18T03:13:02.5901181Z [36;1mrm -f /tmp/changed.list /tmp/skipped.list /tmp/deleted.list[0m
+2026-12-18T03:13:02.5901495Z [36;1m[0m
+2026-12-18T03:13:02.5901887Z [36;1m# 1) Find changed files. -cnewer uses ctime, so files extracted with old[0m
+2026-12-18T03:13:02.5902278Z [36;1m#    timestamps (unzip, tar, git clone) are still detected.[0m
+2026-12-18T03:13:02.5902658Z [36;1m#    Pruned: pseudo-FS, system dirs that the fresh runner image already owns[0m
+2026-12-18T03:13:02.5903140Z [36;1m#    (reinstall those via apt, which is tracked separately), caches, boot-time noise.[0m
+2026-12-18T03:13:02.5903515Z [36;1msudo find $SCAN_ROOTS -xdev \[0m
+2026-12-18T03:13:02.5903928Z [36;1m  \( -path /proc -o -path /sys -o -path /dev -o -path /run -o -path /tmp -o -path /var/tmp \[0m
+2026-12-18T03:13:02.5904413Z [36;1m     -o -path /var/log -o -path /var/cache -o -path /var/lib -o -path /boot -o -path /snap \[0m
+2026-12-18T03:13:02.5904933Z [36;1m     -o -path /lost+found -o -path /bin -o -path /sbin -o -path /lib -o -path /lib32 \[0m
+2026-12-18T03:13:02.5905341Z [36;1m     -o -path /lib64 -o -path /libx32 \[0m
+2026-12-18T03:13:02.5905693Z [36;1m     -o \( -path '/usr/*' ! -path /usr/local ! -path '/usr/local/*' \) \[0m
+2026-12-18T03:13:02.5906248Z [36;1m     -o -path /usr/local/bin/sshx \[0m
+2026-12-18T03:13:02.5906620Z [36;1m     -o -path /home/runner/work -o -path /home/runner/runners \[0m
+2026-12-18T03:13:02.5907029Z [36;1m     -o -path '/home/*/.cache' -o -path '/home/*/.npm' -o -path '/home/*/.cargo' \[0m
+2026-12-18T03:13:02.5907497Z [36;1m     -o -path '/home/*/.rustup' -o -path '/home/*/.dotnet' -o -path '/home/*/.nvm' \[0m
+2026-12-18T03:13:02.5907911Z [36;1m     -o -path '/home/*/.ghcup' -o -path /root/.cache -o -path /root/.npm \[0m
+2026-12-18T03:13:02.5908321Z [36;1m     -o -path /opt/hostedtoolcache -o -path /opt/actionarchivecache \[0m
+2026-12-18T03:13:02.5908722Z [36;1m     -o -path /opt/runner-cache -o -path /opt/post-generation \[0m
+2026-12-18T03:13:02.5909153Z [36;1m     -o -path /etc/resolv.conf -o -path /etc/hosts -o -path /etc/hostname \[0m
+2026-12-18T03:13:02.5909606Z [36;1m     -o -path /etc/machine-id -o -path /etc/mtab -o -path /etc/ld.so.cache \[0m
+2026-12-18T03:13:02.5910029Z [36;1m     -o -path '/etc/passwd*' -o -path '/etc/shadow*' -o -path '/etc/group*' \[0m
+2026-12-18T03:13:02.5910467Z [36;1m     -o -path '/etc/gshadow*' -o -path /etc/alternatives -o -path /etc/ssl/certs \[0m
+2026-12-18T03:13:02.5910838Z [36;1m     -o -path '/etc/ssh/ssh_host_*' \[0m
+2026-12-18T03:13:02.5911287Z [36;1m     -o -name .git -o -name __pycache__ \) -prune -o \[0m
+2026-12-18T03:13:02.5911713Z [36;1m  \( -cnewer "$MARK" -type f -size +"${MAX_MB}M" -fprint /tmp/skipped.list \) -o \[0m
+2026-12-18T03:13:02.5912151Z [36;1m  \( -cnewer "$MARK" \( -type f -o -type l \) -print0 \) > /tmp/changed.list 2>/dev/null[0m
+2026-12-18T03:13:02.5912501Z [36;1m[0m
+2026-12-18T03:13:02.5912836Z [36;1m# 2) Copy them into vps-data/<absolute path>. sudo tar so root-only files are readable.[0m
+2026-12-18T03:13:02.5913239Z [36;1mif [ -s /tmp/changed.list ]; then[0m
+2026-12-18T03:13:02.5913700Z [36;1m  sudo tar --null --no-recursion -T /tmp/changed.list -cf - 2>/tmp/tar.err \[0m
+2026-12-18T03:13:02.5914079Z [36;1m    | tar -xf - -C "$DEST" --no-same-owner[0m
+2026-12-18T03:13:02.5914441Z [36;1m  grep -v 'Removing leading' /tmp/tar.err | head -5 || true[0m
+2026-12-18T03:13:02.5914770Z [36;1mfi[0m
+2026-12-18T03:13:02.5915029Z [36;1m[0m
+2026-12-18T03:13:02.5915348Z [36;1m# 3) Propagate deletions: files we restored earlier that you have since deleted.[0m
+2026-12-18T03:13:02.5915986Z [36;1mif [ -s /tmp/restored.list ]; then[0m
+2026-12-18T03:13:02.5916373Z [36;1m  sudo bash -c 'while IFS= read -r -d "" f; do [ -e "$f" ] || [ -L "$f" ] || printf "%s\0" "$f"; done' \[0m
+2026-12-18T03:13:02.5916821Z [36;1m    < /tmp/restored.list > /tmp/deleted.list[0m
+2026-12-18T03:13:02.5917284Z [36;1m  while IFS= read -r -d '' f; do rm -f -- "$DEST$f"; done < /tmp/deleted.list[0m
+2026-12-18T03:13:02.5917653Z [36;1mfi[0m
+2026-12-18T03:13:02.5917870Z [36;1m[0m
+2026-12-18T03:13:02.5918125Z [36;1m# 4) Remember apt packages you installed this session.[0m
+2026-12-18T03:13:02.5918564Z [36;1mif command -v dpkg-query >/dev/null && [ -f /tmp/pkgs.base ]; then[0m
+2026-12-18T03:13:02.5918968Z [36;1m  dpkg-query -W -f='${binary:Package}\n' | sort -u > /tmp/pkgs.now[0m
+2026-12-18T03:13:02.5919431Z [36;1m  { cat "$DEST/_meta/apt-packages.txt" 2>/dev/null; comm -13 /tmp/pkgs.base /tmp/pkgs.now; } \[0m
+2026-12-18T03:13:02.5919875Z [36;1m    | sort -u | sed '/^$/d' > /tmp/pkgs.merged[0m
+2026-12-18T03:13:02.5920282Z [36;1m  if [ -s /tmp/pkgs.merged ]; then cp /tmp/pkgs.merged "$DEST/_meta/apt-packages.txt"; fi[0m
+2026-12-18T03:13:02.5920703Z [36;1mfi[0m
+2026-12-18T03:13:02.5920948Z [36;1m[0m
+2026-12-18T03:13:02.5921199Z [36;1m# 5) Be transparent about anything too big for GitHub.[0m
+2026-12-18T03:13:02.5921523Z [36;1mif [ -s /tmp/skipped.list ]; then[0m
+2026-12-18T03:13:02.5921873Z [36;1m  sort -u /tmp/skipped.list > "$DEST/_meta/skipped-too-large.txt"[0m
+2026-12-18T03:13:02.5922356Z [36;1m  echo "WARNING: files over ${MAX_MB} MB were NOT saved:"; cat "$DEST/_meta/skipped-too-large.txt"[0m
+2026-12-18T03:13:02.5922730Z [36;1melse[0m
+2026-12-18T03:13:02.5922980Z [36;1m  rm -f "$DEST/_meta/skipped-too-large.txt"[0m
+2026-12-18T03:13:02.5923262Z [36;1mfi[0m
+2026-12-18T03:13:02.5923464Z [36;1m[0m
+2026-12-18T03:13:02.5923790Z [36;1m# 6) Commit + push. Oversized files inside the repo workspace are excluded so one[0m
+2026-12-18T03:13:02.5924244Z [36;1m#    giant file can't block every push. -f makes sure .gitignore can't hide vps-data.[0m
+2026-12-18T03:13:02.5924737Z [36;1mfind . -path ./.git -prune -o -path ./vps-data -prune -o -type f -size +95M -print \[0m
+2026-12-18T03:13:02.5925127Z [36;1m  | sed 's|^\./|/|' >> .git/info/exclude[0m
+2026-12-18T03:13:02.5925398Z [36;1mgit add -A[0m
+2026-12-18T03:13:02.5925673Z [36;1mgit add -A -f -- vps-data[0m
+2026-12-18T03:13:02.5926119Z [36;1mif git diff --cached --quiet; then[0m
+2026-12-18T03:13:02.5926400Z [36;1m  echo "No changes to back up."[0m
+2026-12-18T03:13:02.5926691Z [36;1m  exit 0[0m
+2026-12-18T03:13:02.5926908Z [36;1mfi[0m
+2026-12-18T03:13:02.5927231Z [36;1mgit commit -qm "Auto-backup $(date -u '+%F %T') UTC [skip ci]"[0m
+2026-12-18T03:13:02.5927551Z [36;1mfor i in 1 2 3; do[0m
+2026-12-18T03:13:02.5927812Z [36;1m  if git push -q origin "HEAD:${BRANCH}"; then[0m
+2026-12-18T03:13:02.5928138Z [36;1m    echo "Backup pushed to ${BRANCH}"[0m
+2026-12-18T03:13:02.5928513Z [36;1m    exit 0[0m
+2026-12-18T03:13:02.5928735Z [36;1m  fi[0m
+2026-12-18T03:13:02.5929019Z [36;1m  git pull --rebase -q origin "${BRANCH}" || git rebase --abort[0m
+2026-12-18T03:13:02.5929334Z [36;1m  sleep 5[0m
+2026-12-18T03:13:02.5929593Z [36;1mdone[0m
+2026-12-18T03:13:02.5929875Z [36;1mecho "Push failed after retries; will retry next cycle."[0m
+2026-12-18T03:13:02.5930176Z [36;1mexit 1[0m
+2026-12-18T03:13:02.5930396Z [36;1mEOF[0m
+2026-12-18T03:13:02.5930600Z [36;1m[0m
+2026-12-18T03:13:02.5930823Z [36;1mcat > /tmp/restore.sh <<'EOF'[0m
+2026-12-18T03:13:02.5931097Z [36;1m#!/usr/bin/env bash[0m
+2026-12-18T03:13:02.5931401Z [36;1mset -uo pipefail[0m
+2026-12-18T03:13:02.5931707Z [36;1mexport LC_ALL=C DEBIAN_FRONTEND=noninteractive[0m
+2026-12-18T03:13:02.5932041Z [36;1mSRC="$GITHUB_WORKSPACE/vps-data"[0m
+2026-12-18T03:13:02.5932317Z [36;1mME="$(id -un)"[0m
+2026-12-18T03:13:02.5932611Z [36;1mrm -f /tmp/.vps-session-start /tmp/restored.list[0m
+2026-12-18T03:13:02.5932899Z [36;1m[0m
+2026-12-18T03:13:02.5933237Z [36;1m# Baseline of image packages BEFORE restoring yours (used to detect new installs).[0m
+2026-12-18T03:13:02.5933625Z [36;1mif command -v dpkg-query >/dev/null; then[0m
+2026-12-18T03:13:02.5933974Z [36;1m  dpkg-query -W -f='${binary:Package}\n' | sort -u > /tmp/pkgs.base[0m
+2026-12-18T03:13:02.5934311Z [36;1mfi[0m
+2026-12-18T03:13:02.5934530Z [36;1m[0m
+2026-12-18T03:13:02.5934762Z [36;1mif [ -d "$SRC" ]; then[0m
+2026-12-18T03:13:02.5935083Z [36;1m  # 1) Packages first, so your restored configs overwrite package defaults.[0m
+2026-12-18T03:13:02.5935457Z [36;1m  if [ -s "$SRC/_meta/apt-packages.txt" ]; then[0m
+2026-12-18T03:13:02.5935945Z [36;1m    echo "Reinstalling apt packages..."[0m
+2026-12-18T03:13:02.5936265Z [36;1m    sudo apt-get update -qq || true[0m
+2026-12-18T03:13:02.5936628Z [36;1m    sudo xargs -a "$SRC/_meta/apt-packages.txt" apt-get install -y -qq \[0m
+2026-12-18T03:13:02.5937079Z [36;1m      -o Dpkg::Options::=--force-confold || echo "Some packages failed to install"[0m
+2026-12-18T03:13:02.5937427Z [36;1m  fi[0m
+2026-12-18T03:13:02.5937667Z [36;1m[0m
+2026-12-18T03:13:02.5937957Z [36;1m  # 2) Files. Only files/symlinks are extracted (never directory entries), so[0m
+2026-12-18T03:13:02.5938484Z [36;1m  #    permissions of existing system dirs like /root are not touched.[0m
+2026-12-18T03:13:02.5938974Z [36;1m  (cd "$SRC" && find . \( -type f -o -type l \) ! -path './_meta/*' ! -path ./startup.sh -print0) > /tmp/restore-files.list[0m
+2026-12-18T03:13:02.5939403Z [36;1m  if [ -s /tmp/restore-files.list ]; then[0m
+2026-12-18T03:13:02.5939822Z [36;1m    tar -C "$SRC" --null --no-recursion -T /tmp/restore-files.list -cf - \[0m
+2026-12-18T03:13:02.5940188Z [36;1m      | sudo tar -xf - -C / --no-same-owner[0m
+2026-12-18T03:13:02.5940566Z [36;1m    # Git doesn't keep owners: runner's home goes back to runner, the rest is root's.[0m
+2026-12-18T03:13:02.5940962Z [36;1m    if [ -d "$SRC/home/runner" ] && [ -d /home/runner ]; then[0m
+2026-12-18T03:13:02.5941303Z [36;1m      for e in "$SRC"/home/runner/* "$SRC"/home/runner/.[!.]*; do[0m
+2026-12-18T03:13:02.5941727Z [36;1m        [ -e "$e" ] && sudo chown -R "$ME:$(id -gn)" "/home/runner/$(basename "$e")"[0m
+2026-12-18T03:13:02.5942079Z [36;1m      done[0m
+2026-12-18T03:13:02.5942307Z [36;1m    fi[0m
+2026-12-18T03:13:02.5942610Z [36;1m    # Record what really landed on disk (used later to detect your deletions).[0m
+2026-12-18T03:13:02.5942969Z [36;1m    sed -z 's|^\.||' /tmp/restore-files.list \[0m
+2026-12-18T03:13:02.5943426Z [36;1m      | sudo bash -c 'while IFS= read -r -d "" f; do { [ -e "$f" ] || [ -L "$f" ]; } && printf "%s\0" "$f"; done' \[0m
+2026-12-18T03:13:02.5943809Z [36;1m      > /tmp/restored.list[0m
+2026-12-18T03:13:02.5944134Z [36;1m    echo "Restored $(tr -cd '\0' < /tmp/restored.list | wc -c) files."[0m
+2026-12-18T03:13:02.5944489Z [36;1m  fi[0m
+2026-12-18T03:13:02.5944703Z [36;1m[0m
+2026-12-18T03:13:02.5945011Z [36;1m  # Git only keeps the exec bit; SSH refuses keys with loose permissions.[0m
+2026-12-18T03:13:02.5945599Z [36;1m  fix_ssh() { [ -d "$1" ] && chmod 700 "$1" && find "$1" -type f ! -name '*.pub' ! -name known_hosts -exec chmod 600 {} + ; return 0; }[0m
+2026-12-18T03:13:02.5946225Z [36;1m  fix_ssh "$HOME/.ssh"[0m
+2026-12-18T03:13:02.5946687Z [36;1m  sudo bash -c '[ -d /root/.ssh ] && chmod 700 /root/.ssh && find /root/.ssh -type f ! -name "*.pub" ! -name known_hosts -exec chmod 600 {} +' || true[0m
+2026-12-18T03:13:02.5947148Z [36;1m[0m
+2026-12-18T03:13:02.5947470Z [36;1m  # 3) Optional hook for anything else (services, kernel settings...).[0m
+2026-12-18T03:13:02.5947875Z [36;1m  if [ -f "$SRC/startup.sh" ]; then[0m
+2026-12-18T03:13:02.5948154Z [36;1m    echo "Running startup.sh"[0m
+2026-12-18T03:13:02.5948490Z [36;1m    sudo bash "$SRC/startup.sh" || echo "startup.sh exited non-zero"[0m
+2026-12-18T03:13:02.5948821Z [36;1m  fi[0m
+2026-12-18T03:13:02.5949051Z [36;1melse[0m
+2026-12-18T03:13:02.5949302Z [36;1m  echo "No previous VPS data; fresh start."[0m
+2026-12-18T03:13:02.5949569Z [36;1mfi[0m
+2026-12-18T03:13:02.5949841Z [36;1m[0m
+2026-12-18T03:13:02.5950163Z [36;1m# Everything from here on counts as "created in this session". The marker is set 1s in the[0m
+2026-12-18T03:13:02.5950658Z [36;1m# past so files written in the first instant (coarse kernel timestamps) are never missed;[0m
+2026-12-18T03:13:02.5951112Z [36;1m# re-saving a just-restored file is harmless because the content is identical.[0m
+2026-12-18T03:13:02.5951450Z [36;1msleep 2[0m
+2026-12-18T03:13:02.5951734Z [36;1mtouch -d '1 second ago' /tmp/.vps-session-start[0m
+2026-12-18T03:13:02.5952040Z [36;1mEOF[0m
+2026-12-18T03:13:02.5952249Z [36;1m[0m
+2026-12-18T03:13:02.5952523Z [36;1mchmod +x /tmp/backup.sh /tmp/restore.sh[0m
+2026-12-18T03:13:02.5980974Z shell: /usr/bin/bash -e {0}
+2026-12-18T03:13:02.5981277Z env:
+2026-12-18T03:13:02.5981518Z   BRANCH: main
+2026-12-18T03:13:02.5981748Z   SCAN_ROOTS: / /mnt
+2026-12-18T03:13:02.5981981Z   MAX_MB: 90
+2026-12-18T03:13:02.5982240Z ##[endgroup]
+2026-12-18T03:13:02.6111332Z ##[group]Run curl -sSf https://sshx.io/get | sh -s install
+2026-12-18T03:13:02.6111802Z [36;1mcurl -sSf https://sshx.io/get | sh -s install[0m
+2026-12-18T03:13:02.6112077Z [36;1m/tmp/restore.sh[0m
+2026-12-18T03:13:02.6137161Z shell: /usr/bin/bash -e {0}
+2026-12-18T03:13:02.6137503Z env:
+2026-12-18T03:13:02.6137714Z   BRANCH: main
+2026-12-18T03:13:02.6137919Z   SCAN_ROOTS: / /mnt
+2026-12-18T03:13:02.6138152Z   MAX_MB: 90
+2026-12-18T03:13:02.6138353Z ##[endgroup]
+2026-12-18T03:13:02.8078422Z [0m[35;1m↯ Downloading sshx from [4mhttps://s3.amazonaws.com/sshx/sshx-x86_64-unknown-linux-musl.tar.gz[0m
+2026-12-18T03:13:02.8114917Z   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+2026-12-18T03:13:02.8115626Z                                  Dload  Upload  Total   Spent   Left   Speed
+2026-12-18T03:13:02.8116099Z 
+2026-12-18T03:13:03.4561490Z   0      0   0      0   0      0      0      0                              0
+2026-12-18T03:13:03.4562545Z 100  2.80M 100  2.80M   0      0  4.34M      0                              0
+2026-12-18T03:13:03.4563797Z 100  2.80M 100  2.80M   0      0  4.34M      0                              0
+2026-12-18T03:13:03.4564282Z 100  2.80M 100  2.80M   0      0  4.34M      0                              0
+2026-12-18T03:13:03.4593478Z 
+2026-12-18T03:13:03.4594374Z [0m[35;1m↯ Adding sshx binary to [4m/usr/local/bin[0m
+2026-12-18T03:13:03.4968204Z 
+2026-12-18T03:13:03.4969191Z [0m[35;1m↯ Done! You can now run sshx.[0m
+2026-12-18T03:13:03.5140773Z Reinstalling apt packages...
+2026-12-18T03:13:14.7077439Z E: Unable to locate package cloudflared
+2026-12-18T03:13:14.7090275Z Some packages failed to install
+2026-12-18T03:13:14.9019524Z Restored 1541 files.
+2026-12-18T03:13:16.9200878Z ##[group]Run (
+2026-12-18T03:13:16.9201131Z [36;1m([0m
+2026-12-18T03:13:16.9201370Z [36;1m  while true; do[0m
+2026-12-18T03:13:16
